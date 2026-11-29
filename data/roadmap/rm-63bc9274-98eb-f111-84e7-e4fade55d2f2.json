@@ -1,0 +1,23 @@
+{
+  "id": "rm-63bc9274-98eb-f111-84e7-e4fade55d2f2",
+  "releaseItemId": "63bc9274-98eb-f111-84e7-e4fade55d2f2",
+  "product": "Data Engineering",
+  "productId": "a731518f-36ca-ee11-9079-000d3a341a60",
+  "category": "data-engineering",
+  "name": "On-prem data source support inside Notebook",
+  "description": "",
+  "releaseType": "preview",
+  "releaseStatus": "shipped",
+  "releaseDate": "Q4 2026",
+  "releaseQuarterStart": "2026-10-01T00:00:00.000Z",
+  "wave": "2025 Wave 1 (Bromine)",
+  "url": "https://roadmap.fabric.microsoft.com/?product=dataengineering&releaseItem=63bc9274-98eb-f111-84e7-e4fade55d2f2",
+  "contentHash": "20f692a55d03f65e9c111ea61c59b01384f188dbe45f967d23d17165ccd31681",
+  "detectedAt": "2026-11-29T03:45:51.532Z",
+  "updatedAt": "2026-11-29T03:45:51.532Z",
+  "history": [],
+  "ai": {
+    "status": "pending",
+    "attempts": 0
+  }
+}

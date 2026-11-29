@@ -1,0 +1,23 @@
+{
+  "id": "rm-bf9882f5-2c93-ef11-ac21-0022480ad80e",
+  "releaseItemId": "bf9882f5-2c93-ef11-ac21-0022480ad80e",
+  "product": "Data Engineering",
+  "productId": "a731518f-36ca-ee11-9079-000d3a341a60",
+  "category": "data-engineering",
+  "name": "Enhanced Monitoring Support for High Concurrency Notebook Sessions",
+  "description": "Enhancements to the monitoring experience for High Concurrency include a navigation tree for navigating from Pipelines to Notebook activities, viewing child Notebook snapshots, and taking actions directly. Users can also view Notebook snapshots in high concurrency sessions, regardless of how they were triggered, for both running and completed Notebooks.",
+  "releaseType": "ga",
+  "releaseStatus": "shipped",
+  "releaseDate": "Q2 2026",
+  "releaseQuarterStart": "2026-04-01T00:00:00.000Z",
+  "wave": "2025 Wave 1 (Bromine)",
+  "url": "https://roadmap.fabric.microsoft.com/?product=dataengineering&releaseItem=bf9882f5-2c93-ef11-ac21-0022480ad80e",
+  "contentHash": "719ffa08c8d390f7cb651f1c69f3358a3f064af2da51350fc85e3fa0a4c0ebd3",
+  "detectedAt": "2026-11-29T03:45:51.532Z",
+  "updatedAt": "2026-11-29T03:45:51.532Z",
+  "history": [],
+  "ai": {
+    "status": "pending",
+    "attempts": 0
+  }
+}
