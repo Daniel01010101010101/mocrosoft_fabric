@@ -1,0 +1,83 @@
+{
+  "id": "cm-5410767",
+  "kind": "blog",
+  "source": "fabric-blog",
+  "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Publish-and-consume-Business-Events-with-Eventstream-Generally/ba-p/5410767",
+  "docsUrl": "https://learn.microsoft.com/fabric/real-time-hub/business-events/business-events-overview",
+  "title": "Publish and consume Business Events with Eventstream (Generally Available)",
+  "author": "robece-msft",
+  "originalLanguage": "en",
+  "languageConfidence": 1,
+  "publishedAt": "2026-11-30T17:00:00.000Z",
+  "datePrecision": "exact",
+  "detectedAt": "2026-11-30T19:28:50.269Z",
+  "updatedAt": "2026-11-30T19:28:50.269Z",
+  "relatedSources": [],
+  "relatedIds": [],
+  "content": {
+    "text": "Streaming data tells you what happened. A Business Event captures why it matters: a station is full, inventory needs replenishment, or a deal requires approval. With Business Events, teams can turn operational data into reusable signals that downstream consumers can use for analytics, monitoring, and automated responses.\nPublishing and consuming Business Events with Eventstream in Microsoft Fabric is now generally available. Teams can identify and publish meaningful business signals from streaming data or bring existing Business Events into Eventstream for processing and routing, using the same visual experience on both sides of a shared event contract.\nPublish business signals, not every raw update\nUse Eventstream as a publisher when a business condition can be identified in incoming data. Apply visual transformations such as filtering, managing fields, and aggregation, then send the relevant output to a Business Events destination. An Event Schema Set provides the shared contract for field names and data types, helping different publishers and consumers work with consistent business context.\nFor example, a bike-sharing network continuously reports station availability. A team can filter for records with no empty docks and publish StationFullDetected with the station identifier, location, and availability details. Operations teams can use that signal to prioritize rebalancing, while analysts track recurring congestion. The benefit is a business-relevant signal that multiple teams can reuse, rather than another copy of the entire telemetry stream.\nFigure: Map streaming fields to the event schema before sending them to a Business Events destination.\nTo configure publishing, connect your source, define the transformations that identify the condition, and add a Business Events destination. Select an existing event or create one from the Eventstream canvas. Map the output fields to its schema when needed, then publish the eventstream. Native integration reduces the need to build and maintain a separate publishing client for each streaming solution.\nConsume Business Events where your team processes data\nAs a consumer, Eventstream receives Business Events from publishers such as User Data Functions, notebooks, Activator, or another eventstream. Filter and transform the events, bring them alongside existing streaming sources, and route the output to supported destinations. For example, send business signals to Eventhouse for KQL analysis and Real-Time Dashboards, or connect a stream to Activator for a configured response.\nFigure: Start an Eventstream consumer directly from a selected business event in Real-Time hub.\nYou can create the consumer without starting a separate discovery flow:\n• In Real-Time hub, open Business events and select the event you want to consume.\n• Select Add consumer > Eventstream (data processing).\n• Choose a workspace, name the eventstream, review the prepopulated connection, and select Connect.\n• Open the eventstream, configure processing and destinations, and publish your changes.\nFigure: Process Business Events alongside existing streaming data and route the stream to Activator.\nYou can also add Business Events as a source to an existing eventstream. If you select multiple events, they must belong to the same Event Schema Set. The publisher stays focused on detecting the business condition; consumer teams own how they process it. A new monitoring or analytics use case can reuse the event contract without adding consumer-specific logic to the original publisher.\nConnect operational signals to business decisions\nThe same pattern applies to sales. An application or User Data Function can validate a proposed discount and publish an approval-required event with the deal identifier, commercial value, and approval reason. An Eventstream consumer can filter and route that context into operational monitoring and analytics. This separates the decision that an approval is needed from the systems that review, visualize, or act on it; publishing an event does not approve the deal.\nExplore the business value in this sales scenario:\nWatch on YouTube: How Business Events Helps Sales Teams Close Deals While Protecting Profit Margins\nValidate one flow, then expand its value\nStart with one business condition and one running consumer. Publish a representative event and use Data preview in Real-Time hub to inspect the publisher and consumer payloads. Check the expected fields and schema version, then confirm that the event reaches its destination and that any configured response behaves as intended. Expand from that verified path to additional teams and use cases.\nWith the publisher and consumer integrations generally available, teams can build Eventstream-based Business Events workflows without creating bespoke connections for each use case. Eventstream handles processing on either side of the event contract, while Business Events provides a shared signal that teams can discover and reuse.\nGet started\n• Add a Business Events destination to Eventstream\n• Create an Eventstream consumer from Real-Time hub\n• Add Business Events to an existing eventstream\n• Preview and validate business event data\n• Explore more scenarios on our Fabric Events GitHub community page",
+    "html": "<p>Streaming data tells you what happened. A <a href=\"https://learn.microsoft.com/fabric/real-time-hub/business-events/business-events-overview\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Business Event</a> captures why it matters: a station is full, inventory needs replenishment, or a deal requires approval. With Business Events, teams can turn operational data into reusable signals that downstream consumers can use for analytics, monitoring, and automated responses.</p>\n<p><strong>Publishing and consuming Business Events with Eventstream in Microsoft Fabric is now generally available.</strong> Teams can identify and publish meaningful business signals from streaming data or bring existing Business Events into Eventstream for processing and routing, using the same visual experience on both sides of a shared event contract.</p>\n<h2>Publish business signals, not every raw update</h2>\n<p><a href=\"https://learn.microsoft.com/fabric/real-time-hub/business-events/business-events-event-stream-publisher\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Use Eventstream as a publisher</a> when a business condition can be identified in incoming data. Apply visual transformations such as filtering, managing fields, and aggregation, then send the relevant output to a Business Events destination. An Event Schema Set provides the shared contract for field names and data types, helping different publishers and consumers work with consistent business context.</p>\n<p>For example, a bike-sharing network continuously reports station availability. A team can filter for records with no empty docks and publish StationFullDetected with the station identifier, location, and availability details. Operations teams can use that signal to prioritize rebalancing, while analysts track recurring congestion. The benefit is a business-relevant signal that multiple teams can reuse, rather than another copy of the entire telemetry stream.</p>\n<em>Figure: Map streaming fields to the event schema before sending them to a Business Events destination.</em>\n<p>To configure publishing, connect your source, define the transformations that identify the condition, and add a Business Events destination. Select an existing event or create one from the Eventstream canvas. Map the output fields to its schema when needed, then publish the eventstream. Native integration reduces the need to build and maintain a separate publishing client for each streaming solution.</p>\n<h2>Consume Business Events where your team processes data</h2>\n<p>As a consumer, <a href=\"https://learn.microsoft.com/fabric/real-time-hub/create-streams-business-events\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Eventstream receives Business Events</a> from publishers such as User Data Functions, notebooks, Activator, or another eventstream. Filter and transform the events, bring them alongside existing streaming sources, and route the output to supported destinations. For example, send business signals to Eventhouse for KQL analysis and Real-Time Dashboards, or connect a stream to Activator for a configured response.</p>\n<em>Figure: Start an Eventstream consumer directly from a selected business event in Real-Time hub.</em>\n<p>You can create the consumer without starting a separate discovery flow:</p>\n<ol>\n<li>In Real-Time hub, open Business events and select the event you want to consume.</li>\n<li>Select Add consumer &gt; Eventstream (data processing).</li>\n<li>Choose a workspace, name the eventstream, review the prepopulated connection, and select Connect.</li>\n<li>Open the eventstream, configure processing and destinations, and publish your changes.</li>\n</ol>\n<em>Figure: Process Business Events alongside existing streaming data and route the stream to Activator.</em>\n<p>You can also add Business Events as a source to an existing eventstream. If you select multiple events, they must belong to the same Event Schema Set. The publisher stays focused on detecting the business condition; consumer teams own how they process it. A new monitoring or analytics use case can reuse the event contract without adding consumer-specific logic to the original publisher.</p>\n<h2>Connect operational signals to business decisions</h2>\n<p>The same pattern applies to sales. An application or User Data Function can validate a proposed discount and publish an approval-required event with the deal identifier, commercial value, and approval reason. An Eventstream consumer can filter and route that context into operational monitoring and analytics. This separates the decision that an approval is needed from the systems that review, visualize, or act on it; publishing an event does not approve the deal.</p>\n<p>Explore the business value in this sales scenario:</p>\n<p><strong>Watch on YouTube</strong>: <a href=\"https://www.youtube.com/watch?v=UWEa02fwpBU\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">How Business Events Helps Sales Teams Close Deals While Protecting Profit Margins</a></p>\n<h2>Validate one flow, then expand its value</h2>\n<p>Start with one business condition and one running consumer. Publish a representative event and use Data preview in Real-Time hub to inspect the publisher and consumer payloads. Check the expected fields and schema version, then confirm that the event reaches its destination and that any configured response behaves as intended. Expand from that verified path to additional teams and use cases.</p>\n<p>With the publisher and consumer integrations generally available, teams can build Eventstream-based Business Events workflows without creating bespoke connections for each use case. Eventstream handles processing on either side of the event contract, while Business Events provides a shared signal that teams can discover and reuse.</p>\n<h2>Get started</h2>\n<ul>\n<li><a href=\"https://learn.microsoft.com/fabric/real-time-intelligence/event-streams/add-destination-business-events\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Add a Business Events destination to Eventstream</a></li>\n<li><a href=\"https://learn.microsoft.com/fabric/real-time-hub/create-streams-business-events\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Create an Eventstream consumer from Real-Time hub</a></li>\n<li><a href=\"https://learn.microsoft.com/fabric/real-time-hub/add-source-business-events\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Add Business Events to an existing eventstream</a></li>\n<li><a href=\"https://learn.microsoft.com/fabric/real-time-hub/business-events/preview-business-event-data\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Preview and validate business event data</a></li>\n<li><a href=\"https://microsoft.github.io/fabric-events/home/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Explore more scenarios on our Fabric Events GitHub community page</a></li>\n</ul>",
+    "excerpt": "Streaming data tells you what happened. A Business Event captures why it matters: a station is full, inventory needs replenishment, or a deal requires approval. With Business Events, teams can turn operational data into reusable signals that downstream consumers can use for analytics, monitoring, and automated…",
+    "images": [],
+    "codeBlocks": [],
+    "links": [
+      {
+        "label": "Business Event",
+        "url": "https://learn.microsoft.com/fabric/real-time-hub/business-events/business-events-overview"
+      },
+      {
+        "label": "Use Eventstream as a publisher",
+        "url": "https://learn.microsoft.com/fabric/real-time-hub/business-events/business-events-event-stream-publisher"
+      },
+      {
+        "label": "Eventstream receives Business Events",
+        "url": "https://learn.microsoft.com/fabric/real-time-hub/create-streams-business-events"
+      },
+      {
+        "label": "How Business Events Helps Sales Teams Close Deals While Protecting Profit Margins",
+        "url": "https://www.youtube.com/watch?v=UWEa02fwpBU"
+      },
+      {
+        "label": "Add a Business Events destination to Eventstream",
+        "url": "https://learn.microsoft.com/fabric/real-time-intelligence/event-streams/add-destination-business-events"
+      },
+      {
+        "label": "Add Business Events to an existing eventstream",
+        "url": "https://learn.microsoft.com/fabric/real-time-hub/add-source-business-events"
+      },
+      {
+        "label": "Preview and validate business event data",
+        "url": "https://learn.microsoft.com/fabric/real-time-hub/business-events/preview-business-event-data"
+      },
+      {
+        "label": "Explore more scenarios on our Fabric Events GitHub community page",
+        "url": "https://microsoft.github.io/fabric-events/home/"
+      }
+    ]
+  },
+  "contentHash": "8676d8120dca09464349112667a02a6a4d2e0a93730ecb9e57273958056bb9bb",
+  "categories": [
+    "real-time-intelligence"
+  ],
+  "primaryCategory": "real-time-intelligence",
+  "type": "feature",
+  "stage": "ga",
+  "technologies": [],
+  "impact": {
+    "score": 64,
+    "level": "medio",
+    "transformative": false,
+    "audiences": [
+      "data-engineers",
+      "data-analysts",
+      "data-scientists",
+      "developers"
+    ],
+    "basis": "heuristic"
+  },
+  "ai": {
+    "status": "pending",
+    "attempts": 0
+  },
+  "meta": {}
+}
