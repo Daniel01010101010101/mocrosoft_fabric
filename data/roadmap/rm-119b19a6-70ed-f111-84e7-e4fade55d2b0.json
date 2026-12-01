@@ -1,0 +1,23 @@
+{
+  "id": "rm-119b19a6-70ed-f111-84e7-e4fade55d2b0",
+  "releaseItemId": "119b19a6-70ed-f111-84e7-e4fade55d2b0",
+  "product": "Administration, Governance and Security",
+  "productId": "796a0af7-2dc7-ee11-9079-000d3a3419a8",
+  "category": "admin-governance",
+  "name": "OneLake catalog – Business glossary",
+  "description": "Define governed business terms with synonyms and related terms, apply them to items and subitems (tables, columns), and connect them to Fabric IQ.",
+  "releaseType": "preview",
+  "releaseStatus": "planned",
+  "releaseDate": "Q2 2027",
+  "releaseQuarterStart": "2027-04-01T00:00:00.000Z",
+  "wave": "FY27 Q4 (Apr-June 2027)",
+  "url": "https://roadmap.fabric.microsoft.com/?product=administration%2Cgovernanceandsecurity&releaseItem=119b19a6-70ed-f111-84e7-e4fade55d2b0",
+  "contentHash": "4974b6992809f71add5e8927c95684f341c96175acaa04d9be1e093355b529ca",
+  "detectedAt": "2026-12-01T11:54:12.887Z",
+  "updatedAt": "2026-12-01T11:54:12.887Z",
+  "history": [],
+  "ai": {
+    "status": "pending",
+    "attempts": 0
+  }
+}
