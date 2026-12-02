@@ -7,15 +7,22 @@
   "name": "Fabric apps and Rayfin",
   "description": "**Fabric apps and Rayfin are becoming generally available!** Rayfin is the SDK and CLI that lets developers and AI agents build and deploy secure, data-rich applications on Microsoft Fabric.Fabric apps already provide the essentials for building enterprise applications, including a built-in SQL database, Microsoft Entra authentication, backend functions, and connections to enterprise data. With GA, we're expanding the platform with **storage, PostgreSQL databases, and Application Insights** for monitoring app performance and reliability.We're also making apps easier to govern. A new **App Admin Center in the OneLake Governance portal** gives administrators a centralized view of applications across their organization, with the ability to review and block apps when needed.Finally, we're making it easier than ever to build apps with Rayfin. We're introducing integrations with **GitHub Copilot App, Power BI Desktop, and Microsoft Copilot**, with Fabric apps providing the backend for all new apps created in Microsoft Copilot.Together, these capabilities make it possible for anyone, working with their AI agent, to go from an idea to a secure, enterprise-ready application without having to build and manage the infrastructure themselves.",
   "releaseType": "ga",
-  "releaseStatus": "planned",
+  "releaseStatus": "shipped",
   "releaseDate": "Q4 2026",
   "releaseQuarterStart": "2026-10-01T00:00:00.000Z",
   "wave": "2026 Wave 1 (Rubidium)",
   "url": "https://roadmap.fabric.microsoft.com/?product=fabricapps&releaseItem=6c82e242-97c6-f111-aaad-000d3a5983ef",
   "contentHash": "16152ee187fe4c71075337394ead8b26291a15d842b6c9e56994471006ca3be9",
   "detectedAt": "2026-12-02T02:59:28.524Z",
-  "updatedAt": "2026-12-02T02:59:28.524Z",
-  "history": [],
+  "updatedAt": "2026-12-02T15:47:44.547Z",
+  "history": [
+    {
+      "at": "2026-12-02T15:47:44.547Z",
+      "field": "releaseStatus",
+      "from": "planned",
+      "to": "shipped"
+    }
+  ],
   "ai": {
     "status": "pending",
     "attempts": 0
