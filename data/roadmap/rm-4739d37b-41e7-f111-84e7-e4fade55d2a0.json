@@ -1,0 +1,23 @@
+{
+  "id": "rm-4739d37b-41e7-f111-84e7-e4fade55d2a0",
+  "releaseItemId": "4739d37b-41e7-f111-84e7-e4fade55d2a0",
+  "product": "Fabric Developer Experiences",
+  "productId": "c6da6b3b-ded6-ee11-9079-000d3a310f67",
+  "category": "developer-apis",
+  "name": "Git Integration - New APIs",
+  "description": "Fabric Git integration - new set of APIs:- Switch & Checkout API- Undo API- Selective branching: Get & Add selective items",
+  "releaseType": "preview",
+  "releaseStatus": "planned",
+  "releaseDate": "Q1 2027",
+  "releaseQuarterStart": "2027-01-01T00:00:00.000Z",
+  "wave": "FY27 Q3 (Jan-Mar 2027)",
+  "url": "https://roadmap.fabric.microsoft.com/?product=fabricdeveloperexperiences&releaseItem=4739d37b-41e7-f111-84e7-e4fade55d2a0",
+  "contentHash": "3ceb7b3c4fd26900b7d84c990b356c4cf9e9f0259400b4b2fb8321273848c59b",
+  "detectedAt": "2026-12-02T02:59:28.524Z",
+  "updatedAt": "2026-12-02T02:59:28.524Z",
+  "history": [],
+  "ai": {
+    "status": "pending",
+    "attempts": 0
+  }
+}

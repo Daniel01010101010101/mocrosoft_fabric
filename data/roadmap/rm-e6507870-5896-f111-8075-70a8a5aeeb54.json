@@ -1,0 +1,23 @@
+{
+  "id": "rm-e6507870-5896-f111-8075-70a8a5aeeb54",
+  "releaseItemId": "e6507870-5896-f111-8075-70a8a5aeeb54",
+  "product": "Fabric apps",
+  "productId": "eb89c346-7229-f111-8341-6045bd0a8ec1",
+  "category": "admin-governance",
+  "name": "Anonymous Data Access",
+  "description": "Anonymous data access lets a Fabric App serve data to people who are not signed in.Not every app is an internal, sign-in-required tool. A product catalog, a public status board, a conference agenda, a published report, a customer-facing landing experience — these need to be readable by anyone with the link. Previously, every Fabric App required every visitor to authenticate, which made those scenarios impossible to build.This feature makes them possible, while keeping the Fabric administrator firmly in control of whether it's allowed at all.## What the customer gets- **Reach an audience that doesn't have to sign in.** Publish an app experience that anyone can open and read — no account, no login prompt, no access request.- **Tenant administrators stay in control.** A Fabric tenant setting governs whether anonymous data access is permitted at all. If an organization doesn't want any app exposing data publicly, the administrator turns it off tenant-wide.- **Not simply on or off — it supports exceptions.** The tenant switch is granular, so an administrator can disable anonymous access broadly while still permitting it for specific users or security groups. Organizations don't have to choose between blocking everyone and allowing everyone.- **Publisher accountability.** Public access is evaluated against the identity of the person who published the app, so exposure is tied to an accountable owner rather than floating free.- **Visible warning when access changes.** If the publisher's own permissions are later revoked, the app surfaces a warning rather than failing silently or continuing to serve data unnoticed.",
+  "releaseType": "ga",
+  "releaseStatus": "shipped",
+  "releaseDate": "Q3 2026",
+  "releaseQuarterStart": "2026-07-01T00:00:00.000Z",
+  "wave": "2026 Wave 1 (Rubidium)",
+  "url": "https://roadmap.fabric.microsoft.com/?product=fabricapps&releaseItem=e6507870-5896-f111-8075-70a8a5aeeb54",
+  "contentHash": "1250ad395776a8f1fd8719979056bfe685554a5f6d144d7c374c3e39464e2bd9",
+  "detectedAt": "2026-12-02T02:59:28.524Z",
+  "updatedAt": "2026-12-02T02:59:28.524Z",
+  "history": [],
+  "ai": {
+    "status": "pending",
+    "attempts": 0
+  }
+}

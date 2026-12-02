@@ -1,0 +1,23 @@
+{
+  "id": "rm-84b3f55d-5e96-f111-8075-70a8a5aeeb54",
+  "releaseItemId": "84b3f55d-5e96-f111-8075-70a8a5aeeb54",
+  "product": "Fabric apps",
+  "productId": "eb89c346-7229-f111-8341-6045bd0a8ec1",
+  "category": "platform",
+  "name": "Storage",
+  "description": "Storage gives a Fabric App a place to keep files — images, documents, attachments, exports — alongside the app's relational data.Until now, an app could model and query structured data, but anything file-shaped had to live somewhere else the builder set up and managed separately. Storage closes that loop: files become part of the app, declared in the same code-first way as data, reached through the same typed client, and deployed by the same CLI.The one-line version: **your app's files live with your app, declared in code and delivered through the same client your data uses.**## What the customer gets- **Files as a first-class part of the app.** A builder declares storage folders in code next to their data entities, using the same decorator style. Storage is part of the application definition, not separate infrastructure to provision by hand.- **A typed client for file operations.** Upload, download, list, and delete are available through the same client used for data, with the same type-safety, so folders are referenced by name and checked at build time rather than by hand-written strings.- **The same deployment workflow.** Storage configuration is generated and applied through the CLI alongside the rest of the app. There is no separate portal step to create containers.- **Real-world upload handling.** Streaming uploads, cancellation of an in-flight upload, custom metadata on stored objects, paged listing for large folders, and structured error codes for conditions like conflicts.- **Backed by OneLake in Fabric.** Deployed apps store content in OneLake, so app files land in the organization's existing Fabric data estate rather than in a separate storage account to govern.- **A local development story that matches.** Local development uses a local storage emulator behind the same abstraction, so the same app code runs locally and in Fabric.- **Relief for large front-end payloads.** Apps with large binary assets can move them into Storage instead of packing them into the deployed static content bundle, which has a size ceiling.",
+  "releaseType": "ga",
+  "releaseStatus": "shipped",
+  "releaseDate": "Q3 2026",
+  "releaseQuarterStart": "2026-07-01T00:00:00.000Z",
+  "wave": "2026 Wave 1 (Rubidium)",
+  "url": "https://roadmap.fabric.microsoft.com/?product=fabricapps&releaseItem=84b3f55d-5e96-f111-8075-70a8a5aeeb54",
+  "contentHash": "38ca19c6cc5484e07ad118070d72f27884ae5a9a908b44f47d92ca9cab45d295",
+  "detectedAt": "2026-12-02T02:59:28.524Z",
+  "updatedAt": "2026-12-02T02:59:28.524Z",
+  "history": [],
+  "ai": {
+    "status": "pending",
+    "attempts": 0
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "rm-1815358b-2a70-f111-ab0d-000d3a5b007c",
+  "releaseItemId": "1815358b-2a70-f111-ab0d-000d3a5b007c",
+  "product": "Fabric apps",
+  "productId": "eb89c346-7229-f111-8341-6045bd0a8ec1",
+  "category": "developer-apis",
+  "name": "Functions",
+  "description": "Functions let a developer add server-side logic to a Fabric App without standing up or managing any infrastructure.Some app logic can't safely run in the browser — charging a payment, calling a partner API with a private key, enforcing a business rule that a user must not be able to bypass, or running a multi-step operation that has to complete reliably. Traditionally that means provisioning servers or a separate compute service, wiring up authentication between it and the app, and operating it.Functions remove that. The developer writes the logic as an ordinary function alongside the rest of the app, and the platform hosts, secures, and scales it.## What the customer gets- **Server-side logic with no infrastructure.** No servers, containers, or scaling rules to configure. Write the function, deploy the app, it runs.- **Written in the same language as the app.** Functions are authored in TypeScript, so front-end and back-end code share one language, one toolchain, and one project.- **Secured by default.** Every function call is authenticated through the app's existing identity and permission model. There is no separate, unprotected endpoint to lock down.- **Automatically callable from the app.** The developer gets typed, ready-to-call access from the app's code, so calling a function is as simple as calling any other function. Mistakes surface while building rather than in production.- **Access to the app's data.** Functions can read and write the app's own data and connected Fabric data, so business logic can live next to the data it operates on.- **Deployed with the rest of the app.** Functions version and ship alongside the app — no separate deployment pipeline to run or keep in sync.## Secret storeMost real server-side logic needs credentials — a payment provider key, an email service key, a partner API token. Secret store is how a Fabric App holds those safely.- **Secrets never live in source code.** The developer declares which secrets the app needs; the values are supplied separately and never committed to a repository.- **Encrypted at rest, isolated per workspace.** Secrets are encrypted with a key scoped to the workspace, so one workspace's secrets are cryptographically separated from another's.- **Write-only by design.** Secrets can be created, updated, and deleted, and their names listed — but a stored value cannot be read back out through the management interface, by anyone. This holds even for the person who set it.- **Available to function code at runtime.** The platform makes declared secret values available inside the function when it runs, so the developer uses the credential without ever handling the stored value directly.- **Managed in the portal or from the command line.** Values can be set in the Fabric portal, or supplied from a local ignored environment file at deploy time.",
+  "releaseType": "ga",
+  "releaseStatus": "shipped",
+  "releaseDate": "Q3 2026",
+  "releaseQuarterStart": "2026-07-01T00:00:00.000Z",
+  "wave": "2026 Wave 1 (Rubidium)",
+  "url": "https://roadmap.fabric.microsoft.com/?product=fabricapps&releaseItem=1815358b-2a70-f111-ab0d-000d3a5b007c",
+  "contentHash": "b0f7bc8636f42978a5d9c515152db341d45a41c654083881a166e5fcb78f1386",
+  "detectedAt": "2026-12-02T02:59:28.524Z",
+  "updatedAt": "2026-12-02T02:59:28.524Z",
+  "history": [],
+  "ai": {
+    "status": "pending",
+    "attempts": 0
+  }
+}
