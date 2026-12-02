@@ -8,14 +8,21 @@
   "description": "**Business Events Selection from Notebook to Create Dynamic Publishing Code****Overview**Enable users to select Business Events directly from within Notebooks and automatically generate publishing code—bridging schema discovery with code-first development in a seamless, guided workflow.**Key Capabilities*** Inline Business Events Selection in Notebook: Browse and select Business Events schemas directly from within the Notebook environment, without switching context.* Dynamic Code Generation: Automatically generate publishing code based on the selected Business Event schema—reducing manual setup and errors.* Schema-Driven Development Experience: Ensure generated code aligns with standardized Business Event definitions, enforcing consistency across publishers.* Pre-configured Publishing Logic: Provide ready-to-run code templates for emitting Business Events, including connection setup and payload structure.* Seamless Edit-and-Run Workflow: Allow users to customize, test, and execute event publishing logic interactively within the Notebook.",
   "releaseType": "ga",
   "releaseStatus": "planned",
-  "releaseDate": "Q4 2026",
-  "releaseQuarterStart": "2026-10-01T00:00:00.000Z",
+  "releaseDate": "Q1 2027",
+  "releaseQuarterStart": "2027-01-01T00:00:00.000Z",
   "wave": "2026 Wave 1 (Rubidium)",
   "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence&releaseItem=766d62fa-d63d-f111-88b5-6045bd0a8ec1",
   "contentHash": "7dbf20204b9a37fc6cd7782d613ef3620f929660b2facedacc1a85b3213378fb",
   "detectedAt": "2026-11-12T23:36:30.708Z",
-  "updatedAt": "2026-11-14T04:42:26.431Z",
-  "history": [],
+  "updatedAt": "2026-12-02T18:16:00.886Z",
+  "history": [
+    {
+      "at": "2026-12-02T18:16:00.886Z",
+      "field": "releaseDate",
+      "from": "Q4 2026",
+      "to": "Q1 2027"
+    }
+  ],
   "ai": {
     "status": "done",
     "sourceHash": "7dbf20204b9a37fc6cd7782d613ef3620f929660b2facedacc1a85b3213378fb",
