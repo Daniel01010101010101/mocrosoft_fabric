@@ -1,0 +1,105 @@
+{
+  "id": "cm-5446933",
+  "kind": "blog",
+  "source": "fabric-blog",
+  "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/New-metadata-sync-on-SQL-analytics-endpoint-Generally-Available/ba-p/5446933",
+  "docsUrl": "https://learn.microsoft.com/fabric/data-engineering/sql-analytics-endpoint-metadata-sync",
+  "title": "New metadata sync on SQL analytics endpoint (Generally Available)",
+  "author": "prl",
+  "originalLanguage": "en",
+  "languageConfidence": 0.98,
+  "publishedAt": "2026-12-03T17:00:00.000Z",
+  "datePrecision": "exact",
+  "detectedAt": "2026-12-03T18:30:55.154Z",
+  "updatedAt": "2026-12-03T18:30:55.154Z",
+  "relatedSources": [],
+  "relatedIds": [],
+  "content": {
+    "text": "New metadata sync for the SQL analytics endpoint is now generally available in Microsoft Fabric. When data lands in a lakehouse table, new metadata sync makes it queryable with T-SQL within seconds. It also checks freshness when a query arrives, so reads right after a load don't wait for the next background cycle.\nFor you, that means fewer pipeline steps that exist only to refresh metadata, and fewer reports that show yesterday's numbers after today's load finished. New metadata sync is part of the updates announced in Fabric Data Warehouse at Ignite: Built for AI-era analytics.\nMetadata sync capabilities\nEvery lakehouse and mirrored database in Fabric includes a SQL analytics endpoint. Each Delta table appears as a SQL table that you can query with T-SQL, without copying data. Because mirrored data also lands in OneLake as Delta tables, the same sync process keeps mirrored databases queryable.\nMetadata sync keeps that SQL view current. It discovers new and dropped tables, picks up inserts, updates, and deletes, and applies schema changes such as new columns. To learn how it works, refer to the SQL analytics endpoint metadata sync documentation.\nHow new metadata sync keeps data current\nNew metadata sync changes how the endpoint tracks changes:\n• Catalog built from Delta logs: An external tables-based architecture reads Delta transaction logs to build the SQL catalog.\n• Schema and data tracked separately: The endpoint detects schema changes and data changes independently and refreshes each one on its own path.\n• Periodic background refresh: A background process checks tables for new data at regular intervals.\n• Refresh at query time: When a query arrives and a table isn't fresh, the endpoint refreshes that table's data on demand.\nA closer look at metadata sync during data loads\nConsider a pipeline that appends the morning's orders to a fact_sales Delta table:\n• The pipeline commits new rows, and the Delta log records the change.\n• The background refresh detects the new log entries and updates the table, typically within seconds.\n• If a report queries fact_sales before that refresh runs, the endpoint sees that the table is stale and refreshes it first.\nIn both cases, the report reads the new rows, and the pipeline doesn't need its own refresh step.\nThe following figure shows how a change in a lakehouse table reaches a SQL query with new metadata sync.\nFigure: How a lakehouse change reaches a SQL query with new metadata sync.\nNew SQL analytics endpoints use new metadata sync by default\nNew workspaces have new metadata sync turned on by default. New SQL analytics endpoints that you create in existing workspaces also use new metadata sync.\nTo review the setting, open Workspace settings, expand Data Warehouse, and select New metadata sync.\nFigure: The New metadata sync setting in Workspace settings.\nThe workspace setting applies to endpoints that you create. It doesn't change existing endpoints, which stay on legacy metadata sync until you upgrade them.\nRemove routine refresh steps from your pipelines\nMany teams end each load with a call to the Refresh SQL analytics endpoint metadata REST API. For tables on new metadata sync, you no longer need that routine call. New metadata sync handles freshness automatically.\nSome steps still benefit from an explicit refresh, such as a downstream job that must start the moment a table changes. For data-only changes, refresh one table with T-SQL:\nEXEC sys.sp_dw_refresh_ext_table \"dbo.fact_sales\";\nThis stored procedure requires new metadata sync. For schema changes, such as new tables or columns, use the REST API instead. Its tables parameter limits the refresh to the tables that changed. For details, refer to the sys.sp_dw_refresh_ext_table documentation.\nCheck when each table last synced\nNew metadata sync reports sync status for each table through a dynamic management view (DMV). Query sys.dm_db_external_tables_log_status to see the last update time, the Delta log and checkpoint versions processed, and whether the last attempt was blocked:\nSELECT object_id,\nlast_update_time_utc,\nlatest_log_version,\nlatest_checkpoint_version,\nis_blocked\nFROM sys.dm_db_external_tables_log_status\nORDER BY last_update_time_utc;\nRows where is_blocked is 1 point to tables to investigate. Because the DMV is a T-SQL view, you can add it to existing monitoring queries and alerts. For column definitions and permissions, refer to the sys.dm_db_external_tables_log_status documentation.\nKeep Delta tables healthy for faster sync\nSync time also depends on the Delta tables themselves. Tables with many small files, or many commits since the last checkpoint, can take longer to process.\nSchedule regular table maintenance to compact small files and remove unreferenced ones and keep checkpoints current. For recommended settings, refer to the Lakehouse table maintenance documentation.\nQuery more data types and past versions\nNew metadata sync also enables SQL features that depend on the new architecture:\n• varchar(max) columns: Long strings, such as JSON documents, logs, and descriptions, are available without 8 KB truncation.\n• Time travel support on new metadata sync. Query a table as it existed at an earlier time. Add OPTION (FOR TIMESTAMP AS OF '<timestamp>') to a SELECT statement.\nTo learn more, refer to the Time travel in Microsoft Fabric documentation.\nUpgrade your existing SQL analytics endpoints\nExisting SQL analytics endpoints stay on legacy metadata sync until you choose to upgrade. An on-demand upgrade path, in preview, lets you check each endpoint's version, assess its tables, and upgrade on your schedule.\nThe upgrade converts each table individually, so plan to confirm every table after the upgrade, not only the endpoint status. For a step-by-step playbook, refer to Upgrade existing SQL analytics endpoints to new metadata sync.\nNext steps\n• Learn how sync works in SQL analytics endpoint metadata sync.\n• Plan your upgrade with Upgrade existing SQL analytics endpoints to new metadata sync.\n• Tune Delta tables for faster sync with SQL analytics endpoint performance considerations.\n• Share feature requests on Fabric Ideas.\n• Ask questions in the Microsoft Fabric Community.",
+    "html": "<p>New metadata sync for the SQL analytics endpoint is now generally available in Microsoft Fabric. When data lands in a lakehouse table, new metadata sync makes it queryable with T-SQL within seconds. It also checks freshness when a query arrives, so reads right after a load don't wait for the next background cycle.</p>\n<p>For you, that means fewer pipeline steps that exist only to refresh metadata, and fewer reports that show yesterday's numbers after today's load finished. New metadata sync is part of the updates announced in <a href=\"https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/fabric-data-warehouse-at-ignite-built-for-ai-era-analytics/5414274\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Fabric Data Warehouse at Ignite: Built for AI-era analytics</a>.</p>\n<h2>Metadata sync capabilities</h2>\n<p>Every lakehouse and mirrored database in Fabric includes a SQL analytics endpoint. Each Delta table appears as a SQL table that you can query with T-SQL, without copying data. Because mirrored data also lands in OneLake as Delta tables, the same sync process keeps mirrored databases queryable.</p>\n<p>Metadata sync keeps that SQL view current. It discovers new and dropped tables, picks up inserts, updates, and deletes, and applies schema changes such as new columns. To learn how it works, refer to the <a href=\"https://learn.microsoft.com/fabric/data-engineering/sql-analytics-endpoint-metadata-sync\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">SQL analytics endpoint metadata sync</a> documentation. </p>\n<h2>How new metadata sync keeps data current</h2>\n<p>New metadata sync changes how the endpoint tracks changes:</p>\n<ul>\n<li><strong>Catalog built from Delta logs:</strong> An external tables-based architecture reads Delta transaction logs to build the SQL catalog.</li>\n<li><strong>Schema and data tracked separately:</strong> The endpoint detects schema changes and data changes independently and refreshes each one on its own path.</li>\n<li><strong>Periodic background refresh:</strong> A background process checks tables for new data at regular intervals.</li>\n<li><strong>Refresh at query time:</strong> When a query arrives and a table isn't fresh, the endpoint refreshes that table's data on demand.</li>\n</ul>\n<h2>A closer look at metadata sync during data loads</h2>\n<p>Consider a pipeline that appends the morning's orders to a fact_sales Delta table:</p>\n<ol>\n<li>The pipeline commits new rows, and the Delta log records the change.</li>\n<li>The background refresh detects the new log entries and updates the table, typically within seconds.</li>\n<li>If a report queries fact_sales before that refresh runs, the endpoint sees that the table is stale and refreshes it first.</li>\n</ol>\n<p>In both cases, the report reads the new rows, and the pipeline doesn't need its own refresh step.</p>\n<p>The following figure shows how a change in a lakehouse table reaches a SQL query with new metadata sync.</p>\n<p> </p>\n<em>Figure: How a lakehouse change reaches a SQL query with new metadata sync.</em>\n<h2>New SQL analytics endpoints use new metadata sync by default</h2>\n<p>New workspaces have new metadata sync turned on by default. New SQL analytics endpoints that you create in existing workspaces also use new metadata sync.</p>\n<p>To review the setting, open <strong>Workspace settings</strong>, expand <strong>Data Warehouse</strong>, and select <strong>New metadata sync</strong>.</p>\n<p> </p>\n<em>Figure: The New metadata sync setting in Workspace settings.</em>\n<p>The workspace setting applies to endpoints that you create. It doesn't change existing endpoints, which stay on legacy metadata sync until you upgrade them.</p>\n<h2>Remove routine refresh steps from your pipelines</h2>\n<p>Many teams end each load with a call to the <a href=\"https://learn.microsoft.com/rest/api/fabric/sqlendpoint/items/refresh-sql-endpoint-metadata\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Refresh SQL analytics endpoint metadata REST API</a>. For tables on new metadata sync, you no longer need that routine call. New metadata sync handles freshness automatically.</p>\n<p>Some steps still benefit from an explicit refresh, such as a downstream job that must start the moment a table changes. For data-only changes, refresh one table with T-SQL:</p>\n<pre class=\"language-\">EXEC sys.sp_dw_refresh_ext_table \"dbo.fact_sales\";</pre>\n<p>This stored procedure requires new metadata sync. For schema changes, such as new tables or columns, use the REST API instead. Its tables parameter limits the refresh to the tables that changed. For details, refer to the <a href=\"https://learn.microsoft.com/sql/relational-databases/system-stored-procedures/sp-dw-refresh-ext-table-transact-sql?view=fabric\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">sys.sp_dw_refresh_ext_table</a> documentation.</p>\n<h2>Check when each table last synced</h2>\n<p>New metadata sync reports sync status for each table through a dynamic management view (DMV). Query sys.dm_db_external_tables_log_status to see the last update time, the Delta log and checkpoint versions processed, and whether the last attempt was blocked:</p>\n<pre class=\"language-\">SELECT object_id,\n       last_update_time_utc,\n       latest_log_version,\n       latest_checkpoint_version,\n       is_blocked\nFROM sys.dm_db_external_tables_log_status\nORDER BY last_update_time_utc;</pre>\n<p>Rows where is_blocked is 1 point to tables to investigate. Because the DMV is a T-SQL view, you can add it to existing monitoring queries and alerts. For column definitions and permissions, refer to the <a href=\"https://learn.microsoft.com/sql/relational-databases/system-dynamic-management-views/sys-dm-db-external-tables-log-status-transact-sql?view=fabric\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">sys.dm_db_external_tables_log_status</a> documentation.</p>\n<h2>Keep Delta tables healthy for faster sync</h2>\n<p>Sync time also depends on the Delta tables themselves. Tables with many small files, or many commits since the last checkpoint, can take longer to process.</p>\n<p>Schedule regular table maintenance to compact small files and remove unreferenced ones and keep checkpoints current. For recommended settings, refer to the <a href=\"https://learn.microsoft.com/fabric/data-engineering/lakehouse-table-maintenance\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Lakehouse table maintenance</a> documentation.</p>\n<h2>Query more data types and past versions</h2>\n<p>New metadata sync also enables SQL features that depend on the new architecture:</p>\n<ul>\n<li><strong>varchar(max) columns:</strong> Long strings, such as JSON documents, logs, and descriptions, are available without 8 KB truncation.</li>\n<li><strong>Time travel support on new metadata sync.</strong> Query a table as it existed at an earlier time. Add OPTION (FOR TIMESTAMP AS OF '&lt;timestamp&gt;') to a SELECT statement.</li>\n</ul>\n<p>To learn more, refer to the <a href=\"https://learn.microsoft.com/fabric/data-warehouse/time-travel\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Time travel in Microsoft Fabric</a> documentation.</p>\n<h2>Upgrade your existing SQL analytics endpoints</h2>\n<p>Existing SQL analytics endpoints stay on legacy metadata sync until you choose to upgrade. An on-demand upgrade path, in preview, lets you check each endpoint's version, assess its tables, and upgrade on your schedule.</p>\n<p>The upgrade converts each table individually, so plan to confirm every table after the upgrade, not only the endpoint status. For a step-by-step playbook, refer to <a href=\"https://aka.ms/UpgradeToNewMetadataSync\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Upgrade existing SQL analytics endpoints to new metadata sync</a>.</p>\n<h2>Next steps</h2>\n<ul>\n<li>Learn how sync works in <a href=\"https://learn.microsoft.com/fabric/data-engineering/sql-analytics-endpoint-metadata-sync\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">SQL analytics endpoint metadata sync</a>.</li>\n<li>Plan your upgrade with <a href=\"https://aka.ms/UpgradeToNewMetadataSync\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Upgrade existing SQL analytics endpoints to new metadata sync</a>.</li>\n<li>Tune Delta tables for faster sync with <a href=\"https://learn.microsoft.com/fabric/data-engineering/sql-analytics-endpoint-performance\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">SQL analytics endpoint performance considerations</a>.</li>\n<li>Share feature requests on <a href=\"https://ideas.fabric.microsoft.com/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Fabric Ideas</a>.</li>\n<li>Ask questions in the <a href=\"https://community.fabric.microsoft.com/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Microsoft Fabric Community</a>.</li>\n</ul>",
+    "excerpt": "New metadata sync for the SQL analytics endpoint is now generally available in Microsoft Fabric. When data lands in a lakehouse table, new metadata sync makes it queryable with T-SQL within seconds. It also checks freshness when a query arrives, so reads right after a load don't wait for the next background cycle. For…",
+    "images": [],
+    "codeBlocks": [
+      {
+        "language": "",
+        "code": "EXEC sys.sp_dw_refresh_ext_table \"dbo.fact_sales\";"
+      },
+      {
+        "language": "",
+        "code": "SELECT object_id,\n       last_update_time_utc,\n       latest_log_version,\n       latest_checkpoint_version,\n       is_blocked\nFROM sys.dm_db_external_tables_log_status\nORDER BY last_update_time_utc;"
+      }
+    ],
+    "links": [
+      {
+        "label": "Fabric Data Warehouse at Ignite: Built for AI-era analytics",
+        "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/fabric-data-warehouse-at-ignite-built-for-ai-era-analytics/5414274"
+      },
+      {
+        "label": "SQL analytics endpoint metadata sync",
+        "url": "https://learn.microsoft.com/fabric/data-engineering/sql-analytics-endpoint-metadata-sync"
+      },
+      {
+        "label": "Refresh SQL analytics endpoint metadata REST API",
+        "url": "https://learn.microsoft.com/rest/api/fabric/sqlendpoint/items/refresh-sql-endpoint-metadata"
+      },
+      {
+        "label": "sys.sp_dw_refresh_ext_table",
+        "url": "https://learn.microsoft.com/sql/relational-databases/system-stored-procedures/sp-dw-refresh-ext-table-transact-sql?view=fabric"
+      },
+      {
+        "label": "sys.dm_db_external_tables_log_status",
+        "url": "https://learn.microsoft.com/sql/relational-databases/system-dynamic-management-views/sys-dm-db-external-tables-log-status-transact-sql?view=fabric"
+      },
+      {
+        "label": "Lakehouse table maintenance",
+        "url": "https://learn.microsoft.com/fabric/data-engineering/lakehouse-table-maintenance"
+      },
+      {
+        "label": "Time travel in Microsoft Fabric",
+        "url": "https://learn.microsoft.com/fabric/data-warehouse/time-travel"
+      },
+      {
+        "label": "Upgrade existing SQL analytics endpoints to new metadata sync",
+        "url": "https://aka.ms/UpgradeToNewMetadataSync"
+      },
+      {
+        "label": "SQL analytics endpoint performance considerations",
+        "url": "https://learn.microsoft.com/fabric/data-engineering/sql-analytics-endpoint-performance"
+      },
+      {
+        "label": "Fabric Ideas",
+        "url": "https://ideas.fabric.microsoft.com/"
+      },
+      {
+        "label": "Microsoft Fabric Community",
+        "url": "https://community.fabric.microsoft.com/"
+      }
+    ]
+  },
+  "contentHash": "4e84f76246bb23baa110ff0c809d3411c10cb27c75af1ae5f6b480f1bc93c137",
+  "categories": [
+    "data-warehouse",
+    "data-engineering"
+  ],
+  "primaryCategory": "data-warehouse",
+  "type": "feature",
+  "stage": "ga",
+  "technologies": [],
+  "impact": {
+    "score": 67,
+    "level": "medio",
+    "transformative": false,
+    "audiences": [
+      "data-engineers",
+      "data-analysts",
+      "developers",
+      "architects"
+    ],
+    "basis": "heuristic"
+  },
+  "ai": {
+    "status": "pending",
+    "attempts": 0
+  },
+  "meta": {}
+}

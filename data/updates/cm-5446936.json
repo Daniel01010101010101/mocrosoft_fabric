@@ -1,0 +1,92 @@
+{
+  "id": "cm-5446936",
+  "kind": "blog",
+  "source": "fabric-blog",
+  "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Upgrade-existing-SQL-analytics-endpoints-with-the-new-metadata/ba-p/5446936",
+  "docsUrl": "https://learn.microsoft.com/rest/api/fabric/sqlendpoint/items/get-sql-endpoint-metadata-sync-migration-status",
+  "title": "Upgrade existing SQL analytics endpoints with the new metadata sync upgrade APIs (Preview)",
+  "author": "prl",
+  "originalLanguage": "en",
+  "languageConfidence": 1,
+  "publishedAt": "2026-12-03T18:00:00.000Z",
+  "datePrecision": "exact",
+  "detectedAt": "2026-12-03T18:30:55.154Z",
+  "updatedAt": "2026-12-03T18:30:55.154Z",
+  "relatedSources": [],
+  "relatedIds": [],
+  "content": {
+    "text": "You can now upgrade existing SQL analytics endpoints to new metadata sync. New metadata sync is generally available, and new SQL analytics endpoints already use it by default. With the upgrade path, the endpoints behind your existing reports, notebooks, and apps can move to new metadata sync too.\nYou choose when each endpoint upgrades. A read-only assessment shows which tables are ready before anything changes, and the upgrade reports a result for every table. To learn what new metadata sync changes, refer to the New metadata sync on SQL analytics endpoint (Generally Available)documentation.\nWhy upgrade your existing endpoints\nExisting endpoints often serve your most important workloads. After an upgrade, they work the same way as new endpoints:\n• Data visible within seconds: New lakehouse data becomes queryable within seconds of landing.\n• Refresh at query time: When a query reads a table that isn't fresh, the endpoint refreshes it first.\n• Fewer pipeline steps: Tables on new metadata sync don't need routine calls to the metadata refresh API.\n• Sync status for each table: A dynamic management view (DMV) shows when each table last synced and whether it's blocked.\n• More SQL capabilities: You can query full varchar(max) columns, read tables with V2 checkpoints, and use time travel on the SQL analytics endpoint.\nHow the upgrade path works\nThe upgrade path has four parts: check the version, assess readiness, upgrade, and verify every table.\nFigure: How the upgrade path moves an existing SQL analytics endpoint to new metadata sync.\nYou can check an endpoint's version in the Fabric portal. The assessment and the upgrade run through three new REST APIs, in preview:\nStepREST APIRequest\nCheck the versionGet SQL Endpoint Metadata Sync Migration StatusGET .../metadataSyncMigrationStatus\nAssess readinessPreflight Sql Endpoint Metadata Sync UpgradePOST .../preflightMetadataSyncUpgrade\nUpgradeUpgrade Sql Endpoint Metadata SyncPOST .../upgradeMetadataSync\nFind endpoints on legacy metadata sync\nThe workspace New metadata sync setting applies only to endpoints that you create. A workspace can hold endpoints on both versions, so check each existing endpoint.\nIn the Fabric portal, open the SQL analytics endpoint and open the item details from the header. Metadata sync shows Legacy when the endpoint uses legacy metadata sync (V1).\nFigure: Item details for a SQL analytics endpoint on legacy metadata sync.\nTo check many endpoints at once, use the status API. It returns the endpoint's sync version, any upgrade in progress, the result of the last attempt, and any tables that failed to upgrade.\nAssess readiness before anything changes\nThe preflight assessment evaluates every table in the endpoint without modifying it. It reports how many tables it evaluated, how many are eligible, and any blockers. Each blocker names the table and a corrective action.\nThe assessment is also a chance to review the table inventory in your SQL analytics endpoint. Use it to fix broken paths and shortcuts, and to find tables that aren't syncing to SQL, even on legacy metadata sync.\nCommon findings include:\n• Tables that use multi-part checkpoints.\n• Tables with more than 1,000 commits since the last checkpoint.\n• Tables that use column mapping by ID.\nFix the reported issues and then run the assessment again to confirm that the endpoint is ready. For guidance on each finding, refer to the Run the upgrade assessment documentation.\nUpgrade on your schedule\nNothing upgrades until you start it. When the assessment is clean, call the upgrade API during a planned maintenance window. Unlike the assessment, the upgrade changes individual tables, so treat it as a maintenance activity.\nThe upgrade runs as a long-running operation that you can track to completion. If the endpoint is busy with another operation, the API returns a LockConflict error, so send one request per endpoint at a time.\nGet a result for every table\nEach table upgrades independently. A problem with one table doesn't stop the others, and the result tells you where every table stands:\nResultEndpoint versionWhat it means\nSucceededV2Every table that needed conversion moved to new metadata sync.\nPartiallySucceededV2Some tables moved. The rest stay on legacy metadata sync and don't sync automatically.\nFailedV1No table converted, and the endpoint stays on legacy metadata sync.\nTo finish a partial upgrade, fix the reported errors and send the same upgrade request again. Later attempts upgrade only the tables that still need it. Tables already on new metadata sync stay as they are.\nAfter the upgrade, monitor sync health with the sys.dm_db_external_tables_log_status DMV. It shows each table's last update time, the Delta log and checkpoint versions processed, and whether the last attempt was blocked.\nSimplify pipelines after the upgrade\nOnce your tables are on new metadata sync, you can remove routine calls to the Refresh SQL analytics endpoint metadata REST API from your pipelines. New metadata sync keeps those tables current.\nIf a step still needs an explicit refresh, keep it narrow. Use the REST API's tables parameter for schema changes, or the sys.sp_dw_refresh_ext_table stored procedure to refresh one table's data. Then run the pipeline end to end and confirm that your reports show current data.\nNext steps\n• Upgrade existing SQL analytics endpoints to new metadata sync.\n• Learn what new metadata sync changes in New metadata sync on SQL analytics endpoint (Generally Available).\n• Review the Upgrade SQL Endpoint Metadata Sync API reference.\n• Share feedback on the preview in the Microsoft Fabric Community.\n• Share feature requests on Fabric Ideas.",
+    "html": "<p>You can now upgrade existing SQL analytics endpoints to new metadata sync. New metadata sync is generally available, and new SQL analytics endpoints already use it by default. With the upgrade path, the endpoints behind your existing reports, notebooks, and apps can move to new metadata sync too.</p>\n<p>You choose when each endpoint upgrades. A read-only assessment shows which tables are ready before anything changes, and the upgrade reports a result for every table. To learn what new metadata sync changes, refer to the <a href=\"https://aka.ms/FabricNewMetadataSyncGABlog\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">New metadata sync on SQL analytics endpoint (Generally Available)</a>documentation.</p>\n<h2>Why upgrade your existing endpoints</h2>\n<p>Existing endpoints often serve your most important workloads. After an upgrade, they work the same way as new endpoints:</p>\n<ul>\n<li><strong>Data visible w</strong><strong>ithin seconds</strong><strong>:</strong> New lakehouse data becomes queryable within seconds of landing.</li>\n<li><strong>Refresh at query time</strong><strong>:</strong> When a query reads a table that isn't fresh, the endpoint refreshes it first.</li>\n<li><strong>Fewer pipeline steps</strong><strong>:</strong> Tables on new metadata sync don't need routine calls to the metadata refresh API.</li>\n<li><strong>Sync status for each table</strong><strong>:</strong> A dynamic management view (DMV) shows when each table last synced and whether it's blocked.</li>\n<li><strong>More SQL capabilities:</strong> You can query full varchar(max) columns, read tables with V2 checkpoints, and use time travel on the SQL analytics endpoint.</li>\n</ul>\n<h2>How the upgrade path works</h2>\n<p>The upgrade path has four parts: check the version, assess readiness, upgrade, and verify every table.</p>\n<em>Figure: How the upgrade path moves an existing SQL analytics endpoint to new metadata sync.</em>\n<p>You can check an endpoint's version in the Fabric portal. The assessment and the upgrade run through three new REST APIs, in preview:</p>\n<table><tbody><tr><td><strong>Step</strong></td><td><strong>REST API</strong></td><td><strong>Request</strong></td></tr><tr><td>Check the version</td><td><a href=\"https://learn.microsoft.com/rest/api/fabric/sqlendpoint/items/get-sql-endpoint-metadata-sync-migration-status\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Get SQL Endpoint Metadata Sync Migration Status</a></td><td><span>GET .../metadataSyncMigrationStatus</span></td></tr><tr><td>Assess readiness</td><td><a href=\"https://learn.microsoft.com/rest/api/fabric/sqlendpoint/items/preflight-sql-endpoint-metadata-sync-upgrade\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Preflight Sql Endpoint Metadata Sync Upgrade</a></td><td><span>POST .../preflightMetadataSyncUpgrade</span></td></tr><tr><td>Upgrade</td><td><a href=\"https://learn.microsoft.com/rest/api/fabric/sqlendpoint/items/upgrade-sql-endpoint-metadata-sync\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Upgrade Sql Endpoint Metadata Sync</a></td><td><span>POST .../upgradeMetadataSync</span></td></tr></tbody></table>\n<h2>Find endpoints on legacy metadata sync</h2>\n<p>The workspace <strong>New</strong><strong> metadata sync</strong> setting applies only to endpoints that you create. A workspace can hold endpoints on both versions, so check each existing endpoint.</p>\n<p>In the Fabric portal, open the SQL analytics endpoint and open the item details from the header. <strong>Metadata sync</strong> shows <strong>Legacy</strong> when the endpoint uses legacy metadata sync (V1).</p>\n<em>Figure: Item details for a SQL analytics endpoint on l</em><em>egacy metadata sync.</em>\n<p>To check many endpoints at once, use the status API. It returns the endpoint's sync version, any upgrade in progress, the result of the last attempt, and any tables that failed to upgrade.</p>\n<h2>Assess readiness before anything changes</h2>\n<p>The preflight assessment evaluates every table in the endpoint without modifying it. It reports how many tables it evaluated, how many are eligible, and any blockers. Each blocker names the table and a corrective action.</p>\n<p>The assessment is also a chance to review the table inventory in your SQL analytics endpoint. Use it to fix broken paths and shortcuts, and to find tables that aren't syncing to SQL, even on legacy metadata sync.</p>\n<p>Common findings include:</p>\n<ul>\n<li>Tables that use multi-part checkpoints.</li>\n<li>Tables with more than 1,000 commits since the last checkpoint.</li>\n<li>Tables that use column mapping by ID.</li>\n</ul>\n<p>Fix the reported issues and then run the assessment again to confirm that the endpoint is ready. For guidance on each finding, refer to the <a href=\"https://learn.microsoft.com/fabric/data-engineering/sql-analytics-endpoint-metadata-sync\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Run the upgrade assessment</a> documentation.</p>\n<h2>Upgrade on your schedule</h2>\n<p>Nothing upgrades until you start it. When the assessment is clean, call the upgrade API during a planned maintenance window. Unlike the assessment, the upgrade changes individual tables, so treat it as a maintenance activity.</p>\n<p>The upgrade runs as a <a href=\"https://learn.microsoft.com/rest/api/fabric/articles/long-running-operation\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">long-running operation</a> that you can track to completion. If the endpoint is busy with another operation, the API returns a <span>LockConflict</span> error, so send one request per endpoint at a time.</p>\n<h2>Get a result for every table</h2>\n<p>Each table upgrades independently. A problem with one table doesn't stop the others, and the result tells you where every table stands:</p>\n<table><tbody><tr><td><strong>Result</strong></td><td><strong>Endpoint version</strong></td><td><strong>What it means</strong></td></tr><tr><td><span>Succeeded</span></td><td>V2</td><td>Every table that needed conversion moved to new metadata sync.</td></tr><tr><td><span>PartiallySucceeded</span></td><td>V2</td><td>Some tables moved. The rest stay on legacy metadata sync and don't sync automatically.</td></tr><tr><td><span>Failed</span></td><td>V1</td><td>No table converted, and the endpoint stays on legacy metadata sync.</td></tr></tbody></table>\n<p>To finish a partial upgrade, fix the reported errors and send the same upgrade request again. Later attempts upgrade only the tables that still need it. Tables already on new metadata sync stay as they are.</p>\n<p>After the upgrade, monitor sync health with the <a href=\"https://learn.microsoft.com/sql/relational-databases/system-dynamic-management-views/sys-dm-db-external-tables-log-status-transact-sql?view=fabric\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><span>sys.dm_db_external_tables_log_status</span></a> DMV. It shows each table's last update time, the Delta log and checkpoint versions processed, and whether the last attempt was blocked.</p>\n<h2>Simplify pipelines after the upgrade</h2>\n<p>Once your tables are on new metadata sync, you can remove routine calls to the <a href=\"https://learn.microsoft.com/rest/api/fabric/sqlendpoint/items/refresh-sql-endpoint-metadata\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><span>Refresh SQL analytics endpoint metadata REST API</span></a> from your pipelines. New metadata sync keeps those tables current.</p>\n<p>If a step still needs an explicit refresh, keep it narrow. Use the REST API's <span>tables</span> parameter for schema changes, or the <span>sys.sp_dw_refresh_ext_table</span> stored procedure to refresh one table's data. Then run the pipeline end to end and confirm that your reports show current data.</p>\n<h2>Next steps</h2>\n<ul>\n<li><a href=\"https://learn.microsoft.com/fabric/data-engineering/sql-analytics-endpoint-metadata-sync\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Upgrade existing SQL analytics endpoints to new metadata sync</a>.</li>\n<li>Learn what new metadata sync changes in <a href=\"https://aka.ms/FabricNewMetadataSyncGABlog\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">New metadata sync on SQL analytics endpoint (Generally Available)</a>.</li>\n<li>Review the <a href=\"https://learn.microsoft.com/rest/api/fabric/sqlendpoint/items/upgrade-sql-endpoint-metadata-sync\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Upgrade SQL Endpoint Metadata Sync</a> API reference.</li>\n<li>Share feedback on the preview in the <a href=\"https://community.fabric.microsoft.com/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Microsoft Fabric Community</a>.</li>\n<li>Share feature requests on <a href=\"https://ideas.fabric.microsoft.com/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Fabric Ideas</a>.</li>\n</ul>",
+    "excerpt": "You can now upgrade existing SQL analytics endpoints to new metadata sync. New metadata sync is generally available, and new SQL analytics endpoints already use it by default. With the upgrade path, the endpoints behind your existing reports, notebooks, and apps can move to new metadata sync too. You choose when each…",
+    "images": [],
+    "codeBlocks": [],
+    "links": [
+      {
+        "label": "New metadata sync on SQL analytics endpoint (Generally Available)",
+        "url": "https://aka.ms/FabricNewMetadataSyncGABlog"
+      },
+      {
+        "label": "Get SQL Endpoint Metadata Sync Migration Status",
+        "url": "https://learn.microsoft.com/rest/api/fabric/sqlendpoint/items/get-sql-endpoint-metadata-sync-migration-status"
+      },
+      {
+        "label": "Preflight Sql Endpoint Metadata Sync Upgrade",
+        "url": "https://learn.microsoft.com/rest/api/fabric/sqlendpoint/items/preflight-sql-endpoint-metadata-sync-upgrade"
+      },
+      {
+        "label": "Upgrade Sql Endpoint Metadata Sync",
+        "url": "https://learn.microsoft.com/rest/api/fabric/sqlendpoint/items/upgrade-sql-endpoint-metadata-sync"
+      },
+      {
+        "label": "Run the upgrade assessment",
+        "url": "https://learn.microsoft.com/fabric/data-engineering/sql-analytics-endpoint-metadata-sync"
+      },
+      {
+        "label": "long-running operation",
+        "url": "https://learn.microsoft.com/rest/api/fabric/articles/long-running-operation"
+      },
+      {
+        "label": "sys.dm_db_external_tables_log_status",
+        "url": "https://learn.microsoft.com/sql/relational-databases/system-dynamic-management-views/sys-dm-db-external-tables-log-status-transact-sql?view=fabric"
+      },
+      {
+        "label": "Refresh SQL analytics endpoint metadata REST API",
+        "url": "https://learn.microsoft.com/rest/api/fabric/sqlendpoint/items/refresh-sql-endpoint-metadata"
+      },
+      {
+        "label": "Microsoft Fabric Community",
+        "url": "https://community.fabric.microsoft.com/"
+      },
+      {
+        "label": "Fabric Ideas",
+        "url": "https://ideas.fabric.microsoft.com/"
+      }
+    ]
+  },
+  "contentHash": "9a70256e536aa2b736364fcd8e0328df4ca1e5307ae3fa819dd69faf35242da3",
+  "categories": [
+    "data-warehouse",
+    "developer-apis"
+  ],
+  "primaryCategory": "data-warehouse",
+  "type": "feature",
+  "stage": "preview",
+  "technologies": [],
+  "impact": {
+    "score": 54,
+    "level": "medio",
+    "transformative": false,
+    "audiences": [
+      "data-engineers",
+      "data-analysts",
+      "data-scientists",
+      "developers"
+    ],
+    "basis": "heuristic"
+  },
+  "ai": {
+    "status": "pending",
+    "attempts": 0
+  },
+  "meta": {}
+}
