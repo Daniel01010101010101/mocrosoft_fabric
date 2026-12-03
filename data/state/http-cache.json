@@ -1,6 +1,6 @@
 {
   "https://blog.fabric.microsoft.com/en-us/blog/feed/": {
-    "fetchedAt": "2026-12-03T07:46:55.929Z"
+    "fetchedAt": "2026-12-03T13:31:10.589Z"
   },
   "https://learn.microsoft.com/en-us/fabric/fundamentals/whats-new": {
     "etag": "\"RrSwGYn8qZlxhWRCJj2e/rLftYc=\"",
@@ -8,6 +8,6 @@
     "fetchedAt": "2026-12-03T07:46:57.520Z"
   },
   "https://powerbi.microsoft.com/en-us/blog/feed/": {
-    "fetchedAt": "2026-12-03T07:46:57.041Z"
+    "fetchedAt": "2026-12-03T13:31:11.328Z"
   }
 }
