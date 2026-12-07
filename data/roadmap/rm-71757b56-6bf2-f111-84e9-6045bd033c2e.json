@@ -1,0 +1,23 @@
+{
+  "id": "rm-71757b56-6bf2-f111-84e9-6045bd033c2e",
+  "releaseItemId": "71757b56-6bf2-f111-84e9-6045bd033c2e",
+  "product": "OneLake",
+  "productId": "338c69fe-dcd6-ee11-9079-000d3a310f67",
+  "category": "onelake",
+  "name": "Databricks Mirroring Catalog Tenant and Workspace PL and OAP",
+  "description": "Tenant and Workspace level private link and OAP support for OneLake's Databricks Mirrored Catalog item.",
+  "releaseType": "ga",
+  "releaseStatus": "planned",
+  "releaseDate": "Q1 2027",
+  "releaseQuarterStart": "2027-01-01T00:00:00.000Z",
+  "wave": "2026 Wave 1 (Rubidium)",
+  "url": "https://roadmap.fabric.microsoft.com/?product=onelake&releaseItem=71757b56-6bf2-f111-84e9-6045bd033c2e",
+  "contentHash": "2be472f269fe835b96011a112718f48b4b75de21d8794a9ab3ba9f30dec8b78e",
+  "detectedAt": "2026-12-07T19:53:49.670Z",
+  "updatedAt": "2026-12-07T19:53:49.670Z",
+  "history": [],
+  "ai": {
+    "status": "pending",
+    "attempts": 0
+  }
+}

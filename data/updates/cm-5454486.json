@@ -1,0 +1,85 @@
+{
+  "id": "cm-5454486",
+  "kind": "blog",
+  "source": "powerbi-blog",
+  "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Retiring-standalone-Power-BI-Copilot-in-favor-of-Microsoft/ba-p/5454486",
+  "docsUrl": "https://learn.microsoft.com/power-bi/create-reports/copilot-chat-with-data-standalone",
+  "title": "Retiring standalone Power BI Copilot in favor of Microsoft Copilot (Preview)",
+  "author": "haileysteffens",
+  "originalLanguage": "en",
+  "languageConfidence": 1,
+  "publishedAt": "2026-12-07T17:00:00.000Z",
+  "datePrecision": "exact",
+  "detectedAt": "2026-12-07T19:53:49.670Z",
+  "updatedAt": "2026-12-07T19:53:49.670Z",
+  "relatedSources": [],
+  "relatedIds": [],
+  "content": {
+    "text": "We're retiring standalone Power BI Copilot on January 15, 2027, in favor of Microsoft Copilot in Power BI and Microsoft Fabric (preview). We're expanding the preview to people without a Copilot Premium license so they can use Fabric IQ in the Power BI service to find reports and ask questions about their data. For more on why we're moving to Microsoft Copilot, read The future of conversational analytics in Fabric blog post.\nWe plan to end support for standalone Copilot from the web (including Power BI Home), Teams, and the Power BI mobile app. The January 15 retirement also includes app-scoped Copilot (preview), which you can open from a workspace app's navigation.\nAs part of this transition, we will retire the Approved for Copilot semantic model setting and its associated tenant and workspace setting Only show approved items in the standalone Copilot in Power BI experience, which were introduced for standalone Copilot. The retirement date will be announced later. Going forward, customers can use the Copilot and Microsoft’s MCP tools semantic model setting to control Copilot access for read-only users and whether semantic models and related reports appear in Copilot search results.\nWhich Copilot experience should I use?\nIf you useWhat to use next\nStandalone Power BI Copilot on the web, in Teams, or on mobileTry Microsoft Copilot in the Power BI service. Use Fabric IQ to find a supported report or ask a question about a Power BI semantic model.\nApp-scoped Copilot to ask questions across a workspace appTo ask about a particular report, open it in the app and use Copilot in the report.\nThis change does not affect any other Copilot experience, including Copilot in Power BI reports.\nWhat can I do with Microsoft Copilot?\nFigure: Select Copilot in the Power BI navigation to open Microsoft Copilot. Choose a suggested prompt or type your question in the Message Copilot box.\nFigure: Select Copilot in the Power BI navigation to open Microsoft Copilot. Choose a suggested prompt or type your question in the Message Copilot box.\nWith Starter (Basic), Fabric IQ is available only inside Power BI and Fabric. You can find a supported report by name, reference one by link or attachment, and ask follow-up questions about data in a Power BI semantic model. Starter doesn't include Work IQ.\nWith Copilot (Premium), you can also use Fabric IQ in the Microsoft Copilot app and on the web, and use Work IQ to bring emails, meetings, chats, and documents you have permission to access into the same conversation.\nYou still need permission and licensed access to the Power BI or Fabric content you use. Your Power BI license (such as Free, Pro, or Premium Per User) doesn't determine your Microsoft Copilot capabilities. This integration supports tenants with Pro-only workspaces and doesn't require a Premium workspace or Fabric (F SKU) capacity.\nLearn more about Starter (basic) and Copilot (Premium) capabilities.\nCopilot defaults change on December 18th, 2026\nStarting December 18, 2026, Microsoft Copilot in Power BI and Microsoft Fabric will be on by default, and standalone Power BI Copilot will be off by default. If your admin has already configured either tenant setting, that choice will stay in effect. Admins can turn standalone Copilot back on during the transition prior to its January 15 retirement.\nHow to prepare\nFor Fabric admins: In the Fabric admin portal, use the Users can access Microsoft Copilot in Power BI and Microsoft Fabric tenant setting to manage who can use the preview. Also check that Fabric data available in Microsoft Copilot is enabled.\nFor more information, review the Microsoft Copilot in Power BI and Microsoft Fabric FAQ for the transition timeline, licensing requirements, and admin guidance.",
+    "html": "<p>We're retiring <a href=\"https://learn.microsoft.com/power-bi/create-reports/copilot-chat-with-data-standalone\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">standalone Power BI Copilot</a> on <strong>January </strong><strong>15</strong><strong>, 2027</strong>, in favor of <a href=\"https://learn.microsoft.com/fabric/iq/connectors/copilot-power-bi-fabric\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Microsoft Copilot in Power BI and Microsoft Fabric (preview)</a>. We're expanding the preview to people without a Copilot Premium license so they can use Fabric IQ in the Power BI service to find reports and ask questions about their data. For more on why we're moving to Microsoft Copilot, read <a href=\"https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/the-future-of-conversational-analytics-in-fabric/5302562\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">The future of conversational analytics in Fabric</a> blog post.</p>\n<p>We plan to end support for standalone Copilot from the web (including Power BI Home), Teams, and the Power BI mobile app. The January 15 retirement also includes <a href=\"https://learn.microsoft.com/power-bi/create-reports/copilot-apps-overview\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">app-scoped Copilot (preview)</a>, which you can open from a workspace app's navigation.</p>\n<p>As part of this transition, we will retire the <a href=\"https://learn.microsoft.com/power-bi/create-reports/copilot-prepare-data-ai#mark-your-model-as-approved-for-copilot\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Approved for Copilot</a> semantic model setting and its associated tenant and workspace setting <a href=\"https://learn.microsoft.com/power-bi/create-reports/copilot-enable-power-bi#only-show-approved-items-in-the-standalone-copilot-in-power-bi-experience-preview\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Only show approved items in the standalone Copilot in Power BI experience</a>, which were introduced for standalone Copilot. The retirement date will be announced later. Going forward, customers can use the <a href=\"https://learn.microsoft.com/power-bi/create-reports/copilot-semantic-models#control-copilot-access-for-semantic-models\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Copilot and Microsoft’s MCP tools</a> semantic model setting to control Copilot access for read-only users and whether semantic models and related reports appear in Copilot search results. </p>\n<h2><span>Which Copilot experience should I use?</span></h2>\n<table><tbody><tr><td><strong>If you use</strong></td><td><strong>What to use next</strong></td></tr><tr><td>Standalone Power BI Copilot on the web, in Teams, or on mobile</td><td>Try Microsoft Copilot in the Power BI service. Use Fabric IQ to find a supported report or ask a question about a Power BI semantic model.</td></tr><tr><td>App-scoped Copilot to ask questions across a workspace app</td><td>To ask about a particular report, open it in the app and use Copilot in the report.</td></tr></tbody></table>\n<p>This change does <strong>not</strong> affect any other Copilot experience, including Copilot in Power BI reports.</p>\n<h2><span>What can I do </span><span>with</span><span> Microsoft Copilot?</span></h2>\n<em>Figure: </em><em>Select Copilot in the Power BI navigation to open Microsoft Copilot. Choose a suggested prompt or type your question in the Message Copilot box.</em>\n<p><em>Figure: </em><em>Select Copilot in the Power BI navigation to open Microsoft Copilot. Choose a suggested prompt or type your question in the Message Copilot box.</em></p>\n<p><strong>With Starter (</strong><strong>B</strong><strong>asic</strong><strong>),</strong> Fabric IQ is available only inside Power BI and Fabric. You can find a supported report by name, reference one by link or attachment, and ask follow-up questions about data in a Power BI semantic model. Starter doesn't include Work IQ.</p>\n<p><strong>With Copilot (Premium),</strong> you can also use Fabric IQ in the Microsoft Copilot app and on the web, and use Work IQ to bring emails, meetings, chats, and documents you have permission to access into the same conversation.</p>\n<p>You still need permission and licensed access to the Power BI or Fabric content you use. Your Power BI license (such as Free, Pro, or Premium Per User) doesn't determine your Microsoft Copilot capabilities. This integration supports tenants with Pro-only workspaces and doesn't require a Premium workspace or Fabric (F SKU) capacity.</p>\n<p><a href=\"https://learn.microsoft.com/fabric/iq/connectors/copilot-power-bi-fabric\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Learn more about Starter (basic) and Copilot (Premium) capabilities</a>.</p>\n<h2><span>Copilot defaults change on December </span><span>1</span><span>8th, 2026</span></h2>\n<p>Starting <strong>December </strong><strong>1</strong><strong>8</strong><strong>, 2026</strong>, <a href=\"https://learn.microsoft.com/fabric/iq/connectors/copilot-power-bi-fabric\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Microsoft Copilot in Power BI and Microsoft Fabric</a> will be on by default, and <a href=\"https://learn.microsoft.com/fabric/admin/service-admin-portal-copilot\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><span>standalone Power BI Copilot</span></a> will be off by default. If your admin has already configured either tenant setting, that choice will stay in effect. Admins can turn standalone Copilot back on during the transition prior to its January 15 retirement.</p>\n<h2><span>How to prepare</span></h2>\n<p><strong>For Fabric admins:</strong> In the Fabric admin portal, use the <strong>Users can access Microsoft Copilot in Power BI and Microsoft Fabric</strong> tenant setting to manage who can use the preview. Also check that <strong>Fabric data available in Microsoft Copilot</strong> is enabled.</p>\n<p>For more information, review the <a href=\"https://learn.microsoft.com/fabric/iq/connectors/copilot-power-bi-fabric\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Microsoft Copilot in Power BI and Microsoft Fabric FAQ</a> for the transition timeline, licensing requirements, and admin guidance.</p>",
+    "excerpt": "We're retiring standalone Power BI Copilot on January 15, 2027, in favor of Microsoft Copilot in Power BI and Microsoft Fabric (preview). We're expanding the preview to people without a Copilot Premium license so they can use Fabric IQ in the Power BI service to find reports and ask questions about their data. For…",
+    "images": [],
+    "codeBlocks": [],
+    "links": [
+      {
+        "label": "standalone Power BI Copilot",
+        "url": "https://learn.microsoft.com/power-bi/create-reports/copilot-chat-with-data-standalone"
+      },
+      {
+        "label": "Microsoft Copilot in Power BI and Microsoft Fabric (preview)",
+        "url": "https://learn.microsoft.com/fabric/iq/connectors/copilot-power-bi-fabric"
+      },
+      {
+        "label": "The future of conversational analytics in Fabric",
+        "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/the-future-of-conversational-analytics-in-fabric/5302562"
+      },
+      {
+        "label": "app-scoped Copilot (preview)",
+        "url": "https://learn.microsoft.com/power-bi/create-reports/copilot-apps-overview"
+      },
+      {
+        "label": "Approved for Copilot",
+        "url": "https://learn.microsoft.com/power-bi/create-reports/copilot-prepare-data-ai#mark-your-model-as-approved-for-copilot"
+      },
+      {
+        "label": "Only show approved items in the standalone Copilot in Power BI experience",
+        "url": "https://learn.microsoft.com/power-bi/create-reports/copilot-enable-power-bi#only-show-approved-items-in-the-standalone-copilot-in-power-bi-experience-preview"
+      },
+      {
+        "label": "Copilot and Microsoft’s MCP tools",
+        "url": "https://learn.microsoft.com/power-bi/create-reports/copilot-semantic-models#control-copilot-access-for-semantic-models"
+      },
+      {
+        "label": "standalone Power BI Copilot",
+        "url": "https://learn.microsoft.com/fabric/admin/service-admin-portal-copilot"
+      }
+    ]
+  },
+  "contentHash": "78facfa6d550e64a4c601a22e9dffabe411768da8aa912e9b3b3d94e00a05999",
+  "categories": [
+    "copilot-ai",
+    "power-bi",
+    "admin-governance"
+  ],
+  "primaryCategory": "copilot-ai",
+  "type": "feature",
+  "stage": "preview",
+  "technologies": [],
+  "impact": {
+    "score": 63,
+    "level": "medio",
+    "transformative": false,
+    "audiences": [
+      "data-analysts",
+      "data-scientists",
+      "architects",
+      "administrators"
+    ],
+    "basis": "heuristic"
+  },
+  "ai": {
+    "status": "pending",
+    "attempts": 0
+  },
+  "meta": {}
+}
