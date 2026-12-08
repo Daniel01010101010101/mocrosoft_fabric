@@ -1,0 +1,96 @@
+{
+  "id": "cm-5454801",
+  "kind": "blog",
+  "source": "fabric-blog",
+  "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Strengthening-security-in-Microsoft-Fabric-Outbound-Access/ba-p/5454801",
+  "docsUrl": "https://learn.microsoft.com/fabric/security/workspace-outbound-access-protection-eventhouse",
+  "title": "Strengthening security in Microsoft Fabric: Outbound Access Protection expands to more workloads",
+  "author": "bgautam",
+  "originalLanguage": "en",
+  "languageConfidence": 1,
+  "publishedAt": "2026-12-08T18:00:00.000Z",
+  "datePrecision": "exact",
+  "detectedAt": "2026-12-08T18:45:04.455Z",
+  "updatedAt": "2026-12-08T18:45:04.455Z",
+  "relatedSources": [],
+  "relatedIds": [],
+  "content": {
+    "text": "Protecting sensitive data and preventing unauthorized data movement are critical priorities for organizations adopting modern analytics platforms. As organizations bring more data and analytics workloads into Microsoft Fabric, they need consistent security controls across those experiences.\nWe recently made OAP for Semantic Models and Reports (Generally Available) and OAP for Paginated reports in preview.\nWorkspace Outbound Access Protection (OAP) has expanded across additional Microsoft Fabric workloads and artifacts, bringing stronger data security controls to Real-Time Intelligence, Fabric Maps, Graph, Mirrored Catalogs, and Snowflake databases.\nWith this expansion, organizations can extend outbound data protection across more of their Fabric environment, helping reduce data exfiltration risks while maintaining the flexibility to connect to trusted resources.\nWhy this matters\nThis expansion delivers three important benefits:\n• Broader protection across Fabric: Organizations can apply outbound access restrictions to more workloads, including real-time analytics, geospatial analytics, graph experiences, and database integrations.\n• Greater control over outbound connectivity: Workspace administrators can restrict unauthorized outbound connections while explicitly allowing access to trusted destinations through supported configuration mechanisms.\n• Reduced data exfiltration risk: By limiting outbound access to approved resources, organizations can reduce potential data exfiltration paths and strengthen their overall data security posture.\nTogether, these capabilities help organizations adopt more Fabric workloads while maintaining stronger control over how data moves beyond their workspace boundaries.\nWhat's new? Expanded protection across Fabric workloads\nThe latest OAP updates bring new security coverage to Real-Time Intelligence, Graph, Mirrored Catalogs, and Snowflake databases, with availability varying by workload.\nOAP for Real-Time Intelligence (Generally Available)\nOutbound Access Protection for Real-Time Intelligence (RTI) is now generally available for real-time analytics and event-driven experiences. OAP support extends across the following Real-Time Intelligence artifacts:\n• Eventhouse: Helps protect outbound connections associated with real-time data analytics and KQL-based workloads.\n• Learn more: Workspace outbound access protection for Eventhouse\n• KQL Queryset: Applies workspace outbound access restrictions to supported KQL query experiences.\n• Learn more: Workspace outbound access protection for KQL queryset\n• Activator: Enables administrators to control outbound actions and notifications to supported destinations.\n• Learn more: Workspace outbound access protection for Activator\n• Real-Time Dashboard: Applies outbound access protection to supported real-time dashboard experiences.\n• Learn more: Workspace outbound access protection for Real-Time Dashboard\n• Fabric Maps: Fabric Maps enables organizations to build geospatial data experiences and derive insights from location-based information.\n• Learn more: Workspace outbound access protection for Fabric Maps\nWith OAP, organizations can use RTI to process, analyze, and act on streaming data while applying workspace-level outbound security restrictions. For example, administrators can configure approved connections for Eventhouse actions, including cross-workspace Fabric items like Lakehouse, Evenstream or another Eventhouse.\nOAP for Graph (Generally Available)\nWorkspace Outbound Access Protection for Graph is now generally available. Graph enables organizations to explore and analyze relationships across connected data. With OAP support, organizations can extend workspace-level outbound security controls to Graph experiences, helping ensure that supported outbound connections follow configured security policies.\nThis expansion helps customers:\n• Apply outbound protection to graph analytics workloads.\n• Reduce the risk of unauthorized data movement.\n• Maintain consistent workspace security controls across graph and other supported Fabric experiences.\nLearn more: Workspace Outbound Access Protection for Graph\nOAP for Mirrored Catalogs and Snowflake Databases (Preview)\nWe're also introducing Workspace Outbound Access Protection in preview for Mirrored Catalog items and Snowflake databases. Mirroring and database integration capabilities enable organizations to bring data from external systems into Fabric for unified analytics.\nWith OAP support, administrators can apply outbound access restrictions to supported connections associated with these experiences.\nThis gives administrators greater control over outbound connectivity for these data integration scenarios while helping reduce unauthorized data movement.\nLearn more: Workspace Outbound Access Protection for Mirrored Catalogs and Snowflake Database\nGetting started\nWorkspace Outbound Access Protection can be configured through Microsoft Fabric workspace settings. For setup guidance, supported scenarios, and limitations, refer to the Workspace outbound access protection overview.\nWhat's next?\nWe're continuing to expand Outbound Access Protection across Microsoft Fabric, including planned support for experiences such as Ontology, AWS Mirrored Databricks and Data Build Tool Jobs. Stay tuned for more updates as we continue strengthening data security across Microsoft Fabric!\nYour feedback is essential! Let us know how we can make Fabric even more secure and flexible for your workloads by sharing your feedback at Fabric Ideas – Microsoft Fabric Community",
+    "html": "<p>Protecting sensitive data and preventing unauthorized data movement are critical priorities for organizations adopting modern analytics platforms. As organizations bring more data and analytics workloads into Microsoft Fabric, they need consistent security controls across those experiences.</p>\n<p>We recently made <a href=\"https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/workspace-outbound-access-protection-for-power-bi-semantic-models-and-interactiv/5435053\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">OAP for Semantic Models and Reports (Generally Available)</a><strong> </strong>and <a href=\"https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/paginated-reports-in-power-bi-support-outbound-access-protection-preview/5435045\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">OAP for Paginated reports in preview.</a></p>\n<p><strong>Workspace Outbound Access Protection (OAP) </strong><strong>ha</strong><strong>s</strong> <strong>expanded</strong> <strong>across </strong><strong>additional</strong><strong> Microsoft Fabric workloads and artifacts</strong>, bringing stronger data security controls to Real-Time Intelligence, Fabric Maps, Graph, Mirrored Catalogs, and Snowflake databases.</p>\n<p>With this expansion, organizations can extend outbound data protection across more of their Fabric environment, helping reduce data exfiltration risks while maintaining the flexibility to connect to trusted resources.</p>\n<h2><span>Why </span><span>t</span><span>his </span><span>m</span><span>atters</span></h2>\n<p>This expansion delivers three important benefits:</p>\n<ul>\n<li><strong>Broader protection across Fabric: </strong>Organizations can apply outbound access restrictions to more workloads, including real-time analytics, geospatial analytics, graph experiences, and database integrations.</li>\n<li><strong>Greater control over outbound connectivity: </strong>Workspace administrators can restrict unauthorized outbound connections while explicitly allowing access to trusted destinations through supported configuration mechanisms.</li>\n<li><strong>Reduced data exfiltration risk: </strong>By limiting outbound access to approved resources, organizations can reduce potential data exfiltration paths and strengthen their overall data security posture.</li>\n</ul>\n<p>Together, these capabilities help organizations adopt more Fabric workloads while maintaining stronger control over how data moves beyond their workspace boundaries.</p>\n<h2><span>What's </span><span>n</span><span>ew?</span><span> Expanded </span><span>p</span><span>rotection </span><span>a</span><span>cross Fabric </span><span>w</span><span>orkloads</span></h2>\n<p>The latest OAP updates bring new security coverage to Real-Time Intelligence, Graph, Mirrored Catalogs, and Snowflake databases, with availability varying by workload.</p>\n<h3><span>OAP for </span><span>Real-Time Intelligence</span><span> (</span><span>Generally Available</span><span>)</span></h3>\n<p><strong>Outbound Access Protection for Real-Time Intelligence (RTI) is now </strong><strong>g</strong><strong>enerally </strong><strong>a</strong><strong>vailable</strong> for real-time analytics and event-driven experiences. OAP support extends across the following Real-Time Intelligence artifacts:</p>\n<ul>\n<li><strong>Eventhouse:</strong> Helps protect outbound connections associated with real-time data analytics and KQL-based workloads.\n<ul>\n<li><strong>L</strong><strong>e</strong><strong>a</strong><strong>rn</strong> <strong>m</strong><strong>o</strong><strong>re</strong>: <a href=\"https://learn.microsoft.com/fabric/security/workspace-outbound-access-protection-eventhouse\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Workspace outbound access protection for Eventhouse</a></li>\n</ul>\n</li>\n<li><strong>KQL Queryset:</strong> Applies workspace outbound access restrictions to supported KQL query experiences.\n<ul>\n<li><strong>L</strong><strong>ear</strong><strong>n</strong> <strong>mo</strong><strong>r</strong><strong>e</strong>: <a href=\"https://learn.microsoft.com/fabric/security/workspace-outbound-access-protection-queryset\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Workspace outbound access protection for KQL queryset</a></li>\n</ul>\n</li>\n<li><strong>Activator:</strong> Enables administrators to control outbound actions and notifications to supported destinations.\n<ul>\n<li><strong>L</strong><strong>e</strong><strong>a</strong><strong>rn</strong> <strong>m</strong><strong>or</strong><strong>e</strong>: <a href=\"https://learn.microsoft.com/fabric/security/workspace-outbound-access-protection-activator\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Workspace outbound access protection for Activator</a></li>\n</ul>\n</li>\n<li><strong>Real-Time Dashboard:</strong> Applies outbound access protection to supported real-time dashboard experiences.\n<ul>\n<li><strong>L</strong><strong>ea</strong><strong>r</strong><strong>n </strong><strong>m</strong><strong>o</strong><strong>r</strong><strong>e</strong>: <a href=\"https://learn.microsoft.com/fabric/security/workspace-outbound-access-protection-dashboard\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Workspace outbound access protection for Real-Time Dashboard</a></li>\n</ul>\n</li>\n<li><strong>Fabric Maps</strong>: Fabric Maps enables organizations to build geospatial data experiences and derive insights from location-based information.\n<ul>\n<li><strong>L</strong><strong>e</strong><strong>a</strong><strong>rn </strong><strong>m</strong><strong>o</strong><strong>re</strong>: <a href=\"https://learn.microsoft.com/fabric/security/workspace-outbound-access-protection-fabric-maps\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Workspace outbound access protection for Fabric Maps</a></li>\n</ul>\n</li>\n</ul>\n<p>With OAP, organizations can use RTI to process, analyze, and act on streaming data while applying workspace-level outbound security restrictions. For example, administrators can configure approved connections for Eventhouse actions, including cross-workspace Fabric items like Lakehouse, Evenstream or another Eventhouse.</p>\n<h3><span>OAP for </span><span>Graph</span><span> (Generally Available)</span></h3>\n<p><strong>Workspace Outbound Access Protection for Graph is now </strong><strong>g</strong><strong>enerally </strong><strong>a</strong><strong>vailable</strong><strong>. </strong>Graph enables organizations to explore and analyze relationships across connected data. With OAP support, organizations can extend workspace-level outbound security controls to Graph experiences, helping ensure that supported outbound connections follow configured security policies.</p>\n<p>This expansion helps customers:</p>\n<ul>\n<li>Apply outbound protection to graph analytics workloads.</li>\n<li>Reduce the risk of unauthorized data movement.</li>\n<li>Maintain consistent workspace security controls across graph and other supported Fabric experiences.</li>\n</ul>\n<p><strong>Learn more:</strong> <a href=\"https://learn.microsoft.com/fabric/security/workspace-outbound-access-protection-graph\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Workspace Outbound Access Protection for Graph</a></p>\n<h3><span>OAP for </span><span>Mirrored Catalogs and Snowflake Databases </span><span>(</span><span>Preview</span><span>)</span></h3>\n<p>We're also introducing <strong>Workspace Outbound Access Protection in </strong><strong>p</strong><strong>review</strong><strong> for Mirrored Catalog items and Snowflake databases</strong>. Mirroring and database integration capabilities enable organizations to bring data from external systems into Fabric for unified analytics.</p>\n<p>With OAP support, administrators can apply outbound access restrictions to supported connections associated with these experiences.</p>\n<p>This gives administrators greater control over outbound connectivity for these data integration scenarios while helping reduce unauthorized data movement.</p>\n<p><strong>Learn more:</strong> <a href=\"https://learn.microsoft.com/fabric/security/workspace-outbound-access-protection-mirrored-catalogs-snowflake-database\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Workspace Outbound Access Protection for Mirrored Catalogs and Snowflake Database</a></p>\n<h2><span>Getting </span><span>s</span><span>tarted</span></h2>\n<p>Workspace Outbound Access Protection can be configured through Microsoft Fabric workspace settings. For setup guidance, supported scenarios, and limitations, refer to the <a href=\"https://learn.microsoft.com/fabric/security/workspace-outbound-access-protection-overview\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Workspace outbound access protection overview</a>.</p>\n<h2><span>What's </span><span>n</span><span>ext</span><span>?</span></h2>\n<p>We're continuing to expand Outbound Access Protection across Microsoft Fabric, including planned support for experiences such as Ontology, AWS Mirrored Databricks and Data Build Tool Jobs. Stay tuned for more updates as we continue strengthening data security across Microsoft Fabric!</p>\n<p>Your feedback is essential! Let us know how we can make Fabric even more secure and flexible for your workloads by sharing your feedback at <a href=\"https://community.fabric.microsoft.com/t5/Fabric-Ideas/idb-p/fbc_ideas/label-name/fabric%20platform%20%7C%20security\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Fabric Ideas – Microsoft Fabric Community</a></p>",
+    "excerpt": "Protecting sensitive data and preventing unauthorized data movement are critical priorities for organizations adopting modern analytics platforms. As organizations bring more data and analytics workloads into Microsoft Fabric, they need consistent security controls across those experiences. We recently made OAP for…",
+    "images": [],
+    "codeBlocks": [],
+    "links": [
+      {
+        "label": "OAP for Semantic Models and Reports (Generally Available)",
+        "url": "https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/workspace-outbound-access-protection-for-power-bi-semantic-models-and-interactiv/5435053"
+      },
+      {
+        "label": "OAP for Paginated reports in preview.",
+        "url": "https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/paginated-reports-in-power-bi-support-outbound-access-protection-preview/5435045"
+      },
+      {
+        "label": "Workspace outbound access protection for Eventhouse",
+        "url": "https://learn.microsoft.com/fabric/security/workspace-outbound-access-protection-eventhouse"
+      },
+      {
+        "label": "Workspace outbound access protection for KQL queryset",
+        "url": "https://learn.microsoft.com/fabric/security/workspace-outbound-access-protection-queryset"
+      },
+      {
+        "label": "Workspace outbound access protection for Activator",
+        "url": "https://learn.microsoft.com/fabric/security/workspace-outbound-access-protection-activator"
+      },
+      {
+        "label": "Workspace outbound access protection for Real-Time Dashboard",
+        "url": "https://learn.microsoft.com/fabric/security/workspace-outbound-access-protection-dashboard"
+      },
+      {
+        "label": "Workspace outbound access protection for Fabric Maps",
+        "url": "https://learn.microsoft.com/fabric/security/workspace-outbound-access-protection-fabric-maps"
+      },
+      {
+        "label": "Workspace Outbound Access Protection for Graph",
+        "url": "https://learn.microsoft.com/fabric/security/workspace-outbound-access-protection-graph"
+      },
+      {
+        "label": "Workspace Outbound Access Protection for Mirrored Catalogs and Snowflake Database",
+        "url": "https://learn.microsoft.com/fabric/security/workspace-outbound-access-protection-mirrored-catalogs-snowflake-database"
+      },
+      {
+        "label": "Workspace outbound access protection overview",
+        "url": "https://learn.microsoft.com/fabric/security/workspace-outbound-access-protection-overview"
+      },
+      {
+        "label": "Fabric Ideas – Microsoft Fabric Community",
+        "url": "https://community.fabric.microsoft.com/t5/Fabric-Ideas/idb-p/fbc_ideas/label-name/fabric%20platform%20%7C%20security"
+      }
+    ]
+  },
+  "contentHash": "6947a3bcb90a9d147031ac567b2e78d0c78d13ce3cb6b4ad12b367cd66eceaff",
+  "categories": [
+    "security",
+    "real-time-intelligence"
+  ],
+  "primaryCategory": "security",
+  "type": "announcement",
+  "stage": "ga",
+  "technologies": [],
+  "impact": {
+    "score": 55,
+    "level": "medio",
+    "transformative": false,
+    "audiences": [
+      "data-analysts",
+      "data-scientists",
+      "developers",
+      "architects"
+    ],
+    "basis": "heuristic"
+  },
+  "ai": {
+    "status": "pending",
+    "attempts": 0
+  },
+  "meta": {}
+}
