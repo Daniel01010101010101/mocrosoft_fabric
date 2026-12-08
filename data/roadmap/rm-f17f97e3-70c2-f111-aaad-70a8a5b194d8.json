@@ -1,0 +1,23 @@
+{
+  "id": "rm-f17f97e3-70c2-f111-aaad-70a8a5b194d8",
+  "releaseItemId": "f17f97e3-70c2-f111-aaad-70a8a5b194d8",
+  "product": "Data Factory",
+  "productId": "a821f83f-dbd6-ee11-9079-000d3a310f67",
+  "category": "data-factory",
+  "name": "Dataflows - Multi-Turn Copilot",
+  "description": "We plan to introduce multi-turn Copilot in Dataflow Gen2, enabling customers to prepare and transform data through an ongoing natural-language conversation. Customers can ask follow-up questions, refine their requests, and build on earlier exchanges rather than starting over with each prompt.This experience makes AI-assisted data preparation more approachable and iterative, helping customers work toward their desired results within the familiar Power Query authoring environment.Key benefits and scenarios:* Keep context across prompts: Continue a conversation with follow-up requests without repeatedly restating the task.* Refine transformations step by step: Add requirements and adjust transformation logic as the conversation progresses.* Understand query logic: Ask for explanations of existing queries, then explore how to adapt them to new needs.* Stay in the authoring flow: Work with Copilot alongside the Power Query editor, combining conversational assistance with familiar data preparation tools.During Preview, customers can try multi-turn Copilot in their data preparation workflows and share feedback to help refine the experience.",
+  "releaseType": "preview",
+  "releaseStatus": "shipped",
+  "releaseDate": "Q4 2026",
+  "releaseQuarterStart": "2026-10-01T00:00:00.000Z",
+  "wave": "2026 Wave 1 (Rubidium)",
+  "url": "https://roadmap.fabric.microsoft.com/?product=datafactory&releaseItem=f17f97e3-70c2-f111-aaad-70a8a5b194d8",
+  "contentHash": "cb1ef9acd5f75efd9fc316e5aa7cf7763b6354ff24b5f64aa35ac1d1228353af",
+  "detectedAt": "2026-12-08T00:33:03.509Z",
+  "updatedAt": "2026-12-08T00:33:03.509Z",
+  "history": [],
+  "ai": {
+    "status": "pending",
+    "attempts": 0
+  }
+}

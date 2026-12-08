@@ -5,26 +5,39 @@
   "productId": "cef5a30d-562f-f011-8c4d-6045bd096d8f",
   "category": "copilot-ai",
   "name": "Ontology item GA",
-  "description": "General availability of the Microsoft Fabric IQ Ontology item enables teams to maintain a shared model of business entities, properties, and relationships in Fabric. Modelers can connect those definitions to supported data sources and provide business context to supported analytics and agent experiences. The release covers the ontology item and its supported capabilities; individual integrations, security features, and advanced modeling capabilities retain their own release milestones.",
+  "description": "General availability of the ontology in Microsoft Fabric IQ item enables teams to maintain a shared model of business entities, properties, and relationships in Fabric. Modelers can connect those definitions to supported data sources and provide business context to supported analytics and agent experiences. The release covers the ontology item and its supported capabilities; individual integrations, security features, and advanced modeling capabilities retain their own release milestones.",
   "releaseType": "ga",
   "releaseStatus": "planned",
-  "releaseDate": "Q2 2027",
-  "releaseQuarterStart": "2027-04-01T00:00:00.000Z",
+  "releaseDate": "Q1 2027",
+  "releaseQuarterStart": "2027-01-01T00:00:00.000Z",
   "wave": "2026 Wave 1 (Rubidium)",
   "url": "https://roadmap.fabric.microsoft.com/?product=iq&releaseItem=2a543dc3-74db-f011-8544-000d3a3740cc",
-  "contentHash": "aebe47e3f66e36e81c7572817226d0459d0e9a4de2d8992247782e5bfd639370",
+  "contentHash": "d5c218ade7f959068329c772753d5a06b582e36f614a63cbdde4975840b0b6d0",
   "detectedAt": "2026-11-12T23:36:30.708Z",
-  "updatedAt": "2026-11-14T04:42:26.431Z",
-  "history": [],
+  "updatedAt": "2026-12-08T00:33:03.509Z",
+  "history": [
+    {
+      "at": "2026-12-08T00:33:03.509Z",
+      "field": "releaseDate",
+      "from": "Q2 2027",
+      "to": "Q1 2027"
+    },
+    {
+      "at": "2026-12-08T00:33:03.509Z",
+      "field": "description",
+      "from": "General availability of the Microsoft Fabric IQ Ontology item enables teams to maintain a shared model of business entities, properties, and relationships in Fabric. Modelers can connect those definitions to supported data sources and provide business context to supported analytics and agent experie",
+      "to": "General availability of the ontology in Microsoft Fabric IQ item enables teams to maintain a shared model of business entities, properties, and relationships in Fabric. Modelers can connect those definitions to supported data sources and provide business context to supported analytics and agent expe"
+    }
+  ],
   "ai": {
-    "status": "done",
+    "status": "pending",
     "sourceHash": "aebe47e3f66e36e81c7572817226d0459d0e9a4de2d8992247782e5bfd639370",
     "model": "claude-traduccion-guardada",
     "generatedAt": "2026-11-14T04:42:26.431Z",
     "attempts": 0,
     "result": {
       "nameEs": "Elemento Ontology (disponibilidad general)",
-      "descriptionEs": "La disponibilidad general del elemento Ontology de Fabric IQ permite mantener un modelo compartido de entidades, propiedades y relaciones de negocio, conectarlo a orígenes de datos compatibles y dar contexto de negocio a la analítica y a los agentes. Cada integración, función de seguridad o capacidad avanzada tiene su propio calendario."
+      "descriptionEs": ""
     }
   }
 }
