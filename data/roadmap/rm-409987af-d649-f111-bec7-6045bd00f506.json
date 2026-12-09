@@ -8,14 +8,21 @@
   "description": "Eventstream now reads change records directly from change-enabled Delta tables in a Lakehouse and streams them in real time. This lets teams act on data changes as they happen.With this capability, you can:- Stream inserts, updates, and deletes from Lakehouse Delta tables into Eventstream.- Build incremental analytics and dashboards on table changes.- Trigger alerts and event-driven actions using Eventstream operators.",
   "releaseType": "preview",
   "releaseStatus": "planned",
-  "releaseDate": "Q4 2026",
-  "releaseQuarterStart": "2026-10-01T00:00:00.000Z",
+  "releaseDate": "Q1 2027",
+  "releaseQuarterStart": "2027-01-01T00:00:00.000Z",
   "wave": "2026 Wave 1 (Rubidium)",
   "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence&releaseItem=409987af-d649-f111-bec7-6045bd00f506",
   "contentHash": "eb617a4c90f2184fb2b5d2e5cdf817ea937020009e4540cc1f3b463e01f0920a",
   "detectedAt": "2026-11-12T23:36:30.708Z",
-  "updatedAt": "2026-11-14T04:42:26.431Z",
-  "history": [],
+  "updatedAt": "2026-12-09T21:19:37.317Z",
+  "history": [
+    {
+      "at": "2026-12-09T21:19:37.317Z",
+      "field": "releaseDate",
+      "from": "Q4 2026",
+      "to": "Q1 2027"
+    }
+  ],
   "ai": {
     "status": "done",
     "sourceHash": "eb617a4c90f2184fb2b5d2e5cdf817ea937020009e4540cc1f3b463e01f0920a",
