@@ -9,7 +9,7 @@
   "publishedAt": "2026-11-12T23:36:33.354Z",
   "datePrecision": "detected",
   "detectedAt": "2026-11-12T23:36:30.708Z",
-  "updatedAt": "2026-11-17T23:40:26.273Z",
+  "updatedAt": "2026-12-09T02:10:48.938Z",
   "relatedSources": [],
   "relatedIds": [],
   "content": {
@@ -70,5 +70,6 @@
       "titleEs": "Azure Monitor creación de reflejo (versión preliminar)",
       "summaryEs": "Azure Monitor Logs mirroring (Preview) incorpora las tablas del espacio de trabajo de Log Analytics al análisis de OneLake for Fabric sin duplicar datos. Para más información, consulta Mirror Azure Monitor en Microsoft Fabric."
     }
-  }
+  },
+  "removedFromSourceAt": "2026-12-09T02:10:48.938Z"
 }

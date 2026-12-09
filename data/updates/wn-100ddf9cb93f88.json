@@ -9,7 +9,7 @@
   "publishedAt": "2026-11-12T23:36:33.354Z",
   "datePrecision": "detected",
   "detectedAt": "2026-11-12T23:36:30.708Z",
-  "updatedAt": "2026-11-17T23:40:26.273Z",
+  "updatedAt": "2026-12-09T02:10:48.938Z",
   "relatedSources": [],
   "relatedIds": [],
   "content": {
@@ -69,5 +69,6 @@
       "titleEs": "AWS Glue mirroring (Vista previa)",
       "summaryEs": "Un catálogo reflejado de AWS Glue lleva las tablas Iceberg de AWS Glue a OneLake para su análisis en Fabric sin duplicar los datos. Para más información, consulte el catálogo Mirrored AWS Glue."
     }
-  }
+  },
+  "removedFromSourceAt": "2026-12-09T02:10:48.938Z"
 }
