@@ -1,0 +1,69 @@
+{
+  "id": "cm-5438369",
+  "kind": "blog",
+  "source": "powerbi-blog",
+  "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Agentic-Analytics-Launcher-from-Power-BI-Desktop-with-VS-Code/ba-p/5438369",
+  "docsUrl": "https://learn.microsoft.com/power-bi/developer/agentic/power-bi-agentic-overview",
+  "title": "Agentic Analytics Launcher from Power BI Desktop with VS Code",
+  "author": "jacindaeng",
+  "originalLanguage": "en",
+  "languageConfidence": 1,
+  "publishedAt": "2026-12-10T22:00:00.000Z",
+  "datePrecision": "exact",
+  "detectedAt": "2026-12-10T23:04:18.449Z",
+  "updatedAt": "2026-12-10T23:04:18.449Z",
+  "relatedSources": [],
+  "relatedIds": [],
+  "content": {
+    "text": "In August, we introduced VS Code integration for Power BI Desktop. Detecting and reloading external PBIP changes is now generally available, making it easier to bring VS Code edits back into Desktop.\nNow, we’re building on that experience by making Power BI’s agentic authoring capabilities easier to discover and launch directly from Power BI Desktop.\nWhen working with a Power BI Project (PBIP) with VS Code installed, you’ll see Open in VS Code on the Power BI Desktop Home ribbon and project name flyout. From there, you can launch your current project into VS Code with GitHub Copilot and the Power BI Authoring plugin.\nFigure: Open in VS Code entry point in the file flyout and home ribbon with Open with GitHub Copilot checked.\nAuthor with GitHub Copilot in VS Code\nThe Power BI Authoring plugin brings Power BI agentic capabilities for report and semantic model authoring into your VS Code workflow. You can use it to help create and edit semantic models along with building and modifying your report pages.\nYour current report and semantic model context are carried into the launched experience, so you can get started without having to find and select the same project again.\nGet started\nThis experience is available for Power BI Projects (PBIP) in Power BI Desktop. If you’re working with a PBIX file, save it as a Power BI Project to use this experience.\nVS Code is required, and agentic authoring also requires GitHub Copilot access and appropriate organization policy permissions. On first use, you’ll be guided through installing the Power BI authoring plugin if it isn’t already installed.\nFigure: VS Code dialog to install the powerbi-authoring plugin.\nOpen your PBIP project in Power BI Desktop and select Open in VS Code from either entry point to get started. Once the authoring plugin is installed, you can use GitHub Copilot to make changes to your report and model. For example, you can ask it to add a visual using your model’s existing fields and report theme.\nFigure: GitHub Copilot adding a donut chart of Sales Amount by Category without overlapping existing visuals.\nThis update brings Power BI’s agentic authoring capabilities closer to your existing Desktop workflow, making it easier to move from building in Power BI Desktop to authoring with GitHub Copilot in VS Code. We’re excited for you to try it.\nWe’d also like to recognize Sam Pasarakonda, an intern on the Power BI team who helped bring this experience to life. Thank you, Sam, for your contributions to this update!\nTo learn more, explore the Edit Power BI Desktop project files outside Power BI Desktop documentation.",
+    "html": "<p>In August, we introduced <a href=\"https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/power-bi-august-2026-feature-summary/5348434\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">VS Code integration for Power BI Desktop</a>. Detecting and reloading external PBIP changes is now generally available, making it easier to bring VS Code edits back into Desktop. </p>\n<p>Now, we’re building on that experience by making Power BI’s agentic authoring capabilities easier to discover and launch directly from Power BI Desktop. </p>\n<p>When working with a Power BI Project (PBIP) with VS Code installed, you’ll see Open in VS Code on the Power BI Desktop Home ribbon and project name flyout. From there, you can launch your current project into VS Code with GitHub Copilot and the <a href=\"https://github.com/microsoft/skills-for-fabric/tree/main/plugins/powerbi-authoring\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Power BI Authoring plugin</a>. </p>\n<em>Figure: Open in VS Code entry point in the file flyout and home ribbon with Open with GitHub Copilot checked.</em>\n<h3>Author with GitHub Copilot in VS Code </h3>\n<p>The Power BI Authoring plugin brings <a href=\"https://learn.microsoft.com/power-bi/developer/agentic/power-bi-agentic-overview\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Power BI agentic capabilities</a> for report and semantic model authoring into your VS Code workflow. You can use it to help create and edit semantic models along with building and modifying your report pages. </p>\n<p>Your current report and semantic model context are carried into the launched experience, so you can get started without having to find and select the same project again. </p>\n<h3>Get started </h3>\n<p>This experience is available for Power BI Projects (PBIP) in Power BI Desktop. If you’re working with a PBIX file, save it as a Power BI Project to use this experience. </p>\n<p>VS Code is required, and agentic authoring also requires GitHub Copilot access and appropriate organization policy permissions. On first use, you’ll be guided through installing the Power BI authoring plugin if it isn’t already installed.</p>\n<em>Figure: VS Code dialog to install the powerbi-authoring plugin.</em>\n<p>Open your PBIP project in Power BI Desktop and select Open in VS Code from either entry point to get started. Once the authoring plugin is installed, you can use GitHub Copilot to make changes to your report and model. For example, you can ask it to add a visual using your model’s existing fields and report theme.  </p>\n<em>Figure: GitHub Copilot adding a donut chart of Sales Amount by Category without overlapping existing visuals.</em>\n<p>This update brings Power BI’s agentic authoring capabilities closer to your existing Desktop workflow, making it easier to move from building in Power BI Desktop to authoring with GitHub Copilot in VS Code. We’re excited for you to try it.  </p>\n<p>We’d also like to recognize Sam Pasarakonda, an intern on the Power BI team who helped bring this experience to life. Thank you, Sam, for your contributions to this update! </p>\n\n<p>To learn more, explore the <a href=\"https://learn.microsoft.com/power-bi/developer/projects/projects-external-editing\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Edit Power BI Desktop project files outside Power BI Desktop</a> documentation. </p>\n<p> </p>",
+    "excerpt": "In August, we introduced VS Code integration for Power BI Desktop. Detecting and reloading external PBIP changes is now generally available, making it easier to bring VS Code edits back into Desktop. Now, we’re building on that experience by making Power BI’s agentic authoring capabilities easier to discover and…",
+    "images": [],
+    "codeBlocks": [],
+    "links": [
+      {
+        "label": "VS Code integration for Power BI Desktop",
+        "url": "https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/power-bi-august-2026-feature-summary/5348434"
+      },
+      {
+        "label": "Power BI Authoring plugin",
+        "url": "https://github.com/microsoft/skills-for-fabric/tree/main/plugins/powerbi-authoring"
+      },
+      {
+        "label": "Power BI agentic capabilities",
+        "url": "https://learn.microsoft.com/power-bi/developer/agentic/power-bi-agentic-overview"
+      },
+      {
+        "label": "Edit Power BI Desktop project files outside Power BI Desktop",
+        "url": "https://learn.microsoft.com/power-bi/developer/projects/projects-external-editing"
+      }
+    ]
+  },
+  "contentHash": "23c5295e6db034a5ae35f2631733980f920b03b060038846e402c8cd22aba84a",
+  "categories": [
+    "power-bi",
+    "developer-apis",
+    "copilot-ai"
+  ],
+  "primaryCategory": "power-bi",
+  "type": "announcement",
+  "stage": "ga",
+  "technologies": [],
+  "impact": {
+    "score": 52,
+    "level": "medio",
+    "transformative": false,
+    "audiences": [
+      "data-analysts",
+      "data-scientists",
+      "developers",
+      "architects"
+    ],
+    "basis": "heuristic"
+  },
+  "ai": {
+    "status": "pending",
+    "attempts": 0
+  },
+  "meta": {}
+}

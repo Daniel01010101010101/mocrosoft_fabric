@@ -1,0 +1,75 @@
+{
+  "id": "wn-77cf19381037d4",
+  "kind": "whats-new",
+  "source": "learn-whats-new",
+  "url": "https://learn.microsoft.com/en-us/fabric/data-science/data-agent-topics",
+  "docsUrl": "https://learn.microsoft.com/en-us/fabric/data-science/data-agent-topics",
+  "title": "Data agent topics and schema object descriptions (Generally Available)",
+  "originalLanguage": "en",
+  "languageConfidence": 1,
+  "publishedAt": "2026-12-01T00:00:00.000Z",
+  "datePrecision": "month",
+  "detectedAt": "2026-12-10T23:04:18.449Z",
+  "updatedAt": "2026-12-10T23:04:18.449Z",
+  "relatedSources": [],
+  "relatedIds": [],
+  "content": {
+    "text": "Topics provide large, subject-specific guidance, and schema object descriptions add business context for SQL schema elements. Both are generally available on the standard runtime.",
+    "html": "<a href=\"https://learn.microsoft.com/en-us/fabric/data-science/data-agent-topics\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Topics</a> provide large, subject-specific guidance, and <a href=\"https://learn.microsoft.com/en-us/fabric/data-science/data-agent-schema-object-descriptions\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">schema object descriptions</a> add business context for SQL schema elements. Both are generally available on the <a href=\"https://learn.microsoft.com/en-us/fabric/data-science/data-agent-runtime#standard-runtime\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">standard runtime</a>.",
+    "excerpt": "Topics provide large, subject-specific guidance, and schema object descriptions add business context for SQL schema elements. Both are generally available on the standard runtime.",
+    "images": [],
+    "codeBlocks": [],
+    "links": [
+      {
+        "label": "Topics",
+        "url": "https://learn.microsoft.com/en-us/fabric/data-science/data-agent-topics"
+      },
+      {
+        "label": "schema object descriptions",
+        "url": "https://learn.microsoft.com/en-us/fabric/data-science/data-agent-schema-object-descriptions"
+      },
+      {
+        "label": "standard runtime",
+        "url": "https://learn.microsoft.com/en-us/fabric/data-science/data-agent-runtime#standard-runtime"
+      }
+    ]
+  },
+  "contentHash": "d5c7dde2a8272208b21418d70e938e93c12405137c9c54641a38983d052486f4",
+  "categories": [
+    "copilot-ai"
+  ],
+  "primaryCategory": "copilot-ai",
+  "type": "feature",
+  "stage": "ga",
+  "technologies": [],
+  "impact": {
+    "score": 64,
+    "level": "medio",
+    "transformative": false,
+    "audiences": [
+      "business-users"
+    ],
+    "basis": "heuristic"
+  },
+  "ai": {
+    "status": "pending",
+    "attempts": 0
+  },
+  "meta": {
+    "section": "ga",
+    "position": "ga:0",
+    "month": "December 2026",
+    "page": "https://learn.microsoft.com/en-us/fabric/fundamentals/whats-new#generally-available-features"
+  },
+  "tr": {
+    "status": "done",
+    "sourceHash": "d5c7dde2a8272208b21418d70e938e93c12405137c9c54641a38983d052486f4",
+    "model": "microsoft-learn-es",
+    "generatedAt": "2026-12-10T23:04:18.449Z",
+    "attempts": 0,
+    "result": {
+      "titleEs": "Temas de agentes de datos y descripciones de objetos de esquema (Disponible en general)",
+      "summaryEs": "Los temas proporcionan una orientación amplia y específica por tema, y las descripciones de objetos de esquema añaden contexto empresarial para los elementos de esquema SQL. Ambos están generalmente disponibles en el runtime estándar."
+    }
+  }
+}

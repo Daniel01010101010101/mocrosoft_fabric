@@ -10,7 +10,7 @@
   "publishedAt": "2026-09-01T00:00:00.000Z",
   "datePrecision": "month",
   "detectedAt": "2026-11-12T23:36:30.708Z",
-  "updatedAt": "2026-12-09T02:10:48.938Z",
+  "updatedAt": "2026-12-10T23:04:18.449Z",
   "relatedSources": [],
   "relatedIds": [],
   "content": {
@@ -65,5 +65,6 @@
       "titleEs": "Temas sobre agentes de datos (vista previa)",
       "summaryEs": "Los temas de los agentes de datos de Fabric (Versión preliminar) proporcionan una guía amplia y específica por tema para las fuentes de datos compatibles. Para más información, consulte Configurar agentes de datos Fabric."
     }
-  }
+  },
+  "removedFromSourceAt": "2026-12-10T23:04:18.449Z"
 }
