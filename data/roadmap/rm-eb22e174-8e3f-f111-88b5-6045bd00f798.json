@@ -8,14 +8,21 @@
   "description": "Eventstream now supports a Java Message Service source connector, extending coverage to another widely used message broker type. Teams running JMS brokers can stream those messages into Microsoft Fabric for real-time analytics.With this capability, you can:- Connect Eventstream to Java Message Service brokers.- Stream JMS messages into Fabric destinations.- Process broker data with no-code operators or SQL operators.",
   "releaseType": "preview",
   "releaseStatus": "planned",
-  "releaseDate": "Q1 2027",
-  "releaseQuarterStart": "2027-01-01T00:00:00.000Z",
+  "releaseDate": "Q2 2027",
+  "releaseQuarterStart": "2027-04-01T00:00:00.000Z",
   "wave": "2026 Wave 1 (Rubidium)",
   "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence&releaseItem=eb22e174-8e3f-f111-88b5-6045bd00f798",
   "contentHash": "b366b940258f926ca37a18545bd842dee2808fa116e59779daf109d39da7ac62",
   "detectedAt": "2026-11-12T23:36:30.708Z",
-  "updatedAt": "2026-11-14T04:42:26.431Z",
-  "history": [],
+  "updatedAt": "2026-12-11T08:15:21.640Z",
+  "history": [
+    {
+      "at": "2026-12-11T08:15:21.640Z",
+      "field": "releaseDate",
+      "from": "Q1 2027",
+      "to": "Q2 2027"
+    }
+  ],
   "ai": {
     "status": "done",
     "sourceHash": "b366b940258f926ca37a18545bd842dee2808fa116e59779daf109d39da7ac62",
