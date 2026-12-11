@@ -9,7 +9,7 @@
   "publishedAt": "2025-09-01T00:00:00.000Z",
   "datePrecision": "month",
   "detectedAt": "2026-11-12T23:36:30.708Z",
-  "updatedAt": "2026-12-10T23:04:18.449Z",
+  "updatedAt": "2026-12-11T23:43:25.524Z",
   "relatedSources": [],
   "relatedIds": [],
   "content": {
@@ -50,7 +50,7 @@
     "section": "preview",
     "page": "https://learn.microsoft.com/en-us/fabric/fundamentals/whats-new#features-currently-in-preview",
     "blogUrl": "https://blog.fabric.microsoft.com/blog/september-2025-fabric-feature-summary?ft=All#post-28106-_Toc208595416",
-    "position": "preview:53"
+    "position": "preview:52"
   },
   "tr": {
     "status": "done",

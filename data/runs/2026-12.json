@@ -4798,5 +4798,109 @@
       }
     ],
     "workflowRunUrl": "https://github.com/Daniel01010101010101/mocrosoft_fabric/actions/runs/48778861316"
+  },
+  {
+    "id": "run-20261211234325",
+    "trigger": "schedule",
+    "startedAt": "2026-12-11T23:43:25.524Z",
+    "finishedAt": "2026-12-11T23:43:32.930Z",
+    "durationMs": 7406,
+    "status": "partial",
+    "sources": [
+      {
+        "source": "fabric-blog",
+        "status": "ok",
+        "attempts": 1,
+        "durationMs": 711,
+        "fetched": 20,
+        "created": 0,
+        "updated": 0,
+        "unchanged": 20,
+        "rejected": 0
+      },
+      {
+        "source": "powerbi-blog",
+        "status": "ok",
+        "attempts": 1,
+        "durationMs": 803,
+        "fetched": 20,
+        "created": 0,
+        "updated": 0,
+        "unchanged": 20,
+        "rejected": 0
+      },
+      {
+        "source": "learn-whats-new",
+        "status": "ok",
+        "attempts": 1,
+        "durationMs": 515,
+        "fetched": 294,
+        "created": 1,
+        "updated": 289,
+        "unchanged": 4,
+        "rejected": 0
+      },
+      {
+        "source": "azure-updates",
+        "status": "error",
+        "attempts": 0,
+        "durationMs": 151,
+        "fetched": 0,
+        "created": 0,
+        "updated": 0,
+        "unchanged": 0,
+        "rejected": 0,
+        "error": "HTTP 403 al consultar https://www.microsoft.com/releasecommunications/api/v2/azure?%24filter=products%2Fany%28p%3A+p+eq+%27Microsoft+Fabric%27%29+or+contains%28title%2C%27Fabric%27%29+or+contains%28title%2C%27OneLake%27%29&%24orderby=created+desc&%24top=100&%24count=true"
+      },
+      {
+        "source": "fabric-roadmap",
+        "status": "ok",
+        "attempts": 1,
+        "durationMs": 4613,
+        "fetched": 1151,
+        "created": 0,
+        "updated": 0,
+        "unchanged": 1151,
+        "rejected": 0
+      }
+    ],
+    "ai": {
+      "configured": false,
+      "provider": "none",
+      "model": null,
+      "attempted": 0,
+      "succeeded": 0,
+      "failed": 0,
+      "translated": 0,
+      "requests": 0,
+      "roadmapTranslated": 0,
+      "pendingUpdates": 420,
+      "pendingRoadmap": 988,
+      "inputTokens": 0,
+      "outputTokens": 0
+    },
+    "totals": {
+      "newUpdates": 1,
+      "updatedUpdates": 289,
+      "newRoadmap": 0,
+      "changedRoadmap": 0,
+      "duplicatesLinked": 0
+    },
+    "issues": [
+      {
+        "level": "error",
+        "stage": "fetch",
+        "source": "azure-updates",
+        "message": "HTTP 403 al consultar https://www.microsoft.com/releasecommunications/api/v2/azure?%24filter=products%2Fany%28p%3A+p+eq+%27Microsoft+Fabric%27%29+or+contains%28title%2C%27Fabric%27%29+or+contains%28title%2C%27OneLake%27%29&%24orderby=created+desc&%24top=100&%24count=true",
+        "at": "2026-12-11T23:43:28.220Z"
+      },
+      {
+        "level": "warning",
+        "stage": "config",
+        "message": "Análisis con IA pendiente: falta configurar el secreto ANTHROPIC_API_KEY. Mientras tanto se usan las traducciones oficiales de Microsoft Learn y las traducciones ya guardadas; el resto se traducirá automáticamente en cuanto se configure la clave.",
+        "at": "2026-12-11T23:43:32.840Z"
+      }
+    ],
+    "workflowRunUrl": "https://github.com/Daniel01010101010101/mocrosoft_fabric/actions/runs/48900145949"
   }
 ]

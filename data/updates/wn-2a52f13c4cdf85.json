@@ -10,7 +10,7 @@
   "publishedAt": "2026-11-17T23:40:28.874Z",
   "datePrecision": "detected",
   "detectedAt": "2026-11-17T23:40:26.273Z",
-  "updatedAt": "2026-12-10T23:04:18.449Z",
+  "updatedAt": "2026-12-11T23:43:25.524Z",
   "relatedSources": [],
   "relatedIds": [],
   "content": {
@@ -55,7 +55,7 @@
   },
   "meta": {
     "section": "preview",
-    "position": "preview:84",
+    "position": "preview:83",
     "page": "https://learn.microsoft.com/en-us/fabric/fundamentals/whats-new#features-currently-in-preview"
   },
   "tr": {

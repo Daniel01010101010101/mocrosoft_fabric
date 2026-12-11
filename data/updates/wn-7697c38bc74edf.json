@@ -1,0 +1,62 @@
+{
+  "id": "wn-7697c38bc74edf",
+  "kind": "whats-new",
+  "source": "learn-whats-new",
+  "url": "https://learn.microsoft.com/en-us/fabric/data-science/data-agent-semantic-model-sources#how-data-agent-answers-questions-over-semantic-models",
+  "docsUrl": "https://learn.microsoft.com/en-us/fabric/data-science/data-agent-semantic-model-sources#how-data-agent-answers-questions-over-semantic-models",
+  "title": "Advanced DAX generation for semantic models (Generally Available)",
+  "originalLanguage": "en",
+  "languageConfidence": 0.63,
+  "publishedAt": "2026-11-01T00:00:00.000Z",
+  "datePrecision": "month",
+  "detectedAt": "2026-12-11T23:43:25.524Z",
+  "updatedAt": "2026-12-11T23:43:25.524Z",
+  "relatedSources": [],
+  "relatedIds": [],
+  "content": {
+    "text": "Advanced DAX generation for Fabric data agents lets a data agent plan its approach, inspect semantic model values and intermediate results, refine its reasoning, and execute a final DAX query before answering. For more information, see Fabric data agent runtime.",
+    "html": "<a href=\"https://learn.microsoft.com/en-us/fabric/data-science/data-agent-semantic-model-sources#how-data-agent-answers-questions-over-semantic-models\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Advanced DAX generation for Fabric data agents</a> lets a data agent plan its approach, inspect semantic model values and intermediate results, refine its reasoning, and execute a final DAX query before answering. For more information, see <a href=\"https://learn.microsoft.com/en-us/fabric/data-science/data-agent-runtime\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Fabric data agent runtime</a>.",
+    "excerpt": "Advanced DAX generation for Fabric data agents lets a data agent plan its approach, inspect semantic model values and intermediate results, refine its reasoning, and execute a final DAX query before answering. For more information, see Fabric data agent runtime.",
+    "images": [],
+    "codeBlocks": [],
+    "links": [
+      {
+        "label": "Advanced DAX generation for Fabric data agents",
+        "url": "https://learn.microsoft.com/en-us/fabric/data-science/data-agent-semantic-model-sources#how-data-agent-answers-questions-over-semantic-models"
+      },
+      {
+        "label": "Fabric data agent runtime",
+        "url": "https://learn.microsoft.com/en-us/fabric/data-science/data-agent-runtime"
+      }
+    ]
+  },
+  "contentHash": "5c964db29527900d75e34fca00d4738beaed0feeba9d9b4910ca8d0466a70974",
+  "categories": [
+    "power-bi"
+  ],
+  "primaryCategory": "power-bi",
+  "type": "feature",
+  "stage": "ga",
+  "technologies": [],
+  "impact": {
+    "score": 59,
+    "level": "medio",
+    "transformative": false,
+    "audiences": [
+      "data-analysts",
+      "data-scientists",
+      "business-users"
+    ],
+    "basis": "heuristic"
+  },
+  "ai": {
+    "status": "pending",
+    "attempts": 0
+  },
+  "meta": {
+    "section": "ga",
+    "position": "ga:1",
+    "month": "November 2026",
+    "page": "https://learn.microsoft.com/en-us/fabric/fundamentals/whats-new#generally-available-features"
+  }
+}

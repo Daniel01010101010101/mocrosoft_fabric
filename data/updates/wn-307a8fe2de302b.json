@@ -9,12 +9,12 @@
   "publishedAt": "2026-09-01T00:00:00.000Z",
   "datePrecision": "month",
   "detectedAt": "2026-11-12T23:36:30.708Z",
-  "updatedAt": "2026-12-10T23:04:18.449Z",
+  "updatedAt": "2026-12-11T23:43:25.524Z",
   "relatedSources": [],
   "relatedIds": [],
   "content": {
     "text": "Update policies on accelerated shortcuts (Preview) apply ingestion-time transformations to query-accelerated OneLake shortcuts. For more information, see Update policies on accelerated shortcuts.",
-    "html": "<a href=\"https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_79\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Update policies on accelerated shortcuts (Preview)</a> apply ingestion-time transformations to query-accelerated OneLake shortcuts. For more information, see <a href=\"https://aka.ms/qap-up-shortcuts\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Update policies on accelerated shortcuts</a>.",
+    "html": "<a href=\"https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_79\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Update policies on accelerated shortcuts (Preview)</a> apply ingestion-time transformations to query-accelerated OneLake shortcuts. For more information, see <a href=\"https://learn.microsoft.com/en-us/kusto/management/update-policy?view=microsoft-fabric&amp;preserve-view=true#update-policy-over-external-delta-tables-preview\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Update policies on accelerated shortcuts</a>.",
     "excerpt": "Update policies on accelerated shortcuts (Preview) apply ingestion-time transformations to query-accelerated OneLake shortcuts. For more information, see Update policies on accelerated shortcuts.",
     "images": [],
     "codeBlocks": [],
@@ -25,7 +25,7 @@
       },
       {
         "label": "Update policies on accelerated shortcuts",
-        "url": "https://aka.ms/qap-up-shortcuts"
+        "url": "https://learn.microsoft.com/en-us/kusto/management/update-policy?view=microsoft-fabric&preserve-view=true#update-policy-over-external-delta-tables-preview"
       }
     ]
   },
@@ -56,7 +56,7 @@
     "section": "preview",
     "page": "https://learn.microsoft.com/en-us/fabric/fundamentals/whats-new#features-currently-in-preview",
     "blogUrl": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-September-2026-Feature-Summary/ba-p/5325825#community-5325825-mcetoc_1k3kj91s5_79",
-    "position": "preview:166"
+    "position": "preview:165"
   },
   "tr": {
     "status": "done",
@@ -68,5 +68,6 @@
       "titleEs": "Actualizar políticas en accesos directos acelerados (Vista previa)",
       "summaryEs": "Las directivas de actualización de los accesos directos acelerados (Vista previa) aplican transformaciones en tiempo de ingestión a atajos OneLake acelerados por consulta. Para más información, consulte Políticas de actualización sobre accesos directos acelerados."
     }
-  }
+  },
+  "docsUrl": "https://learn.microsoft.com/en-us/kusto/management/update-policy?view=microsoft-fabric&preserve-view=true#update-policy-over-external-delta-tables-preview"
 }
