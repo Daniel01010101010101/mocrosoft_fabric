@@ -1,0 +1,23 @@
+{
+  "id": "rm-8b67aadc-d4f5-f111-84e9-6045bd03380c",
+  "releaseItemId": "8b67aadc-d4f5-f111-84e9-6045bd03380c",
+  "product": "Real-Time Intelligence",
+  "productId": "58cb90aa-4203-ef11-a1fd-000d3a36eea4",
+  "category": "real-time-intelligence",
+  "name": "Unify schematized and untyped event processing with Schema-aware Eventstreams",
+  "description": "",
+  "releaseType": "ga",
+  "releaseStatus": "planned",
+  "releaseDate": "Q1 2027",
+  "releaseQuarterStart": "2027-01-01T00:00:00.000Z",
+  "wave": "FY27 Q3 (Jan-Mar 2027)",
+  "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence&releaseItem=8b67aadc-d4f5-f111-84e9-6045bd03380c",
+  "contentHash": "f431a1c1d534bec5cab85bd733aaa9c1de13e0d0ebb4c265ab0c56a899526097",
+  "detectedAt": "2026-12-12T04:15:09.810Z",
+  "updatedAt": "2026-12-12T04:15:09.810Z",
+  "history": [],
+  "ai": {
+    "status": "pending",
+    "attempts": 0
+  }
+}

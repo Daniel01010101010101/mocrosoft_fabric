@@ -10,11 +10,11 @@
   "releaseStatus": "planned",
   "releaseDate": "Q1 2027",
   "releaseQuarterStart": "2027-01-01T00:00:00.000Z",
-  "wave": "2026 Wave 1 (Rubidium)",
+  "wave": "FY27 Q3 (Jan-Mar 2027)",
   "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence&releaseItem=76968352-9a41-f111-88b5-002248085b3f",
   "contentHash": "c97cd767a5b5ee19f7f134f0ca236ccb411d95da804afd1da50171324be2943f",
   "detectedAt": "2026-11-12T23:36:30.708Z",
-  "updatedAt": "2026-11-14T04:42:26.431Z",
+  "updatedAt": "2026-12-12T04:15:09.810Z",
   "history": [],
   "ai": {
     "status": "done",

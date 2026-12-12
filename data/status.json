@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-11T23:43:32.932Z",
+  "generatedAt": "2026-12-12T04:15:18.216Z",
   "lastRun": {
-    "id": "run-20261211234325",
+    "id": "run-20261212041509",
     "trigger": "schedule",
-    "startedAt": "2026-12-11T23:43:25.524Z",
-    "finishedAt": "2026-12-11T23:43:32.930Z",
-    "durationMs": 7406,
-    "status": "partial",
+    "startedAt": "2026-12-12T04:15:09.810Z",
+    "finishedAt": "2026-12-12T04:15:18.214Z",
+    "durationMs": 8404,
+    "status": "success",
     "sources": [
       {
         "source": "fabric-blog",
         "status": "ok",
         "attempts": 1,
-        "durationMs": 711,
+        "durationMs": 771,
         "fetched": 20,
         "created": 0,
         "updated": 0,
@@ -23,7 +23,7 @@
         "source": "powerbi-blog",
         "status": "ok",
         "attempts": 1,
-        "durationMs": 803,
+        "durationMs": 646,
         "fetched": 20,
         "created": 0,
         "updated": 0,
@@ -32,36 +32,35 @@
       },
       {
         "source": "learn-whats-new",
-        "status": "ok",
+        "status": "not-modified",
         "attempts": 1,
-        "durationMs": 515,
-        "fetched": 294,
-        "created": 1,
-        "updated": 289,
-        "unchanged": 4,
-        "rejected": 0
-      },
-      {
-        "source": "azure-updates",
-        "status": "error",
-        "attempts": 0,
-        "durationMs": 151,
+        "durationMs": 282,
         "fetched": 0,
         "created": 0,
         "updated": 0,
         "unchanged": 0,
-        "rejected": 0,
-        "error": "HTTP 403 al consultar https://www.microsoft.com/releasecommunications/api/v2/azure?%24filter=products%2Fany%28p%3A+p+eq+%27Microsoft+Fabric%27%29+or+contains%28title%2C%27Fabric%27%29+or+contains%28title%2C%27OneLake%27%29&%24orderby=created+desc&%24top=100&%24count=true"
+        "rejected": 0
+      },
+      {
+        "source": "azure-updates",
+        "status": "ok",
+        "attempts": 1,
+        "durationMs": 1052,
+        "fetched": 42,
+        "created": 0,
+        "updated": 0,
+        "unchanged": 42,
+        "rejected": 0
       },
       {
         "source": "fabric-roadmap",
         "status": "ok",
         "attempts": 1,
-        "durationMs": 4613,
-        "fetched": 1151,
-        "created": 0,
-        "updated": 0,
-        "unchanged": 1151,
+        "durationMs": 4882,
+        "fetched": 1149,
+        "created": 1,
+        "updated": 1,
+        "unchanged": 1147,
         "rejected": 0
       }
     ],
@@ -76,48 +75,41 @@
       "requests": 0,
       "roadmapTranslated": 0,
       "pendingUpdates": 420,
-      "pendingRoadmap": 988,
+      "pendingRoadmap": 989,
       "inputTokens": 0,
       "outputTokens": 0
     },
     "totals": {
-      "newUpdates": 1,
-      "updatedUpdates": 289,
-      "newRoadmap": 0,
-      "changedRoadmap": 0,
+      "newUpdates": 0,
+      "updatedUpdates": 0,
+      "newRoadmap": 1,
+      "changedRoadmap": 1,
       "duplicatesLinked": 0
     },
     "issues": [
       {
-        "level": "error",
-        "stage": "fetch",
-        "source": "azure-updates",
-        "message": "HTTP 403 al consultar https://www.microsoft.com/releasecommunications/api/v2/azure?%24filter=products%2Fany%28p%3A+p+eq+%27Microsoft+Fabric%27%29+or+contains%28title%2C%27Fabric%27%29+or+contains%28title%2C%27OneLake%27%29&%24orderby=created+desc&%24top=100&%24count=true",
-        "at": "2026-12-11T23:43:28.220Z"
-      },
-      {
         "level": "warning",
         "stage": "config",
         "message": "Análisis con IA pendiente: falta configurar el secreto ANTHROPIC_API_KEY. Mientras tanto se usan las traducciones oficiales de Microsoft Learn y las traducciones ya guardadas; el resto se traducirá automáticamente en cuanto se configure la clave.",
-        "at": "2026-12-11T23:43:32.840Z"
+        "at": "2026-12-12T04:15:18.188Z"
       }
     ],
-    "workflowRunUrl": "https://github.com/Daniel01010101010101/mocrosoft_fabric/actions/runs/48900145949"
+    "workflowRunUrl": "https://github.com/Daniel01010101010101/mocrosoft_fabric/actions/runs/48929627942"
   },
-  "lastSuccessfulRunAt": "2026-12-11T12:04:21.974Z",
-  "lastSuccessfulRunId": "run-20261211120413",
-  "lastAttemptAt": "2026-12-11T23:43:25.524Z",
+  "lastSuccessfulRunAt": "2026-12-12T04:15:18.214Z",
+  "lastSuccessfulRunId": "run-20261212041509",
+  "lastAttemptAt": "2026-12-12T04:15:09.810Z",
   "consecutiveFailures": 0,
-  "health": "degraded",
+  "health": "ok",
   "counts": {
     "updates": 420,
-    "roadmap": 1154,
+    "roadmap": 1155,
     "aiDoneUpdates": 0,
     "aiPendingUpdates": 420,
     "aiErrorUpdates": 0,
     "aiDoneRoadmap": 166,
-    "aiPendingRoadmap": 988,
-    "translatedUpdates": 388
+    "aiPendingRoadmap": 989,
+    "translatedUpdates": 389
   },
   "ai": {
     "configured": false,
