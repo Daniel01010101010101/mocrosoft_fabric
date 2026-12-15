@@ -1,13 +1,13 @@
 {
   "https://blog.fabric.microsoft.com/en-us/blog/feed/": {
-    "fetchedAt": "2026-12-15T13:02:42.465Z"
+    "fetchedAt": "2026-12-15T14:49:45.995Z"
   },
   "https://learn.microsoft.com/en-us/fabric/fundamentals/whats-new": {
-    "etag": "\"xYDgC8MWvvvlnz32jVun9ZMWDSs=\"",
+    "etag": "\"wFz3/zrwlbTiNEPspdHVfaRJHyQ=\"",
     "lastModified": "Fri, 11 Dec 2026 23:10:48 GMT",
-    "fetchedAt": "2026-12-15T13:02:43.473Z"
+    "fetchedAt": "2026-12-15T14:49:47.609Z"
   },
   "https://powerbi.microsoft.com/en-us/blog/feed/": {
-    "fetchedAt": "2026-12-15T13:02:43.092Z"
+    "fetchedAt": "2026-12-15T14:49:47.118Z"
   }
 }
