@@ -7,15 +7,22 @@
   "name": "Pipelines - Run Pipeline when dependencies are met",
   "description": "A commonly used functionality in ADF is configuring a Pipeline to run when a set of dependencies are met. We are excited to bring this functionality to Data Pipelines in Data Factory in Fabric to continue enriching orchestration capabilities.",
   "releaseType": "preview",
-  "releaseStatus": "planned",
+  "releaseStatus": "shipped",
   "releaseDate": "Q3 2026",
   "releaseQuarterStart": "2026-07-01T00:00:00.000Z",
   "wave": "2025 Wave 2 (Krypton)",
   "url": "https://roadmap.fabric.microsoft.com/?product=datafactory&releaseItem=f8636911-7191-ef11-ac21-002248098a98",
   "contentHash": "1cf25e58d54968660860bc36fbc61b2f4d9cb182e20a3b544338c8a5384d0f15",
   "detectedAt": "2026-11-12T23:36:30.708Z",
-  "updatedAt": "2026-11-14T04:42:26.431Z",
-  "history": [],
+  "updatedAt": "2026-12-15T02:07:25.015Z",
+  "history": [
+    {
+      "at": "2026-12-15T02:07:25.015Z",
+      "field": "releaseStatus",
+      "from": "planned",
+      "to": "shipped"
+    }
+  ],
   "ai": {
     "status": "done",
     "sourceHash": "1cf25e58d54968660860bc36fbc61b2f4d9cb182e20a3b544338c8a5384d0f15",

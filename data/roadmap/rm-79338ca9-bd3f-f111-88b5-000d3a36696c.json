@@ -1,0 +1,23 @@
+{
+  "id": "rm-79338ca9-bd3f-f111-88b5-000d3a36696c",
+  "releaseItemId": "79338ca9-bd3f-f111-88b5-000d3a36696c",
+  "product": "Real-Time Intelligence",
+  "productId": "58cb90aa-4203-ef11-a1fd-000d3a36eea4",
+  "category": "real-time-intelligence",
+  "name": "File streaming - Continuous ingestion from Azure storage",
+  "description": "Configure, view and manage continuous Azure storage ingestion to Eventhouse across Real-Time Hub, Eventstream, and Eventhouse.",
+  "releaseType": "preview",
+  "releaseStatus": "planned",
+  "releaseDate": "Q1 2027",
+  "releaseQuarterStart": "2027-01-01T00:00:00.000Z",
+  "wave": "2026 Wave 1 (Rubidium)",
+  "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence&releaseItem=79338ca9-bd3f-f111-88b5-000d3a36696c",
+  "contentHash": "23016165bb6091332022d947887b7e4fa8a0327f93d1b82a19906ef0bffae5f0",
+  "detectedAt": "2026-12-15T02:07:25.015Z",
+  "updatedAt": "2026-12-15T02:07:25.015Z",
+  "history": [],
+  "ai": {
+    "status": "pending",
+    "attempts": 0
+  }
+}

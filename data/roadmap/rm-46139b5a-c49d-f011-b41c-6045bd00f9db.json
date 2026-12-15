@@ -5,26 +5,39 @@
   "productId": "a821f83f-dbd6-ee11-9079-000d3a310f67",
   "category": "security",
   "name": "Airflow - Network Security",
-  "description": "Network security is critical to running an effective and secured Apache Airflow environment. We are excited to bring Vnet and Private Link support to Apache Airflow jobs in Fabric Data Factory.",
+  "description": "Network security is critical to running an effective and secured Apache Airflow environment. We are excited to bring Vnet and OAP support to Apache Airflow jobs in Fabric Data Factory.",
   "releaseType": "preview",
   "releaseStatus": "planned",
-  "releaseDate": "Q3 2026",
-  "releaseQuarterStart": "2026-07-01T00:00:00.000Z",
-  "wave": "2025 Wave 2 (Krypton)",
+  "releaseDate": "Q1 2027",
+  "releaseQuarterStart": "2027-01-01T00:00:00.000Z",
+  "wave": "FY27 Q3 (Jan-Mar 2027)",
   "url": "https://roadmap.fabric.microsoft.com/?product=datafactory&releaseItem=46139b5a-c49d-f011-b41c-6045bd00f9db",
-  "contentHash": "79961c129adb6cc8db710a33b59738f7650a16d063b2e29f04af2fddf1369db4",
+  "contentHash": "645725c16d04090b40d60084a77aa32455655f6089d06f2f9c6c96c2778c59db",
   "detectedAt": "2026-11-12T23:36:30.708Z",
-  "updatedAt": "2026-11-14T04:42:26.431Z",
-  "history": [],
+  "updatedAt": "2026-12-15T02:07:25.015Z",
+  "history": [
+    {
+      "at": "2026-12-15T02:07:25.015Z",
+      "field": "releaseDate",
+      "from": "Q3 2026",
+      "to": "Q1 2027"
+    },
+    {
+      "at": "2026-12-15T02:07:25.015Z",
+      "field": "description",
+      "from": "Network security is critical to running an effective and secured Apache Airflow environment. We are excited to bring Vnet and Private Link support to Apache Airflow jobs in Fabric Data Factory.",
+      "to": "Network security is critical to running an effective and secured Apache Airflow environment. We are excited to bring Vnet and OAP support to Apache Airflow jobs in Fabric Data Factory."
+    }
+  ],
   "ai": {
-    "status": "done",
+    "status": "pending",
     "sourceHash": "79961c129adb6cc8db710a33b59738f7650a16d063b2e29f04af2fddf1369db4",
     "model": "claude-traduccion-guardada",
     "generatedAt": "2026-11-14T04:42:26.431Z",
     "attempts": 0,
     "result": {
       "nameEs": "Airflow: seguridad de red",
-      "descriptionEs": "Los Apache Airflow jobs de Fabric Data Factory admitirán redes virtuales (VNet) y Private Link para ejecutar Airflow de forma segura."
+      "descriptionEs": ""
     }
   }
 }

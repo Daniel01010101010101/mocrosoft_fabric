@@ -1,0 +1,66 @@
+{
+  "id": "cm-5410769",
+  "kind": "blog",
+  "source": "fabric-blog",
+  "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Create-a-User-Data-Function-to-publish-Business-Events-from-Real/ba-p/5410769",
+  "docsUrl": "https://learn.microsoft.com/fabric/real-time-hub/business-events/business-events-overview",
+  "title": "Create a User Data Function to publish Business Events from Real-Time hub (Generally Available)",
+  "author": "robece-msft",
+  "originalLanguage": "en",
+  "languageConfidence": 0.96,
+  "publishedAt": "2026-12-14T19:00:00.000Z",
+  "datePrecision": "exact",
+  "detectedAt": "2026-12-15T02:07:25.015Z",
+  "updatedAt": "2026-12-15T02:07:25.015Z",
+  "relatedSources": [],
+  "relatedIds": [],
+  "content": {
+    "text": "Business events are most useful when they represent meaningful application conditions, such as a sales proposal that requires approval, an order that passes validation, or a payment that needs follow-up. With User Data Functions in Microsoft Fabric, application logic can evaluate these conditions and publish a Business Event so downstream consumers can respond independently.\nYou can now create a User Data Function publisher directly from a Business Event in Real-Time hub. From the Publish menu, select the function publisher option, then Create new to start from the event contract. Fabric creates the function and connects it to the Event Schema Set, reducing the setup required to begin publishing schema-aware business events. You can also continue to use an existing function.\nFigure: Real-Time hub prepares the new User Data Function publisher and its Event Schema Set connection.\nStart from the event contract\nA Business Event represents a meaningful occurrence, not every data update. Its schema, defined in an Event Schema Set, establishes the event name, payload fields, data types, and version that publishers and consumers share.\nStarting from that contract gives the developer a clear target: which event to publish and what information consumers expect. Bringing creation into Real-Time hub reduces context switching and manual setup. Teams can move from a shared business signal to a connected, schema-aware publishing function without rebuilding the integration for every downstream response.\nCreate the publisher from Real-Time hub\n• In Real-Time hub, open Business events and select the event you want to publish.\nFigure: Selecting a business event in Real-Time hub.\n• Select Publish > Publish from UDF.\nFigure: Selecting Publish from UDF from the Publish menu.\n• Select Create new, enter a name, choose a workspace that supports User Data Functions, and select Create.\nFigure: Creating a User Data Function to publish a business event.\nFabric handles the event-specific setup: it creates and deploys the item, adds the Event Schema Set connection, generates a publishing function and sample payload from the selected schema, and starts publishing. Once the editor opens, review the generated code and replace the sample values with your application's data.\nThe built-in User Data Function publisher API accepts the business event name, a payload that matches its schema, and the schema version. Fabric connections provide access to the Event Schema Set, so developers can use native publishing support instead of integrating an external eventing SDK. The new creation path simplifies setup; developers still own the business logic and validation.\nPublish an event when approval is required\nConsider a sales application that submits a deal identifier and proposed discount to the function. The function validates the inputs and evaluates an example review policy. A 25% discount crosses a 20% review threshold, so it publishes Sales.Deals.DiscountApprovalRequired with the deal context and approval reason. The threshold belongs to the application, not to a built-in product policy.\nA proposal that does not require approval follows the application's normal path without publishing that event. This keeps the signal tied to a meaningful business condition, rather than emitting an approval event for every submission.\nIndependent consumers can then respond. Activator can notify the appropriate team or invoke downstream logic. Eventstream can process and route the event, while Eventhouse can retain it for approval analytics and operational history. The sales function does not need to implement each consumer's response.\nTest the contract and the business rule\nInvoke the function with representative inputs and use Data preview in Real-Time hub to inspect the published payload and schema version. For the sample policy, verify that a 25% proposal emits an event and a 20% proposal does not. Validate the consumer response separately before connecting a production workflow.\nStart with one event and one response. Creating the User Data Function from Real-Time hub shortens the path from a defined business signal to application logic that publishes it, while keeping the contract and downstream consumers independent.\nGet started\n• Learn how User Data Functions publish Business Events\n• Explore Business Events in Microsoft Fabric\n• Inspect publisher and consumer payloads with Data preview\n• Explore more scenarios on our Fabric Events GitHub community page",
+    "html": "<p><a href=\"https://learn.microsoft.com/fabric/real-time-hub/business-events/business-events-overview\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Business events</a> are most useful when they represent meaningful application conditions, such as a sales proposal that requires approval, an order that passes validation, or a payment that needs follow-up. With User Data Functions in Microsoft Fabric, application logic can evaluate these conditions and publish a Business Event so downstream consumers can respond independently.</p>\n<p>You can now create a <a href=\"https://learn.microsoft.com/fabric/real-time-hub/business-events/business-events-user-data-function\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">User Data Function publisher</a> directly from a Business Event in Real-Time hub. From the <strong>Publish</strong> menu, select the <strong>function publisher</strong> option, then <strong>Create new</strong> to start from the event contract. Fabric creates the function and connects it to the Event Schema Set, reducing the setup required to begin publishing schema-aware business events. You can also continue to use an existing function.</p>\n<em>Figure: Real-Time hub prepares the new User Data Function publisher and its Event Schema Set connection.</em>\n<h2>Start from the event contract</h2>\n<p>A Business Event represents a meaningful occurrence, not every data update. Its schema, defined in an Event Schema Set, establishes the event name, payload fields, data types, and version that publishers and consumers share.</p>\n<p>Starting from that contract gives the developer a clear target: which event to publish and what information consumers expect. Bringing creation into Real-Time hub reduces context switching and manual setup. Teams can move from a shared business signal to a connected, schema-aware publishing function without rebuilding the integration for every downstream response.</p>\n<h2>Create the publisher from Real-Time hub</h2>\n<ol>\n<li>In Real-Time hub, open <strong>Business events</strong> and select the event you want to publish.<br /><em>Figure: Selecting a business event in Real-Time hub.</em></li>\n<li>Select <strong>Publish &gt; Publish from UDF</strong>.<br />\n<p><em>Figure: Selecting Publish from UDF from the Publish menu.</em></p>\n</li>\n<li>Select <strong>Create new</strong>, enter a name, choose a workspace that supports User Data Functions, and select <strong>Create</strong>.<br />\n<p><em>Figure: Creating a User Data Function to publish a business event.</em></p>\n</li>\n</ol>\n<p>Fabric handles the event-specific setup: it creates and deploys the item, adds the Event Schema Set connection, generates a publishing function and sample payload from the selected schema, and starts publishing. Once the editor opens, review the generated code and replace the sample values with your application's data.</p>\n<p>The built-in User Data Function publisher API accepts the business event name, a payload that matches its schema, and the schema version. Fabric connections provide access to the Event Schema Set, so developers can use native publishing support instead of integrating an external eventing SDK. The new creation path simplifies setup; developers still own the business logic and validation.</p>\n<h2>Publish an event when approval is required</h2>\n<p>Consider a sales application that submits a deal identifier and proposed discount to the function. The function validates the inputs and evaluates an example review policy. A 25% discount crosses a 20% review threshold, so it publishes Sales.Deals.DiscountApprovalRequired with the deal context and approval reason. The threshold belongs to the application, not to a built-in product policy.</p>\n<p>A proposal that does not require approval follows the application's normal path without publishing that event. This keeps the signal tied to a meaningful business condition, rather than emitting an approval event for every submission.</p>\n<p>Independent consumers can then respond. Activator can notify the appropriate team or invoke downstream logic. Eventstream can process and route the event, while Eventhouse can retain it for approval analytics and operational history. The sales function does not need to implement each consumer's response.</p>\n<h2>Test the contract and the business rule</h2>\n<p>Invoke the function with representative inputs and use Data preview in Real-Time hub to inspect the published payload and schema version. For the sample policy, verify that a 25% proposal emits an event and a 20% proposal does not. Validate the consumer response separately before connecting a production workflow.</p>\n<p>Start with one event and one response. Creating the User Data Function from Real-Time hub shortens the path from a defined business signal to application logic that publishes it, while keeping the contract and downstream consumers independent.</p>\n<h2>Get started</h2>\n<ul>\n<li><a href=\"https://learn.microsoft.com/fabric/real-time-hub/business-events/business-events-user-data-function\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Learn how User Data Functions publish Business Events</a></li>\n<li><a href=\"https://learn.microsoft.com/fabric/real-time-hub/business-events/business-events-overview\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Explore Business Events in Microsoft Fabric</a></li>\n<li><a href=\"https://learn.microsoft.com/fabric/real-time-hub/business-events/preview-business-event-data\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Inspect publisher and consumer payloads with Data preview</a></li>\n<li><a href=\"https://microsoft.github.io/fabric-events/home/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Explore more scenarios on our Fabric Events GitHub community page</a></li>\n</ul>",
+    "excerpt": "Business events are most useful when they represent meaningful application conditions, such as a sales proposal that requires approval, an order that passes validation, or a payment that needs follow-up. With User Data Functions in Microsoft Fabric, application logic can evaluate these conditions and publish a…",
+    "images": [],
+    "codeBlocks": [],
+    "links": [
+      {
+        "label": "Business events",
+        "url": "https://learn.microsoft.com/fabric/real-time-hub/business-events/business-events-overview"
+      },
+      {
+        "label": "User Data Function publisher",
+        "url": "https://learn.microsoft.com/fabric/real-time-hub/business-events/business-events-user-data-function"
+      },
+      {
+        "label": "Inspect publisher and consumer payloads with Data preview",
+        "url": "https://learn.microsoft.com/fabric/real-time-hub/business-events/preview-business-event-data"
+      },
+      {
+        "label": "Explore more scenarios on our Fabric Events GitHub community page",
+        "url": "https://microsoft.github.io/fabric-events/home/"
+      }
+    ]
+  },
+  "contentHash": "eb0336051f18eafbd4afd60593fc51141fce5a2d77dd4feb87ed071410511b69",
+  "categories": [
+    "real-time-intelligence"
+  ],
+  "primaryCategory": "real-time-intelligence",
+  "type": "feature",
+  "stage": "ga",
+  "technologies": [],
+  "impact": {
+    "score": 64,
+    "level": "medio",
+    "transformative": false,
+    "audiences": [
+      "developers",
+      "architects",
+      "business-users"
+    ],
+    "basis": "heuristic"
+  },
+  "ai": {
+    "status": "pending",
+    "attempts": 0
+  },
+  "meta": {}
+}

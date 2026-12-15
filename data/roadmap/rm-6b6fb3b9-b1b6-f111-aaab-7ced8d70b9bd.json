@@ -1,0 +1,23 @@
+{
+  "id": "rm-6b6fb3b9-b1b6-f111-aaab-7ced8d70b9bd",
+  "releaseItemId": "6b6fb3b9-b1b6-f111-aaab-7ced8d70b9bd",
+  "product": "SQL database",
+  "productId": "347da228-ea54-ef11-a317-0022480a694f",
+  "category": "databases",
+  "name": "Workspace level Private Link for SQL database",
+  "description": "Private link allows customers to connect to their SQL DBs via a private endpoint from the customer’s virtual network. Workspace level private links will give customers the flexibility to use private link connection to specific workspace(s) which have high security requirements and contain sensitive data while their other workspace can be open to public.",
+  "releaseType": "ga",
+  "releaseStatus": "planned",
+  "releaseDate": "Q1 2027",
+  "releaseQuarterStart": "2027-01-01T00:00:00.000Z",
+  "wave": "2025 Wave 1 (Bromine)",
+  "url": "https://roadmap.fabric.microsoft.com/?product=sqldatabase&releaseItem=6b6fb3b9-b1b6-f111-aaab-7ced8d70b9bd",
+  "contentHash": "b60456cbc6843e2551ed77e67ff549adf5c60f978469b7cd2e2a0e8e920d68c8",
+  "detectedAt": "2026-12-15T02:07:25.015Z",
+  "updatedAt": "2026-12-15T02:07:25.015Z",
+  "history": [],
+  "ai": {
+    "status": "pending",
+    "attempts": 0
+  }
+}

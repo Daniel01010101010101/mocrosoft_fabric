@@ -1,0 +1,23 @@
+{
+  "id": "rm-34fd093e-e9f7-f111-a2ce-000d3a34471f",
+  "releaseItemId": "34fd093e-e9f7-f111-a2ce-000d3a34471f",
+  "product": "Real-Time Intelligence",
+  "productId": "58cb90aa-4203-ef11-a1fd-000d3a36eea4",
+  "category": "real-time-intelligence",
+  "name": "Dashboards Auto save",
+  "description": "",
+  "releaseType": "ga",
+  "releaseStatus": "planned",
+  "releaseDate": "Q1 2027",
+  "releaseQuarterStart": "2027-01-01T00:00:00.000Z",
+  "wave": "FY27 Q3 (Jan-Mar 2027)",
+  "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence&releaseItem=34fd093e-e9f7-f111-a2ce-000d3a34471f",
+  "contentHash": "0424ae64865a8c0b38fa89522653cbc39792c5006917f1a37bb037089896e005",
+  "detectedAt": "2026-12-15T02:07:25.015Z",
+  "updatedAt": "2026-12-15T02:07:25.015Z",
+  "history": [],
+  "ai": {
+    "status": "pending",
+    "attempts": 0
+  }
+}

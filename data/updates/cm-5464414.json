@@ -1,0 +1,64 @@
+{
+  "id": "cm-5464414",
+  "kind": "blog",
+  "source": "fabric-blog",
+  "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Iceberg-path-rewriting-for-OneLake-shortcuts-Generally-Available/ba-p/5464414",
+  "docsUrl": "https://learn.microsoft.com/fabric/onelake/onelake-iceberg-tables#create-a-table-shortcut-to-an-iceberg-table",
+  "title": "Iceberg path rewriting for OneLake shortcuts (Generally Available)",
+  "author": "ramshukla",
+  "originalLanguage": "en",
+  "languageConfidence": 1,
+  "publishedAt": "2026-12-14T20:00:00.000Z",
+  "datePrecision": "exact",
+  "detectedAt": "2026-12-15T02:07:25.015Z",
+  "updatedAt": "2026-12-15T02:07:25.015Z",
+  "relatedSources": [],
+  "relatedIds": [],
+  "content": {
+    "text": "Point Snowflake, PyIceberg, and other Iceberg readers at your existing tables through OneLake shortcuts, with no data copies and no changes to your source files.\nYour Iceberg tables may already live in Amazon S3, Azure Data Lake Storage, or Google Cloud Storage. You want to read them through OneLake without making another copy or maintaining a second set of metadata.\nWith Iceberg path rewriting for OneLake shortcuts now generally available, you can create a shortcut to an existing Iceberg table, point a reader such as Snowflake or PyIceberg at it, and OneLake takes care of the rest. It rewrites the file references embedded in the table’s metadata as the metadata is read, so subsequent reads continue through OneLake. Your original files are never modified.\nWhy shortcuts alone weren’t enough\nAn Iceberg table is more than its data files. Its metadata tells a query engine which files make up a snapshot and where to find them, and those references live in metadata JSON, manifest lists, manifests, and delete files.\nIf your table uses absolute paths, those references point at the original storage. For example, expose an S3 table through a OneLake shortcut, and a reader can open the metadata through OneLake, only to find a path pointing straight back to S3.\nWithout credentials or connectivity to that source, the read fails. The shortcut makes the files accessible, but the metadata still sends the reader somewhere else.\nHow Iceberg path rewriting works\nAs a reader requests files through the shortcut, OneLake rewrites supported absolute paths to their OneLake equivalents. That goes well beyond the top-level table location: it covers metadata JSON, manifest lists, manifests, and data-file references inside supported position-delete files.\nThe rewriting happens only in what OneLake returns to the reader. Your source metadata and data files stay untouched, and nothing is converted to another table format.\nFigure: Path rewriting keeps supported embedded file references on the OneLake access path; the source files remain unchanged.\nWhat this means for you\n• No extra copies - Keep tables in their current storage and read them through OneLake.\n• No metadata to maintain - OneLake rewrites paths at read time, so there’s no rewritten copy to keep in sync.\n• No disruption - Engines and pipelines that use the original table keep working exactly as before.\nAccess controls don’t change: the shortcut still needs a valid connection to its source, and readers still need the right OneLake permissions.\nHow this fits with the Iceberg community\nThe Apache Iceberg community is working on relative paths to address location-dependent references more broadly. OneLake tackles the same problem from the access side, so the absolute-path tables you have today work through shortcuts with no table-format upgrade.\nGet started\n• Create a table shortcut to an Iceberg table in the Tables area of your lakehouse (under a schema, if your lakehouse uses them), pointing at the table folder that holds its metadata and data.\n• Configure Snowflake, PyIceberg, or another Iceberg reader to access the table through OneLake.\nThat's it: keep your Iceberg tables where they are and read them through OneLake. There's nothing extra to set up for path rewriting. OneLake handles it automatically when the table is read.\nShare your feedback on Fabric Ideas and join the conversation in the Fabric Community.",
+    "html": "<p>Point Snowflake, PyIceberg, and other Iceberg readers at your existing tables through OneLake shortcuts, with no data copies and no changes to your source files.</p>\n<p>Your Iceberg tables may already live in Amazon S3, Azure Data Lake Storage, or Google Cloud Storage. You want to read them through OneLake without making another copy or maintaining a second set of metadata.</p>\n<p>With Iceberg path rewriting for OneLake shortcuts now generally available, you can create a shortcut to an existing Iceberg table, point a reader such as Snowflake or PyIceberg at it, and OneLake takes care of the rest. It rewrites the file references embedded in the table’s metadata as the metadata is read, so subsequent reads continue through OneLake. Your original files are never modified.</p>\n<h2><span>Why shortcuts alone weren’t enough</span></h2>\n<p>An Iceberg table is more than its data files. Its metadata tells a query engine which files make up a snapshot and where to find them, and those references live in metadata JSON, manifest lists, manifests, and delete files.</p>\n<p>If your table uses absolute paths, those references point at the original storage. For example, expose an S3 table through a OneLake shortcut, and a reader can open the metadata through OneLake, only to find a path pointing straight back to S3.</p>\n<p>Without credentials or connectivity to that source, the read fails. The shortcut makes the files accessible, but the metadata still sends the reader somewhere else.</p>\n<h2><span>How Iceberg path rewriting works</span></h2>\n<p>As a reader requests files through the shortcut, OneLake rewrites supported absolute paths to their OneLake equivalents. That goes well beyond the top-level table location: it covers metadata JSON, manifest lists, manifests, and data-file references inside supported position-delete files.</p>\n<p>The rewriting happens only in what OneLake returns to the reader. Your source metadata and data files stay untouched, and nothing is converted to another table format.</p>\n\n<p><em>Figure: Path rewriting keeps supported embedded file references on the OneLake access path; the source files remain unchanged.</em></p>\n\n<h2><span>What this means for you</span></h2>\n<ul>\n<li><strong>No extra copies - </strong>Keep tables in their current storage and read them through OneLake.</li>\n<li><strong>No metadata to maintain -</strong> OneLake rewrites paths at read time, so there’s no rewritten copy to keep in sync.</li>\n<li><strong>No disruption - </strong>Engines and pipelines that use the original table keep working exactly as before.</li>\n</ul>\n<p>Access controls don’t change: the shortcut still needs a valid connection to its source, and readers still need the right OneLake permissions.</p>\n<h2><span>How this fits with the Iceberg community</span></h2>\n<p>The Apache Iceberg community is working on relative paths to address location-dependent references more broadly. OneLake tackles the same problem from the access side, so the absolute-path tables you have today work through shortcuts with no table-format upgrade.</p>\n<h2><span>Get started</span></h2>\n<ol>\n<li><a href=\"https://learn.microsoft.com/fabric/onelake/onelake-iceberg-tables#create-a-table-shortcut-to-an-iceberg-table\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Create a table shortcut to an Iceberg table</a> in the Tables area of your lakehouse (under a schema, if your lakehouse uses them), pointing at the table folder that holds its metadata and data.</li>\n<li>Configure Snowflake, PyIceberg, or another Iceberg reader to access the table through OneLake.</li>\n</ol>\n<p>That's it: keep your Iceberg tables where they are and read them through OneLake. There's nothing extra to set up for path rewriting. OneLake handles it automatically when the table is read.</p>\n<p>Share your feedback on <a href=\"https://aka.ms/fabricideas\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Fabric Ideas</a> and join the conversation in the <a href=\"https://community.fabric.microsoft.com/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Fabric Community</a>.</p>",
+    "excerpt": "Point Snowflake, PyIceberg, and other Iceberg readers at your existing tables through OneLake shortcuts, with no data copies and no changes to your source files. Your Iceberg tables may already live in Amazon S3, Azure Data Lake Storage, or Google Cloud Storage. You want to read them through OneLake without making…",
+    "images": [],
+    "codeBlocks": [],
+    "links": [
+      {
+        "label": "Create a table shortcut to an Iceberg table",
+        "url": "https://learn.microsoft.com/fabric/onelake/onelake-iceberg-tables#create-a-table-shortcut-to-an-iceberg-table"
+      },
+      {
+        "label": "Fabric Ideas",
+        "url": "https://aka.ms/fabricideas"
+      },
+      {
+        "label": "Fabric Community",
+        "url": "https://community.fabric.microsoft.com/"
+      }
+    ]
+  },
+  "contentHash": "937de716f7d5c0d4f1bac7bc2bafb84069aef55cf855630b2c68ebb970503739",
+  "categories": [
+    "onelake",
+    "data-engineering"
+  ],
+  "primaryCategory": "onelake",
+  "type": "feature",
+  "stage": "ga",
+  "technologies": [],
+  "impact": {
+    "score": 56,
+    "level": "medio",
+    "transformative": false,
+    "audiences": [
+      "data-engineers",
+      "developers",
+      "architects",
+      "administrators"
+    ],
+    "basis": "heuristic"
+  },
+  "ai": {
+    "status": "pending",
+    "attempts": 0
+  },
+  "meta": {}
+}
