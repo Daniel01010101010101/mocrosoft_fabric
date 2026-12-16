@@ -1,0 +1,56 @@
+{
+  "id": "cm-5365631",
+  "kind": "blog",
+  "source": "powerbi-blog",
+  "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Amazon-Redshift-V2-Connector-for-Microsoft-Data-Factory/ba-p/5365631",
+  "docsUrl": "https://learn.microsoft.com/fabric/data-factory/connector-amazon-redshift-overview",
+  "title": "Amazon Redshift V2 Connector for Microsoft Data Factory",
+  "author": "MichaelaIsaacs",
+  "originalLanguage": "en",
+  "languageConfidence": 1,
+  "publishedAt": "2026-12-16T17:09:29.000Z",
+  "datePrecision": "exact",
+  "detectedAt": "2026-12-16T17:23:38.085Z",
+  "updatedAt": "2026-12-16T17:23:38.085Z",
+  "relatedSources": [],
+  "relatedIds": [],
+  "content": {
+    "text": "Microsoft is updating our Amazon Redshift connector to use the new Amazon Redshift ODBC 2.x driver.\nWhat’s new and why upgrade\nMicrosoft and Amazon Redshift have been collaborating to provide our shared customers with an industry-leading, improved security, connectivity experience. The new driver will ensure compatibility, stability, security, and support for your data connectivity. This improvement aligns with Microsoft’s continued commitment to enhancing and providing secure data connectivity solutions for customers, enabling the mitigation of data connectivity threats.\nTo support this initiative, existing connectors within Data Factory are transitioning to the Amazon Redshift ODBC 2.x driver for all Redshift connectors; the new connector was released in April 2026.\nThis improvement will benefit connectivity between Redshift and various Microsoft products, ranging from Fabric Copyjob, Fabric Copy pipeline, and Dataflows Gen2 to Semantic models, Power BI Desktop, Gateway, and more.\nKey capabilities in this new connector include (and are not limited to):\n• Metadata visibility for external objects.\n• Support for Redshift Data Sharing reads.\n• Enhanced support for new features launched in Amazon Redshift.\n• Ability to audit connections between Microsoft products and Amazon Redshift.\nRollout details\nThe new connector will roll out automatically to regions in January 2027. To be best prepared, we recommend that customers who want to implement and test the connector sooner should enable the preview features.\nTo learn more, please refer to the Microsoft Redshift documentation.",
+    "html": "<p>Microsoft is updating our Amazon Redshift connector to use the <strong>new Amazon Redshift ODBC 2.x driver</strong>.</p>\n<h2>What’s new and why upgrade</h2>\n<p>Microsoft and Amazon Redshift have been collaborating to provide our shared customers with an industry-leading, improved security, connectivity experience. The new driver will ensure compatibility, stability, security, and support for your data connectivity. This improvement aligns with Microsoft’s continued commitment to enhancing and providing secure data connectivity solutions for customers, enabling the mitigation of data connectivity threats.</p>\n<p>To support this initiative, existing <span>connector</span>s within <span>Data</span> <span>Factory</span> are transitioning to the <strong><span>Amazon</span> <span>Redshift</span> ODBC 2.x driver</strong> for all <span>Redshift</span> <span>connector</span>s; the <span>new</span> <span>connector</span> was released in <strong>April 2026</strong>.</p>\n<p>This improvement will benefit connectivity between Redshift and various Microsoft products, ranging from Fabric Copyjob, Fabric Copy pipeline, and Dataflows Gen2 to Semantic models, Power BI Desktop, Gateway, and more.</p>\n<p>Key capabilities in this new connector include (and are not limited to):</p>\n<ul>\n<li>Metadata visibility for external objects.</li>\n<li>Support for Redshift Data Sharing reads.</li>\n<li>Enhanced support for new features launched in Amazon Redshift.</li>\n<li>Ability to audit connections between Microsoft products and Amazon Redshift.</li>\n</ul>\n<h3>Rollout details</h3>\n<p>The <span>new</span> <span>connector</span> will <strong>roll out automatically to regions in January 2027</strong>. To be best prepared, we recommend that customers who want to implement and test the connector sooner should enable the preview features.</p>\n<p>To learn more, please refer to the <a href=\"https://learn.microsoft.com/fabric/data-factory/connector-amazon-redshift-overview\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Microsoft Redshift documentation</a>.</p>",
+    "excerpt": "Microsoft is updating our Amazon Redshift connector to use the new Amazon Redshift ODBC 2.x driver. What’s new and why upgrade Microsoft and Amazon Redshift have been collaborating to provide our shared customers with an industry-leading, improved security, connectivity experience. The new driver will ensure…",
+    "images": [],
+    "codeBlocks": [],
+    "links": [
+      {
+        "label": "Microsoft Redshift documentation",
+        "url": "https://learn.microsoft.com/fabric/data-factory/connector-amazon-redshift-overview"
+      }
+    ]
+  },
+  "contentHash": "fe8a1a50ce1b9f1bb6c076953c6bd2d13b3437c9091adcc08ce11478069963cb",
+  "categories": [
+    "integrations-connectors",
+    "data-factory"
+  ],
+  "primaryCategory": "integrations-connectors",
+  "type": "announcement",
+  "stage": "none",
+  "technologies": [],
+  "impact": {
+    "score": 30,
+    "level": "bajo",
+    "transformative": false,
+    "audiences": [
+      "data-engineers",
+      "data-analysts",
+      "data-scientists",
+      "administrators"
+    ],
+    "basis": "heuristic"
+  },
+  "ai": {
+    "status": "pending",
+    "attempts": 0
+  },
+  "meta": {}
+}
