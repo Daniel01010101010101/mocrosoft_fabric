@@ -1,0 +1,79 @@
+{
+  "id": "cm-5464415",
+  "kind": "blog",
+  "source": "powerbi-blog",
+  "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Build-apps-from-your-semantic-models-with-Power-BI-Desktop-for/ba-p/5464415",
+  "docsUrl": "https://learn.microsoft.com/power-bi/create-reports/desktop-for-apps/publish-app",
+  "title": "Build apps from your semantic models with Power BI Desktop for Apps (Preview)",
+  "author": "elenadrakulms",
+  "originalLanguage": "en",
+  "languageConfidence": 1,
+  "publishedAt": "2026-12-15T18:00:00.000Z",
+  "datePrecision": "exact",
+  "detectedAt": "2026-12-16T02:28:15.738Z",
+  "updatedAt": "2026-12-16T02:28:15.738Z",
+  "relatedSources": [],
+  "relatedIds": [],
+  "content": {
+    "text": "In Power BI's next chapter, we shared a direction for creating purpose-built experiences grounded in trusted semantic models. Power BI Desktop for Apps brings that idea into an app-building experience: describe what you need, build a Fabric app using an existing Power BI semantic model, and refine the result through chat or manual edits. You can now publish your app to a Power BI Pro workspace or a workspace on Fabric capacity. The agent helps you get started; you decide if the experience actually works for the people using it.\nFor Power BI creators, the starting point is familiar. You can begin in Power BI Desktop, open the separate Power BI Desktop for Apps experience, and use a semantic model hosted in the Power BI service as the foundation for something tailored to a specific task. Here's how to get started.\nStart from Power BI Desktop\nEnable Power BI Desktop for Apps under Options > Preview features in Power BI Desktop and sign in. Then select Report app on the Desktop start page. This opens a separate application and prompts you to install it if needed.\nFigure: Enable Power BI Desktop for Apps in Power BI Desktop's preview features.Figure: Select Report app on the Power BI Desktop start page to open the app-building experience.\nThe app opens to a start screen where you can name your project, connect data, and describe what you want to build. In this example, the app is named My First App.\nFigure: Name your project, connect a semantic model with Get data, or add a file or image as context for your prompt.\nConnect your model and describe the app\nSelect Get data in Power BI Desktop for Apps to connect to a semantic model hosted in Power BI service.\nAlready have a PBIX file or PBIP project open in Power BI Desktop? In Report or Model view, select New report app on the Home ribbon. If the report uses a local semantic model, the launch flow helps you publish it before opening Power BI Desktop for Apps. If it uses a connection to a model already in the service, you can open Power BI Desktop for Apps with that model as context.\nCheck that the intended model is connected before you prompt the agent. An app can use multiple service-hosted semantic models, and you’ll need Build permission on each. You can also upload a file or image, such as a design reference, to guide the agent.\nFor our example, we’re building an app for a sales team that wants to explore sales by country, product, and time. We can start with:\n\"Build a global sales app for sales managers using the connected semantic model. Show sales by country, product, and time period. Include a map and let people explore the details for a country. Use the measures and fields in the model.\"\nThe app appears beside chat as the agent builds it. Once it’s ready, try it, check the figures, and see whether it helps you answer the question you started with.\nFigure: The Global sales overview appears beside the agent chat, with sales metrics, a country map, and a country comparison chart.\nRefine what matters\nThe first version is a starting point, not the final answer. Once the first version is working, you can ask for more focused changes to the visuals and interactions.\nYou can also select an element in Edit mode to give the agent more specific context, edit static text directly, or use the Design pane to adjust the look and feel. The agent helps you move faster; you still decide what works for your audience.\nExample prompt: “Refine the global sales overview. Add a subtle mini trendline below each of the Net sales, Units sold, and Gross margin figures, using that measure over time and respecting the current filters. Keep the product labels in the Distinct products card. I’d also like to try a globe instead of the flat sales map.”\nFigure: In Edit mode, the refined sales app shows KPI trendlines and a globe view, with the Design pane open for further adjustments.\nGet ready to share\nBefore publishing, check that the data, formatting, filters, and navigation work as expected. Select Publish in Power BI Desktop for Apps and choose a destination workspace, including a Pro workspace or one on Fabric capacity. After publishing, open the app in Fabric to check the published version rather than assuming the local preview proves it works for others.\nApp access and semantic-model access are separate. Recipients need permission to use the Fabric app and Read permission on each connected semantic model. The licenses needed to access a model depend on where and how it's hosted, so check the intended audience's access too. Refer to the Publish a Fabric app and manage access documentation for the current publishing workflow and the Fabric Apps licensing documentation for licensing details.\nTry it yourself\nStart with a task your team needs to do and a semantic model hosted in the Power BI service. You’ll need Build permission on the model; if you connect more than one, you’ll need it on each. Let the agent build a first version, then try it and shape the parts that matter to your audience.\nRefer to the Set up Power BI Desktop for Apps and Create and edit a report app documentation to get started. For current limitations, see the What is Power BI Desktop for Apps? And, if you run into trouble, check the Power BI Desktop for Apps FAQ.",
+    "html": "<p>In <a href=\"https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/power-bi%E2%80%99s-next-chapter-the-evolution-of-business-intelligence/5369131\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Power BI's next chapter</a><span>,</span> we shared a direction for creating purpose-built experiences grounded in trusted semantic models. Power BI Desktop for Apps brings that idea into an app-building experience: describe what you need, build a Fabric app using an existing Power BI semantic model, and refine the result through chat or manual edits. You can now publish your app to a Power BI Pro workspace or a workspace on Fabric capacity. The agent helps you get started; you decide if the experience actually works for the people using it.</p>\n<p>For Power BI creators, the starting point is familiar. You can begin in Power BI Desktop, open the separate Power BI Desktop for Apps experience, and use a semantic model hosted in the Power BI service as the foundation for something tailored to a specific task. Here's how to get started.</p>\n<h2><span>Start from Power BI Desktop</span></h2>\n<p>Enable <strong>Power BI Desktop for Apps</strong> under <strong>Options</strong> &gt; <strong>Preview features</strong> in Power BI Desktop and sign in. Then select <strong>Report app</strong> on the Desktop start page. This opens a separate application and prompts you to install it if needed.</p>\n<em>Figure: Enable Power BI Desktop for Apps in Power BI Desktop's preview features.</em><em>Figure: Select Report app on the Power BI Desktop start page to open the app-building experience.</em>\n<p>The app opens to a start screen where you can name your project, connect data, and describe what you want to build. In this example, the app is named <strong>My</strong><strong> First App</strong>.</p>\n<em>Figure: Name your project, connect a semantic model with Get data, or add a file or image as context for your prompt.</em>\n<h2><span>Connect your model and describe the app</span></h2>\n<p>Select <strong>Get data</strong> in Power BI Desktop for Apps to connect to a semantic model hosted in Power BI service.</p>\n<p>Already have a <strong>PBIX file or PBIP project</strong> open in Power BI Desktop? In Report or Model view, select <strong>New report app</strong> on the <strong>Home</strong> ribbon. If the report uses a local semantic model, the launch flow helps you publish it before opening Power BI Desktop for Apps. If it uses a connection to a model already in the service, you can open Power BI Desktop for Apps with that model as context.</p>\n<p>Check that the intended model is connected before you prompt the agent. An app <strong>can use multiple service-hosted semantic models</strong>, and you’ll need <strong>Build</strong> permission on each. You can also upload a file or image, such as a design reference, to guide the agent.</p>\n<p>For our example, we’re building an app for a sales team that wants to explore sales by country, product, and time. We can start with:</p>\n<p>\"Build a global sales app for sales managers using the connected semantic model. Show sales by country, product, and time period. Include a map and let people explore the details for a country. Use the measures and fields in the model.\"</p>\n<p>The app appears beside chat as the agent builds it. Once it’s ready, try it, check the figures, and see whether it helps you answer the question you started with.</p>\n<em>Figure:</em> <em>The Global sales overview appears beside the agent chat, with sales metrics, a country map, and a country comparison chart.</em>\n<h2><span>Refine what matters</span></h2>\n<p>The first version is a starting point, not the final answer. Once the first version is working, you can ask for more focused changes to the visuals and interactions.</p>\n<p>You can also select an element in <strong>Edit</strong> mode to give the agent more specific context, edit static text directly, or use the <strong>Design</strong> pane to adjust the look and feel. The agent helps you move faster; you still decide what works for your audience.</p>\n<p>Example prompt: “Refine the global sales overview. Add a subtle mini trendline below each of the Net sales, Units sold, and Gross margin figures, using that measure over time and respecting the current filters. Keep the product labels in the Distinct products card. I’d also like to try a globe instead of the flat sales map.”</p>\n<em>Figure: </em><em>In Edit mode, the refined sales app shows KPI trendlines and a globe view, with the Design pane open for further adjustments.</em>\n<h2><span>Get ready to share</span></h2>\n<p>Before publishing, check that the data, formatting, filters, and navigation work as expected. Select <strong>Publish</strong> in Power BI Desktop for Apps and choose a destination workspace, including a <strong>Pro workspace</strong> or one on Fabric capacity. After publishing, open the app in Fabric to check the published version rather than assuming the local preview proves it works for others.</p>\n<p>App access and semantic-model access are separate. Recipients need permission to use the Fabric app and <strong>Read</strong> permission on each connected semantic model. The licenses needed to access a model depend on where and how it's hosted, so check the intended audience's access too. Refer to the <a href=\"https://learn.microsoft.com/power-bi/create-reports/desktop-for-apps/publish-app\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Publish a Fabric app and manage access</a> documentation for the current publishing workflow and the <a href=\"https://learn.microsoft.com/fabric/apps/licensing\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Fabric Apps licensing</a> documentation for licensing details.</p>\n<h2><span>Try it yourself</span></h2>\n<p>Start with a task your team needs to do and a semantic model hosted in the Power BI service. You’ll need <strong>Build</strong> permission on the model; if you connect more than one, you’ll need it on each. Let the agent build a first version, then try it and shape the parts that matter to your audience.</p>\n<p>Refer to the <a href=\"https://learn.microsoft.com/power-bi/create-reports/desktop-for-apps/setup\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Set up Power BI Desktop for Apps</a> and <a href=\"https://learn.microsoft.com/power-bi/create-reports/desktop-for-apps/create-app\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Create and edit a report app</a> documentation to get started. For current limitations, see the <a href=\"https://learn.microsoft.com/power-bi/create-reports/desktop-for-apps/overview\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">What is Power BI Desktop for Apps?</a> And, if you run into trouble, check the <a href=\"https://learn.microsoft.com/power-bi/create-reports/desktop-for-apps/faq\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Power BI Desktop for Apps FAQ</a>.</p>",
+    "excerpt": "In Power BI's next chapter, we shared a direction for creating purpose-built experiences grounded in trusted semantic models. Power BI Desktop for Apps brings that idea into an app-building experience: describe what you need, build a Fabric app using an existing Power BI semantic model, and refine the result through…",
+    "images": [],
+    "codeBlocks": [],
+    "links": [
+      {
+        "label": "Power BI's next chapter",
+        "url": "https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/power-bi%E2%80%99s-next-chapter-the-evolution-of-business-intelligence/5369131"
+      },
+      {
+        "label": "Publish a Fabric app and manage access",
+        "url": "https://learn.microsoft.com/power-bi/create-reports/desktop-for-apps/publish-app"
+      },
+      {
+        "label": "Fabric Apps licensing",
+        "url": "https://learn.microsoft.com/fabric/apps/licensing"
+      },
+      {
+        "label": "Set up Power BI Desktop for Apps",
+        "url": "https://learn.microsoft.com/power-bi/create-reports/desktop-for-apps/setup"
+      },
+      {
+        "label": "Create and edit a report app",
+        "url": "https://learn.microsoft.com/power-bi/create-reports/desktop-for-apps/create-app"
+      },
+      {
+        "label": "What is Power BI Desktop for Apps?",
+        "url": "https://learn.microsoft.com/power-bi/create-reports/desktop-for-apps/overview"
+      },
+      {
+        "label": "Power BI Desktop for Apps FAQ",
+        "url": "https://learn.microsoft.com/power-bi/create-reports/desktop-for-apps/faq"
+      }
+    ]
+  },
+  "contentHash": "4755372e4f19b7050af4413a56180ef46f513b18e588eae7fe3b59ac02d06e3e",
+  "categories": [
+    "power-bi"
+  ],
+  "primaryCategory": "power-bi",
+  "type": "feature",
+  "stage": "preview",
+  "technologies": [],
+  "impact": {
+    "score": 60,
+    "level": "medio",
+    "transformative": false,
+    "audiences": [
+      "data-analysts",
+      "data-scientists",
+      "administrators",
+      "business-users"
+    ],
+    "basis": "heuristic"
+  },
+  "ai": {
+    "status": "pending",
+    "attempts": 0
+  },
+  "meta": {}
+}

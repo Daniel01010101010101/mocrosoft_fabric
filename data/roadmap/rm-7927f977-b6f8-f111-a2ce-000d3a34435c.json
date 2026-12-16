@@ -1,0 +1,23 @@
+{
+  "id": "rm-7927f977-b6f8-f111-a2ce-000d3a34435c",
+  "releaseItemId": "7927f977-b6f8-f111-a2ce-000d3a34435c",
+  "product": "Data Factory",
+  "productId": "a821f83f-dbd6-ee11-9079-000d3a310f67",
+  "category": "data-factory",
+  "name": "Data Source - Catalog and sync metadata from external data sources",
+  "description": "We are introducing **Data Source**, a new Microsoft Fabric item that brings the metadata of your external data sources into Fabric, keeps it in sync, and makes it discoverable in OneLake catalog alongside your Fabric items. You get one view of your data estate for governance, analytics, and AI, before any data moves.As Microsoft consolidates its data governance capabilities in Fabric, Data Source gives organizations that scan external sources with Microsoft Purview Data Map today a Fabric-native way to catalog them.Each Data Source holds the metadata of one external source: schemas, tables, views, columns, data types, and descriptions, plus keys and tags where the source exposes them. It stores no credentials and no data.**Key benefits and scenarios:**- **Catalog without moving data:** Scan through your existing Fabric connections and on-premises data gateways, and capture metadata only.- **Keep metadata current:** Sync on demand or on a schedule. Each run picks up new and changed objects, flags objects removed at the source, and records status and history.- **Discover before you build:** Find external tables and columns in OneLake catalog, so teams know what data exists before they build a pipeline, shortcut, or mirror.- **Control who sees what:** Share a Data Source like any Fabric item. Seeing metadata never grants access to the data; reading data still requires the user's own connection or a source-level grant.Initial supported sources include Azure Databricks Unity Catalog, Snowflake, Azure SQL Database, SQL Server, and Azure Data Lake Storage Gen2, with more to follow.",
+  "releaseType": "preview",
+  "releaseStatus": "planned",
+  "releaseDate": "Q1 2027",
+  "releaseQuarterStart": "2027-01-01T00:00:00.000Z",
+  "wave": "FY27 Q3 (Jan-Mar 2027)",
+  "url": "https://roadmap.fabric.microsoft.com/?product=datafactory&releaseItem=7927f977-b6f8-f111-a2ce-000d3a34435c",
+  "contentHash": "8dc17a152cba616bd85c2dc51a1fffc7a389ed7890816654838e8cc5d74407d0",
+  "detectedAt": "2026-12-16T02:28:15.738Z",
+  "updatedAt": "2026-12-16T02:28:15.738Z",
+  "history": [],
+  "ai": {
+    "status": "pending",
+    "attempts": 0
+  }
+}
