@@ -1,0 +1,61 @@
+{
+  "id": "cm-5468677",
+  "kind": "blog",
+  "source": "fabric-blog",
+  "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/On-premises-data-gateway-December-2026-release/ba-p/5468677",
+  "title": "On-premises data gateway December 2026 release",
+  "author": "goupadhy",
+  "originalLanguage": "en",
+  "languageConfidence": 1,
+  "publishedAt": "2026-12-18T15:00:00.000Z",
+  "datePrecision": "exact",
+  "detectedAt": "2026-12-18T16:48:13.028Z",
+  "updatedAt": "2026-12-18T16:48:13.028Z",
+  "relatedSources": [],
+  "relatedIds": [],
+  "content": {
+    "text": "The December 2026 release of the on-premises data gateway (version 3000.346) continues our commitment to secure, reliable, and accessible connectivity between on-premises data sources and Microsoft Fabric services.\nThis release focuses on strengthening gateway security, improving performance and reliability, enhancing diagnostics, and updating underlying dependencies to maintain compatibility with the latest Power Query capabilities.\nGeneral improvements and fixes\nThis release includes fixes to improve gateway stability, error handling, and communication reliability, helping reduce retry scenarios and improve overall operational resilience.\nFeature updates and new capabilities in OPDG\nThis release introduces enhancements to gateway connectivity, data source management, and authentication capabilities, including improvements to key integration scenarios and connector support.\nPower BI Desktop compatibility\nThis update brings the on-premises data gateway up to date with the December 2026 release of Power BI Desktop.\n• Download on-premises data gateway (standard mode)\n• Download on-premises data gateway (personal mode)\nWith this version of the gateway, reports you publish to the Power BI Service and refresh through the gateway use the same query execution logic and runtime as the December version of Power BI Desktop.\nNext steps\nUpgrade to version 3000.346 to get the latest accessibility, configuration reliability, and diagnostics improvements.\nPlease share feedback and feature requests through the Power BI Ideas forum to help shape future gateway investments.\nThank you!",
+    "html": "<p>The December 2026 release of the on-premises data gateway (version 3000.346) continues our commitment to secure, reliable, and accessible connectivity between on-premises data sources and Microsoft Fabric services.</p>\n<p>This release focuses on strengthening gateway security, improving performance and reliability, enhancing diagnostics, and updating underlying dependencies to maintain compatibility with the latest Power Query capabilities.</p>\n<h2>General improvements and fixes</h2>\n<p>This release includes fixes to improve gateway stability, error handling, and communication reliability, helping reduce retry scenarios and improve overall operational resilience.</p>\n<h2>Feature updates and new capabilities in OPDG</h2>\n<p>This release introduces enhancements to gateway connectivity, data source management, and authentication capabilities, including improvements to key integration scenarios and connector support.</p>\n<h2>Power BI Desktop compatibility</h2>\n<p>This update brings the on-premises data gateway up to date with the December 2026 release of Power BI Desktop.</p>\n<ul>\n<li><a href=\"https://download.microsoft.com/download/d/a/1/da1fddb8-6da8-4f50-b4d0-18019591e182/GatewayInstall-26-12.exe\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Download on-premises data gateway (standard mode)</a></li>\n<li><a href=\"https://download.microsoft.com/download/6/0/2/602A459E-E1A3-4FB9-B07F-FC2B60881900/On-premises%20data%20gateway%20(personal%20mode)-26-12.exe\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Download on-premises data gateway (personal mode)</a></li>\n</ul>\n<p>With this version of the gateway, reports you publish to the Power BI Service and refresh through the gateway use the same query execution logic and runtime as the December version of Power BI Desktop.</p>\n<h2><strong>Next steps</strong></h2>\n<p>Upgrade to version 3000.346 to get the latest accessibility, configuration reliability, and diagnostics improvements.</p>\n<p>Please share feedback and feature requests through the <a href=\"https://ideas.powerbi.com/ideas/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Power BI Ideas forum</a> to help shape future gateway investments.</p>\n<p>Thank you!</p>",
+    "excerpt": "The December 2026 release of the on-premises data gateway (version 3000.346) continues our commitment to secure, reliable, and accessible connectivity between on-premises data sources and Microsoft Fabric services. This release focuses on strengthening gateway security, improving performance and reliability, enhancing…",
+    "images": [],
+    "codeBlocks": [],
+    "links": [
+      {
+        "label": "Download on-premises data gateway (standard mode)",
+        "url": "https://download.microsoft.com/download/d/a/1/da1fddb8-6da8-4f50-b4d0-18019591e182/GatewayInstall-26-12.exe"
+      },
+      {
+        "label": "Download on-premises data gateway (personal mode)",
+        "url": "https://download.microsoft.com/download/6/0/2/602A459E-E1A3-4FB9-B07F-FC2B60881900/On-premises%20data%20gateway%20(personal%20mode)-26-12.exe"
+      },
+      {
+        "label": "Power BI Ideas forum",
+        "url": "https://ideas.powerbi.com/ideas/"
+      }
+    ]
+  },
+  "contentHash": "bca9abedf0c794dbc43dc7a7ff78b077cb8aa4797b9394db0c00839013378bcd",
+  "categories": [
+    "data-factory"
+  ],
+  "primaryCategory": "data-factory",
+  "type": "announcement",
+  "stage": "none",
+  "technologies": [],
+  "impact": {
+    "score": 33,
+    "level": "bajo",
+    "transformative": false,
+    "audiences": [
+      "data-analysts",
+      "architects",
+      "administrators"
+    ],
+    "basis": "heuristic"
+  },
+  "ai": {
+    "status": "pending",
+    "attempts": 0
+  },
+  "meta": {}
+}
