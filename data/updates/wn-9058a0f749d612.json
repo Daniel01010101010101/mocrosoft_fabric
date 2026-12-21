@@ -1,0 +1,68 @@
+{
+  "id": "wn-9058a0f749d612",
+  "kind": "whats-new",
+  "source": "learn-whats-new",
+  "url": "https://learn.microsoft.com/en-us/fabric/real-time-intelligence/dashboard-time-series",
+  "docsUrl": "https://learn.microsoft.com/en-us/fabric/real-time-intelligence/dashboard-time-series",
+  "title": "Real-Time Dashboards Time Series visualization",
+  "originalLanguage": "en",
+  "languageConfidence": 1,
+  "publishedAt": "2026-12-01T00:00:00.000Z",
+  "datePrecision": "month",
+  "detectedAt": "2026-12-21T15:45:16.319Z",
+  "updatedAt": "2026-12-21T15:45:16.319Z",
+  "relatedSources": [],
+  "relatedIds": [],
+  "content": {
+    "text": "The Time Series visualization in Real-Time Dashboards is generally available for navigating, comparing, and customizing time-based data.",
+    "html": "The <a href=\"https://learn.microsoft.com/en-us/fabric/real-time-intelligence/dashboard-time-series\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Time Series visualization</a> in Real-Time Dashboards is generally available for navigating, comparing, and customizing time-based data.",
+    "excerpt": "The Time Series visualization in Real-Time Dashboards is generally available for navigating, comparing, and customizing time-based data.",
+    "images": [],
+    "codeBlocks": [],
+    "links": [
+      {
+        "label": "Time Series visualization",
+        "url": "https://learn.microsoft.com/en-us/fabric/real-time-intelligence/dashboard-time-series"
+      }
+    ]
+  },
+  "contentHash": "12ef7c47e57b6ab92d40ec4c16eb739b97233f01a87a05e134a477db3a987366",
+  "categories": [
+    "power-bi",
+    "real-time-intelligence"
+  ],
+  "primaryCategory": "power-bi",
+  "type": "feature",
+  "stage": "ga",
+  "technologies": [],
+  "impact": {
+    "score": 64,
+    "level": "medio",
+    "transformative": false,
+    "audiences": [
+      "data-analysts"
+    ],
+    "basis": "heuristic"
+  },
+  "ai": {
+    "status": "pending",
+    "attempts": 0
+  },
+  "meta": {
+    "section": "ga",
+    "position": "ga:1",
+    "month": "December 2026",
+    "page": "https://learn.microsoft.com/en-us/fabric/fundamentals/whats-new#generally-available-features"
+  },
+  "tr": {
+    "status": "done",
+    "sourceHash": "12ef7c47e57b6ab92d40ec4c16eb739b97233f01a87a05e134a477db3a987366",
+    "model": "microsoft-learn-es",
+    "generatedAt": "2026-12-21T15:45:16.319Z",
+    "attempts": 0,
+    "result": {
+      "titleEs": "Visualización de series temporales de Real-Time Dashboards",
+      "summaryEs": "La visualización de series temporales en Real-Time Dashboards está generalmente disponible para navegar, comparar y personalizar datos basados en el tiempo."
+    }
+  }
+}
