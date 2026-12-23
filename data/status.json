@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-23T17:55:17.237Z",
+  "generatedAt": "2026-12-23T21:37:58.424Z",
   "lastRun": {
-    "id": "run-20261223175508",
+    "id": "run-20261223213748",
     "trigger": "schedule",
-    "startedAt": "2026-12-23T17:55:08.061Z",
-    "finishedAt": "2026-12-23T17:55:17.232Z",
-    "durationMs": 9171,
+    "startedAt": "2026-12-23T21:37:48.266Z",
+    "finishedAt": "2026-12-23T21:37:58.419Z",
+    "durationMs": 10153,
     "status": "success",
     "sources": [
       {
         "source": "fabric-blog",
         "status": "ok",
         "attempts": 1,
-        "durationMs": 949,
+        "durationMs": 1071,
         "fetched": 20,
         "created": 0,
         "updated": 0,
@@ -23,7 +23,7 @@
         "source": "powerbi-blog",
         "status": "ok",
         "attempts": 1,
-        "durationMs": 1002,
+        "durationMs": 1240,
         "fetched": 20,
         "created": 0,
         "updated": 0,
@@ -34,7 +34,7 @@
         "source": "learn-whats-new",
         "status": "not-modified",
         "attempts": 1,
-        "durationMs": 136,
+        "durationMs": 60,
         "fetched": 0,
         "created": 0,
         "updated": 0,
@@ -45,7 +45,7 @@
         "source": "azure-updates",
         "status": "ok",
         "attempts": 1,
-        "durationMs": 1163,
+        "durationMs": 888,
         "fetched": 42,
         "created": 0,
         "updated": 0,
@@ -56,7 +56,7 @@
         "source": "fabric-roadmap",
         "status": "ok",
         "attempts": 1,
-        "durationMs": 4854,
+        "durationMs": 5991,
         "fetched": 1153,
         "created": 0,
         "updated": 0,
@@ -91,14 +91,14 @@
         "level": "warning",
         "stage": "config",
         "message": "Análisis con IA pendiente: falta configurar el secreto ANTHROPIC_API_KEY. Mientras tanto se usan las traducciones oficiales de Microsoft Learn y las traducciones ya guardadas; el resto se traducirá automáticamente en cuanto se configure la clave.",
-        "at": "2026-12-23T17:55:17.191Z"
+        "at": "2026-12-23T21:37:58.386Z"
       }
     ],
-    "workflowRunUrl": "https://github.com/Daniel01010101010101/mocrosoft_fabric/actions/runs/51400012957"
+    "workflowRunUrl": "https://github.com/Daniel01010101010101/mocrosoft_fabric/actions/runs/51443984456"
   },
-  "lastSuccessfulRunAt": "2026-12-23T17:55:17.232Z",
-  "lastSuccessfulRunId": "run-20261223175508",
-  "lastAttemptAt": "2026-12-23T17:55:08.061Z",
+  "lastSuccessfulRunAt": "2026-12-23T21:37:58.419Z",
+  "lastSuccessfulRunId": "run-20261223213748",
+  "lastAttemptAt": "2026-12-23T21:37:48.266Z",
   "consecutiveFailures": 0,
   "health": "ok",
   "counts": {
