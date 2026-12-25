@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-24T23:47:27.816Z",
+  "generatedAt": "2026-12-25T03:11:00.191Z",
   "lastRun": {
-    "id": "run-20261224234718",
+    "id": "run-20261225031049",
     "trigger": "schedule",
-    "startedAt": "2026-12-24T23:47:18.298Z",
-    "finishedAt": "2026-12-24T23:47:27.811Z",
-    "durationMs": 9513,
+    "startedAt": "2026-12-25T03:10:49.148Z",
+    "finishedAt": "2026-12-25T03:11:00.183Z",
+    "durationMs": 11035,
     "status": "success",
     "sources": [
       {
         "source": "fabric-blog",
         "status": "ok",
         "attempts": 1,
-        "durationMs": 858,
+        "durationMs": 1183,
         "fetched": 20,
         "created": 0,
         "updated": 0,
@@ -34,7 +34,7 @@
         "source": "learn-whats-new",
         "status": "not-modified",
         "attempts": 1,
-        "durationMs": 28,
+        "durationMs": 512,
         "fetched": 0,
         "created": 0,
         "updated": 0,
@@ -45,7 +45,7 @@
         "source": "azure-updates",
         "status": "ok",
         "attempts": 1,
-        "durationMs": 598,
+        "durationMs": 714,
         "fetched": 42,
         "created": 0,
         "updated": 0,
@@ -56,7 +56,7 @@
         "source": "fabric-roadmap",
         "status": "ok",
         "attempts": 1,
-        "durationMs": 6047,
+        "durationMs": 6204,
         "fetched": 1153,
         "created": 0,
         "updated": 0,
@@ -91,14 +91,14 @@
         "level": "warning",
         "stage": "config",
         "message": "Análisis con IA pendiente: falta configurar el secreto ANTHROPIC_API_KEY. Mientras tanto se usan las traducciones oficiales de Microsoft Learn y las traducciones ya guardadas; el resto se traducirá automáticamente en cuanto se configure la clave.",
-        "at": "2026-12-24T23:47:27.781Z"
+        "at": "2026-12-25T03:11:00.142Z"
       }
     ],
-    "workflowRunUrl": "https://github.com/Daniel01010101010101/mocrosoft_fabric/actions/runs/51688779464"
+    "workflowRunUrl": "https://github.com/Daniel01010101010101/mocrosoft_fabric/actions/runs/51714869167"
   },
-  "lastSuccessfulRunAt": "2026-12-24T23:47:27.811Z",
-  "lastSuccessfulRunId": "run-20261224234718",
-  "lastAttemptAt": "2026-12-24T23:47:18.298Z",
+  "lastSuccessfulRunAt": "2026-12-25T03:11:00.183Z",
+  "lastSuccessfulRunId": "run-20261225031049",
+  "lastAttemptAt": "2026-12-25T03:10:49.148Z",
   "consecutiveFailures": 0,
   "health": "ok",
   "counts": {
