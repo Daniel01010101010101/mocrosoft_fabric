@@ -1,0 +1,23 @@
+{
+  "id": "rm-fbfc5577-f002-f211-b015-e4fade55e21b",
+  "releaseItemId": "fbfc5577-f002-f211-b015-e4fade55e21b",
+  "product": "Real-Time Intelligence",
+  "productId": "58cb90aa-4203-ef11-a1fd-000d3a36eea4",
+  "category": "real-time-intelligence",
+  "name": "Workspace identity authentication for Eventstream sources in private networks",
+  "description": "Eventstream connectors can now use Fabric workspace identity to authenticate to streaming sources in private networks through a streaming virtual network data gateway. Now you can keep traffic off the public internet and avoid storing or rotating keys and secrets. This capability is available first for Azure Event Hubs, with support for more sources planned soon.",
+  "releaseType": "preview",
+  "releaseStatus": "planned",
+  "releaseDate": "Q1 2027",
+  "releaseQuarterStart": "2027-01-01T00:00:00.000Z",
+  "wave": "FY27 Q3 (Jan-Mar 2027)",
+  "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence&releaseItem=fbfc5577-f002-f211-b015-e4fade55e21b",
+  "contentHash": "02650de59ee1a73d38000be3b6bfe1d39110eb69d57f167bda49dd707778bee6",
+  "detectedAt": "2026-12-28T21:32:04.283Z",
+  "updatedAt": "2026-12-28T21:32:04.283Z",
+  "history": [],
+  "ai": {
+    "status": "pending",
+    "attempts": 0
+  }
+}
