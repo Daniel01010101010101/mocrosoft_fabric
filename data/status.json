@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-30T14:30:38.438Z",
+  "generatedAt": "2026-12-30T18:29:41.424Z",
   "lastRun": {
-    "id": "run-20261230143030",
+    "id": "run-20261230182930",
     "trigger": "schedule",
-    "startedAt": "2026-12-30T14:30:30.506Z",
-    "finishedAt": "2026-12-30T14:30:38.433Z",
-    "durationMs": 7927,
+    "startedAt": "2026-12-30T18:29:30.525Z",
+    "finishedAt": "2026-12-30T18:29:41.418Z",
+    "durationMs": 10893,
     "status": "success",
     "sources": [
       {
         "source": "fabric-blog",
         "status": "ok",
         "attempts": 1,
-        "durationMs": 871,
+        "durationMs": 1196,
         "fetched": 20,
         "created": 0,
         "updated": 0,
@@ -23,7 +23,7 @@
         "source": "powerbi-blog",
         "status": "ok",
         "attempts": 1,
-        "durationMs": 1224,
+        "durationMs": 1247,
         "fetched": 20,
         "created": 0,
         "updated": 0,
@@ -34,7 +34,7 @@
         "source": "learn-whats-new",
         "status": "not-modified",
         "attempts": 1,
-        "durationMs": 166,
+        "durationMs": 199,
         "fetched": 0,
         "created": 0,
         "updated": 0,
@@ -45,7 +45,7 @@
         "source": "azure-updates",
         "status": "ok",
         "attempts": 1,
-        "durationMs": 620,
+        "durationMs": 990,
         "fetched": 42,
         "created": 0,
         "updated": 0,
@@ -56,11 +56,11 @@
         "source": "fabric-roadmap",
         "status": "ok",
         "attempts": 1,
-        "durationMs": 4187,
+        "durationMs": 6283,
         "fetched": 1158,
-        "created": 4,
-        "updated": 2,
-        "unchanged": 1152,
+        "created": 0,
+        "updated": 0,
+        "unchanged": 1158,
         "rejected": 0
       }
     ],
@@ -82,8 +82,8 @@
     "totals": {
       "newUpdates": 0,
       "updatedUpdates": 0,
-      "newRoadmap": 4,
-      "changedRoadmap": 2,
+      "newRoadmap": 0,
+      "changedRoadmap": 0,
       "duplicatesLinked": 0
     },
     "issues": [
@@ -91,14 +91,14 @@
         "level": "warning",
         "stage": "config",
         "message": "Análisis con IA pendiente: falta configurar el secreto ANTHROPIC_API_KEY. Mientras tanto se usan las traducciones oficiales de Microsoft Learn y las traducciones ya guardadas; el resto se traducirá automáticamente en cuanto se configure la clave.",
-        "at": "2026-12-30T14:30:38.405Z"
+        "at": "2026-12-30T18:29:41.388Z"
       }
     ],
-    "workflowRunUrl": "https://github.com/Daniel01010101010101/mocrosoft_fabric/actions/runs/52770425235"
+    "workflowRunUrl": "https://github.com/Daniel01010101010101/mocrosoft_fabric/actions/runs/52813295376"
   },
-  "lastSuccessfulRunAt": "2026-12-30T14:30:38.433Z",
-  "lastSuccessfulRunId": "run-20261230143030",
-  "lastAttemptAt": "2026-12-30T14:30:30.506Z",
+  "lastSuccessfulRunAt": "2026-12-30T18:29:41.418Z",
+  "lastSuccessfulRunId": "run-20261230182930",
+  "lastAttemptAt": "2026-12-30T18:29:30.525Z",
   "consecutiveFailures": 0,
   "health": "ok",
   "counts": {
