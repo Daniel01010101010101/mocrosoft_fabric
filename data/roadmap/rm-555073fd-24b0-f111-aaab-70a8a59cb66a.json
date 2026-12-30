@@ -1,0 +1,23 @@
+{
+  "id": "rm-555073fd-24b0-f111-aaab-70a8a59cb66a",
+  "releaseItemId": "555073fd-24b0-f111-aaab-70a8a59cb66a",
+  "product": "Administration, Governance and Security",
+  "productId": "796a0af7-2dc7-ee11-9079-000d3a3419a8",
+  "category": "admin-governance",
+  "name": "Granular runtime lineage for Spark, Pipelines, and Copy Job",
+  "description": "Capture granular runtime lineage for Spark, Pipelines, and Copy Job in Microsoft Fabric. For Spark, this includes file-, table-, and column-level relationships. Lineage events are captured using the OpenLineage standard and stored in OneLake, enabling organizations to trace actual data movement, assess downstream impact, and integrate lineage into their existing governance tools.",
+  "releaseType": "preview",
+  "releaseStatus": "planned",
+  "releaseDate": "Q1 2027",
+  "releaseQuarterStart": "2027-01-01T00:00:00.000Z",
+  "wave": "FY27 Q3 (Jan-Mar 2027)",
+  "url": "https://roadmap.fabric.microsoft.com/?product=administration%2Cgovernanceandsecurity&releaseItem=555073fd-24b0-f111-aaab-70a8a59cb66a",
+  "contentHash": "e30f51f9ccb37ae5e6aa370083cf9329e409b298707bf928db1164cfbb62d1b1",
+  "detectedAt": "2026-12-30T14:30:30.506Z",
+  "updatedAt": "2026-12-30T14:30:30.506Z",
+  "history": [],
+  "ai": {
+    "status": "pending",
+    "attempts": 0
+  }
+}

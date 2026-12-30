@@ -1,0 +1,23 @@
+{
+  "id": "rm-b3a79b18-21b0-f111-aaab-70a8a59cb66a",
+  "releaseItemId": "b3a79b18-21b0-f111-aaab-70a8a59cb66a",
+  "product": "Administration, Governance and Security",
+  "productId": "796a0af7-2dc7-ee11-9079-000d3a3419a8",
+  "category": "admin-governance",
+  "name": "Granular lineage graph API",
+  "description": "Programmatically explore granular lineage across Microsoft Fabric using new REST APIs. Users and applications can trace upstream dependencies and downstream impact across items and their underlying objects, including tables and columns, across workspaces. This enables organizations to automate impact analysis, troubleshoot data dependencies, and integrate Fabric lineage into their governance solutions.",
+  "releaseType": "preview",
+  "releaseStatus": "planned",
+  "releaseDate": "Q2 2027",
+  "releaseQuarterStart": "2027-04-01T00:00:00.000Z",
+  "wave": "FY27 Q4 (Apr-June 2027)",
+  "url": "https://roadmap.fabric.microsoft.com/?product=administration%2Cgovernanceandsecurity&releaseItem=b3a79b18-21b0-f111-aaab-70a8a59cb66a",
+  "contentHash": "5eec515aa80d3c805f5f3d67d00e5fab08c1644fd6a503483bd927be9e399848",
+  "detectedAt": "2026-12-30T14:30:30.506Z",
+  "updatedAt": "2026-12-30T14:30:30.506Z",
+  "history": [],
+  "ai": {
+    "status": "pending",
+    "attempts": 0
+  }
+}

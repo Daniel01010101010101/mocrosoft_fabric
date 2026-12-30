@@ -1,0 +1,23 @@
+{
+  "id": "rm-35456e46-22b0-f111-aaab-70a8a59cb66a",
+  "releaseItemId": "35456e46-22b0-f111-aaab-70a8a59cb66a",
+  "product": "Administration, Governance and Security",
+  "productId": "796a0af7-2dc7-ee11-9079-000d3a3419a8",
+  "category": "admin-governance",
+  "name": "OneLake catalog Search API - Semantic Search support",
+  "description": "Enable semantic search in OneLake Catalog, allowing users to discover data assets based on business meaning and intent rather than exact keyword matches.",
+  "releaseType": "preview",
+  "releaseStatus": "planned",
+  "releaseDate": "Q1 2027",
+  "releaseQuarterStart": "2027-01-01T00:00:00.000Z",
+  "wave": "FY27 Q3 (Jan-Mar 2027)",
+  "url": "https://roadmap.fabric.microsoft.com/?product=administration%2Cgovernanceandsecurity&releaseItem=35456e46-22b0-f111-aaab-70a8a59cb66a",
+  "contentHash": "a5022b0a18d8a30064e56eddf402bc99f6acc7193bfb77ad239b3718f21ff571",
+  "detectedAt": "2026-12-30T14:30:30.506Z",
+  "updatedAt": "2026-12-30T14:30:30.506Z",
+  "history": [],
+  "ai": {
+    "status": "pending",
+    "attempts": 0
+  }
+}

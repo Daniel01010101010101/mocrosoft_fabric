@@ -1,0 +1,23 @@
+{
+  "id": "rm-2a41de53-24b0-f111-aaab-70a8a59cb66a",
+  "releaseItemId": "2a41de53-24b0-f111-aaab-70a8a59cb66a",
+  "product": "Administration, Governance and Security",
+  "productId": "796a0af7-2dc7-ee11-9079-000d3a3419a8",
+  "category": "admin-governance",
+  "name": "Discover Fabric items and request access",
+  "description": "Enable users to discover relevant data assets they do not currently have access to and seamlessly request access directly from the catalog experience.",
+  "releaseType": "preview",
+  "releaseStatus": "planned",
+  "releaseDate": "Q2 2027",
+  "releaseQuarterStart": "2027-04-01T00:00:00.000Z",
+  "wave": "FY27 Q4 (Apr-June 2027)",
+  "url": "https://roadmap.fabric.microsoft.com/?product=administration%2Cgovernanceandsecurity&releaseItem=2a41de53-24b0-f111-aaab-70a8a59cb66a",
+  "contentHash": "647f6da9a26bee3cd2d540669dd968a6df5a2738b934c45047edd96030be2055",
+  "detectedAt": "2026-12-30T14:30:30.506Z",
+  "updatedAt": "2026-12-30T14:30:30.506Z",
+  "history": [],
+  "ai": {
+    "status": "pending",
+    "attempts": 0
+  }
+}

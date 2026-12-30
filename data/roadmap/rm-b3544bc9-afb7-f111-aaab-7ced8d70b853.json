@@ -8,14 +8,21 @@
   "description": "Unified GetData Full Page Experience is a unified, full-screen workflow for completing a data-ingestion job from entry points such as Real-Time Hub, Eventhouse, and Eventstream. It guides users through source discovery, connector configuration, preview, optional schema handling and transformation, destination setup, and creation or update of the required ingestion pipeline—with autosave and resume support.",
   "releaseType": "ga",
   "releaseStatus": "planned",
-  "releaseDate": "Q4 2026",
-  "releaseQuarterStart": "2026-10-01T00:00:00.000Z",
+  "releaseDate": "Q1 2027",
+  "releaseQuarterStart": "2027-01-01T00:00:00.000Z",
   "wave": "2026 Wave 1 (Rubidium)",
   "url": "https://roadmap.fabric.microsoft.com/?product=real-timeintelligence&releaseItem=b3544bc9-afb7-f111-aaab-7ced8d70b853",
   "contentHash": "0ae876efcdc466e115bc973a344cc082b847c2e6cb78b781156f7e4112044ee5",
   "detectedAt": "2026-11-12T23:36:30.708Z",
-  "updatedAt": "2026-11-14T04:42:26.431Z",
-  "history": [],
+  "updatedAt": "2026-12-30T14:30:30.506Z",
+  "history": [
+    {
+      "at": "2026-12-30T14:30:30.506Z",
+      "field": "releaseDate",
+      "from": "Q4 2026",
+      "to": "Q1 2027"
+    }
+  ],
   "ai": {
     "status": "done",
     "sourceHash": "0ae876efcdc466e115bc973a344cc082b847c2e6cb78b781156f7e4112044ee5",
