@@ -1,0 +1,23 @@
+{
+  "id": "rm-630f4d68-1ff3-f111-84e9-6045bd03380c",
+  "releaseItemId": "630f4d68-1ff3-f111-84e9-6045bd03380c",
+  "product": "Administration, Governance and Security",
+  "productId": "796a0af7-2dc7-ee11-9079-000d3a3419a8",
+  "category": "admin-governance",
+  "name": "Automatic classification",
+  "description": "Auto Classification - allow tenant admins to define which information types should be scanned in what scopes through Fabric polciies.",
+  "releaseType": "preview",
+  "releaseStatus": "planned",
+  "releaseDate": "Q2 2027",
+  "releaseQuarterStart": "2027-04-01T00:00:00.000Z",
+  "wave": "FY27 Q4 (Apr-June 2027)",
+  "url": "https://roadmap.fabric.microsoft.com/?product=administration%2Cgovernanceandsecurity&releaseItem=630f4d68-1ff3-f111-84e9-6045bd03380c",
+  "contentHash": "842f42aca41f7fe924401d3631a157dbcd2452672bfa3c42652727bbeacc276a",
+  "detectedAt": "2026-12-31T14:42:47.428Z",
+  "updatedAt": "2026-12-31T14:42:47.428Z",
+  "history": [],
+  "ai": {
+    "status": "pending",
+    "attempts": 0
+  }
+}

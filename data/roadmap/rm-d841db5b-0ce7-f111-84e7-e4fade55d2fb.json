@@ -1,0 +1,23 @@
+{
+  "id": "rm-d841db5b-0ce7-f111-84e7-e4fade55d2fb",
+  "releaseItemId": "d841db5b-0ce7-f111-84e7-e4fade55d2fb",
+  "product": "Administration, Governance and Security",
+  "productId": "796a0af7-2dc7-ee11-9079-000d3a3419a8",
+  "category": "admin-governance",
+  "name": "Manual Classification in Fabric",
+  "description": "Classification in Fabric means the ability to apply classifier values on columns and tables on Fabric structured data. The first stage: manual and programmatic classification via API is planned for Q1 of CY27. This will allow agentic usage and application of classification of the data in Fabric. This will also enable users to discover the sub-items classifications in their tenant and in the catalog, and search by this metadata.We will introduce basic custom classifications as part of this milestone, as well as control to govern which users can apply classifications.At a later stage, currently planned for Q3 of CY27, we will enable automatic classification driven by Fabric policies.",
+  "releaseType": "preview",
+  "releaseStatus": "planned",
+  "releaseDate": "Q1 2027",
+  "releaseQuarterStart": "2027-01-01T00:00:00.000Z",
+  "wave": "FY27 Q3 (Jan-Mar 2027)",
+  "url": "https://roadmap.fabric.microsoft.com/?product=administration%2Cgovernanceandsecurity&releaseItem=d841db5b-0ce7-f111-84e7-e4fade55d2fb",
+  "contentHash": "4c62b3201fa942437147b0f321c3587d93a56e947129624aacc38bfc27664796",
+  "detectedAt": "2026-12-31T14:42:47.428Z",
+  "updatedAt": "2026-12-31T14:42:47.428Z",
+  "history": [],
+  "ai": {
+    "status": "pending",
+    "attempts": 0
+  }
+}
